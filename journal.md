@@ -462,3 +462,10 @@ In the 12h after exit price moved up to 1.4 ATR further in the trade's direction
 **Why:** Solana: fast EMA crossed ABOVE the slow EMA on this candle, price above the trend EMA (trend EMA slope -0.11%/10h). RSI 64, trend efficiency 0.25 (moderate trend), price 1.8 ATR above the slow EMA, volume 1.4x average, 67% of crypto in uptrends, hourly volatility 0.95%.
 
 **Plan:** stop 70.1926 (-2.5 ATR), target 74.6472 (+4.0 ATR), trailing 2.5 ATR. Risking about $8.14 (0.8% of equity).
+
+## #28 OPEN LONG Bitcoin - 2026-11-29 16:00 UTC
+**Bought** 0.00382108 @ 60,069.53 ($229.53 exposure, strategy v6)
+
+**Why:** Bitcoin: fast EMA crossed ABOVE the slow EMA on this candle, price above the trend EMA (trend EMA slope -0.21%/10h). RSI 62, trend efficiency 0.21 (moderate trend), price 1.6 ATR above the slow EMA, volume 0.8x average, 100% of crypto in uptrends, hourly volatility 0.70%.
+
+**Plan:** stop 59,025.41 (-2.5 ATR), target 61,740.12 (+4.0 ATR), trailing 2.5 ATR. Risking about $4.45 (0.4% of equity).
