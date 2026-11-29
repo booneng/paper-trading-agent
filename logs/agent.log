@@ -539,3 +539,5 @@
 [2026-11-29 15:07:14 UTC] Paper trading agent v2.2 started in /home/runner/work/paper-trading-agent/paper-trading-agent - strategy v6, 11 markets, longs on, shorts on, Yahoo client curl_cffi, equity $1,000.73. Paper money only.
 [2026-11-29 15:07:14 UTC] >> LONG  #27 Solana 4.38067 @ 71.9059 - Solana: fast EMA crossed ABOVE the slow EMA on this candle, price above the trend EMA (trend EMA slope -0.11%/10h). RSI 64, trend efficiency 0.25 (moderate trend), price 1.8 ATR above the slow EMA, volume 1.4x average, 67% of crypto in uptrends, hourly volatility 0.95%.
 [2026-11-29 15:07:15 UTC] equity $1,000.25  free cash $229.99  v6  |  open: EUR/USD short, NZD/USD short, Solana long
+[2026-11-29 16:07:15 UTC] Paper trading agent v2.2 started in /home/runner/work/paper-trading-agent/paper-trading-agent - strategy v6, 11 markets, longs on, shorts on, Yahoo client curl_cffi, equity $1,000.25. Paper money only.
+[2026-11-29 16:07:17 UTC] equity $1,000.91  free cash $229.99  v6  |  open: EUR/USD short, NZD/USD short, Solana long
