@@ -550,3 +550,5 @@
 [2026-11-29 19:14:35 UTC] equity $1,004.71  free cash $0.23  v6  |  open: EUR/USD short, NZD/USD short, Solana long, Bitcoin long
 [2026-11-29 20:22:23 UTC] Paper trading agent v2.2 started in /home/runner/work/paper-trading-agent/paper-trading-agent - strategy v6, 11 markets, longs on, shorts on, Yahoo client curl_cffi, equity $1,004.71. Paper money only.
 [2026-11-29 20:22:23 UTC] equity $1,002.75  free cash $0.23  v6  |  open: EUR/USD short, NZD/USD short, Solana long, Bitcoin long
+[2026-11-29 21:10:31 UTC] Paper trading agent v2.2 started in /home/runner/work/paper-trading-agent/paper-trading-agent - strategy v6, 11 markets, longs on, shorts on, Yahoo client curl_cffi, equity $1,002.75. Paper money only.
+[2026-11-29 21:10:33 UTC] equity $1,000.42  free cash $0.23  v6  |  open: EUR/USD short, NZD/USD short, Solana long, Bitcoin long
