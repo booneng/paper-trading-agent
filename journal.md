@@ -437,3 +437,21 @@ In the 12h after exit price moved up to 1.4 ATR further in the trade's direction
 **Why:** NZD/USD: fast EMA crossed BELOW the slow EMA 1h ago, price below the trend EMA (trend EMA slope +0.00%/10h). RSI 37, trend efficiency 0.07 (choppy), price 1.8 ATR below the slow EMA, 75% of forex in downtrends, hourly volatility 0.14%.
 
 **Plan:** stop 0.54845 (+2.5 ATR), target 0.54335 (-4.0 ATR), trailing 2.5 ATR. Risking about $4.22 (0.4% of equity).
+
+## #25 CLOSE SHORT Bitcoin - 2026-11-29 13:00 UTC
+**Result:** WIN +1.82 USD (+0.23R) (incl. $0.15 short borrow fee) after 45h, exit by trailing stop @ 59,315.82 (entry 59,846.42)
+
+**What happened:** best point +2.7 ATR in our favour, worst -0.6 ATR against, exited at +0.9 ATR.
+
+**Why it worked:** The trend ran +2.7 ATR our way and the trailing stop locked in part of it. It won despite: the market was choppy (trend efficiency 0.15).
+
+**Tags:** choppy, short, crypto
+
+## #24 CLOSE SHORT Ethereum - 2026-11-29 13:00 UTC
+**Result:** WIN +3.03 USD (+0.38R) (incl. $0.13 short borrow fee) after 46h, exit by trailing stop @ 1,645.62 (entry 1,669.77)
+
+**What happened:** best point +3.5 ATR in our favour, worst -0.8 ATR against, exited at +1.2 ATR.
+
+**Why it worked:** The trend ran +3.5 ATR our way and the trailing stop locked in part of it, but 2.3 ATR of open profit was given back. It won despite: the market was choppy (trend efficiency 0.18).
+
+**Tags:** gave_back, choppy, short, crypto

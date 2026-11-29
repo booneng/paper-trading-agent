@@ -532,3 +532,7 @@
 [2026-11-29 13:07:22 UTC] Paper trading agent v2.2 started in /home/runner/work/paper-trading-agent/paper-trading-agent - strategy v6, 11 markets, longs on, shorts on, Yahoo client curl_cffi, equity $1,004.26. Paper money only.
 [2026-11-29 13:07:24 UTC] equity $1,005.48  free cash $0.12  v6  |  open: EUR/USD short, Ethereum short, Bitcoin short, NZD/USD short
 [2026-11-29 13:15:19 UTC] Paper trading agent v2.2 started in /home/runner/work/paper-trading-agent/paper-trading-agent - strategy v6, 11 markets, longs on, shorts on, Yahoo client curl_cffi, equity $1,005.48. Paper money only.
+[2026-11-29 14:07:12 UTC] Paper trading agent v2.2 started in /home/runner/work/paper-trading-agent/paper-trading-agent - strategy v6, 11 markets, longs on, shorts on, Yahoo client curl_cffi, equity $1,005.48. Paper money only.
+[2026-11-29 14:07:12 UTC] >> CLOSE #25 short Bitcoin @ 59,315.82 (trailing stop) P&L +1.82 (+0.23R) - The trend ran +2.7 ATR our way and the trailing stop locked in part of it. It won despite: the market was choppy (trend efficiency 0.15).
+[2026-11-29 14:07:12 UTC] >> CLOSE #24 short Ethereum @ 1,645.62 (trailing stop) P&L +3.03 (+0.38R) - The trend ran +3.5 ATR our way and the trailing stop locked in part of it, but 2.3 ATR of open profit was given back. It won despite: the market was choppy (trend efficiency 0.18).
+[2026-11-29 14:07:14 UTC] equity $1,000.73  free cash $545.30  v6  |  open: EUR/USD short, NZD/USD short
