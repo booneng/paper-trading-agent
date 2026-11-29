@@ -455,3 +455,10 @@ In the 12h after exit price moved up to 1.4 ATR further in the trade's direction
 **Why it worked:** The trend ran +3.5 ATR our way and the trailing stop locked in part of it, but 2.3 ATR of open profit was given back. It won despite: the market was choppy (trend efficiency 0.18).
 
 **Tags:** gave_back, choppy, short, crypto
+
+## #27 OPEN LONG Solana - 2026-11-29 14:00 UTC
+**Bought** 4.38067 @ 71.9059 ($315.00 exposure, strategy v6)
+
+**Why:** Solana: fast EMA crossed ABOVE the slow EMA on this candle, price above the trend EMA (trend EMA slope -0.11%/10h). RSI 64, trend efficiency 0.25 (moderate trend), price 1.8 ATR above the slow EMA, volume 1.4x average, 67% of crypto in uptrends, hourly volatility 0.95%.
+
+**Plan:** stop 70.1926 (-2.5 ATR), target 74.6472 (+4.0 ATR), trailing 2.5 ATR. Risking about $8.14 (0.8% of equity).
