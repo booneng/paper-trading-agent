@@ -553,3 +553,7 @@
 [2026-11-29 21:10:31 UTC] Paper trading agent v2.2 started in /home/runner/work/paper-trading-agent/paper-trading-agent - strategy v6, 11 markets, longs on, shorts on, Yahoo client curl_cffi, equity $1,002.75. Paper money only.
 [2026-11-29 21:10:33 UTC] equity $1,000.42  free cash $0.23  v6  |  open: EUR/USD short, NZD/USD short, Solana long, Bitcoin long
 [2026-11-29 21:41:20 UTC] Paper trading agent v2.2 started in /home/runner/work/paper-trading-agent/paper-trading-agent - strategy v6, 11 markets, longs on, shorts on, Yahoo client curl_cffi, equity $1,000.42. Paper money only.
+[2026-11-29 22:20:39 UTC] Paper trading agent v2.2 started in /home/runner/work/paper-trading-agent/paper-trading-agent - strategy v6, 11 markets, longs on, shorts on, Yahoo client curl_cffi, equity $1,000.42. Paper money only.
+[2026-11-29 22:20:39 UTC] >> CLOSE #28 long Bitcoin @ 59,383.68 (trailing stop) P&L -3.08 (-0.69R) - It was +2.1 ATR in profit but the gain was lost - the exits were too loose to protect it. Entry conditions looked healthy, so this is likely normal noise - a loss the strategy expects to take.
+[2026-11-29 22:20:39 UTC] >> CLOSE #27 long Solana @ 70.7921 (trailing stop) P&L -5.50 (-0.68R) - It moved only +1.3 ATR our way before failing. Entry conditions looked healthy, so this is likely normal noise - a loss the strategy expects to take.
+[2026-11-29 22:20:41 UTC] equity $992.14  free cash $536.72  v6  |  open: EUR/USD short, NZD/USD short

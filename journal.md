@@ -469,3 +469,21 @@ In the 12h after exit price moved up to 1.4 ATR further in the trade's direction
 **Why:** Bitcoin: fast EMA crossed ABOVE the slow EMA on this candle, price above the trend EMA (trend EMA slope -0.21%/10h). RSI 62, trend efficiency 0.21 (moderate trend), price 1.6 ATR above the slow EMA, volume 0.8x average, 100% of crypto in uptrends, hourly volatility 0.70%.
 
 **Plan:** stop 59,025.41 (-2.5 ATR), target 61,740.12 (+4.0 ATR), trailing 2.5 ATR. Risking about $4.45 (0.4% of equity).
+
+## #28 CLOSE LONG Bitcoin - 2026-11-29 21:00 UTC
+**Result:** LOSS -3.08 USD (-0.69R) after 5h, exit by trailing stop @ 59,383.68 (entry 60,069.53)
+
+**What happened:** best point +2.1 ATR in our favour, worst -2.2 ATR against, exited at -1.6 ATR.
+
+**Why it failed:** It was +2.1 ATR in profit but the gain was lost - the exits were too loose to protect it. Entry conditions looked healthy, so this is likely normal noise - a loss the strategy expects to take.
+
+**Tags:** gave_back, long, crypto
+
+## #27 CLOSE LONG Solana - 2026-11-29 21:00 UTC
+**Result:** LOSS -5.50 USD (-0.68R) after 7h, exit by trailing stop @ 70.7921 (entry 71.9059)
+
+**What happened:** best point +1.3 ATR in our favour, worst -2.3 ATR against, exited at -1.6 ATR.
+
+**Why it failed:** It moved only +1.3 ATR our way before failing. Entry conditions looked healthy, so this is likely normal noise - a loss the strategy expects to take.
+
+**Tags:** long, crypto
