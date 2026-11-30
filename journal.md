@@ -509,3 +509,9 @@ In the 12h after exit price moved up to 0.6 ATR further in the trade's direction
 
 ## #22 FOLLOW-UP NZD/USD
 In the 12h after exit price moved up to 1.2 ATR further in the trade's direction and 1.9 ATR against it. No strong verdict on the exit.
+
+## #25 FOLLOW-UP Bitcoin
+In the 12h after exit price moved up to 1.0 ATR further in the trade's direction and 2.6 ATR against it. Price moved further against the position after the exit: getting out was right. Tag: good_exit
+
+## #24 FOLLOW-UP Ethereum
+In the 12h after exit price moved up to 1.4 ATR further in the trade's direction and 1.7 ATR against it. No strong verdict on the exit.
