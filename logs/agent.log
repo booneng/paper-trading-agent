@@ -612,3 +612,6 @@
 [2026-11-30 18:07:17 UTC] equity $1,011.60  free cash $126.20  v6  |  open: Bitcoin short, Solana short, Ethereum short
 [2026-11-30 19:07:13 UTC] Paper trading agent v2.2 started in /home/runner/work/paper-trading-agent/paper-trading-agent - strategy v6, 11 markets, longs on, shorts on, Yahoo client curl_cffi, equity $1,011.60. Paper money only.
 [2026-11-30 19:07:15 UTC] equity $1,020.23  free cash $126.20  v6  |  open: Bitcoin short, Solana short, Ethereum short
+[2026-11-30 20:07:14 UTC] Paper trading agent v2.2 started in /home/runner/work/paper-trading-agent/paper-trading-agent - strategy v6, 11 markets, longs on, shorts on, Yahoo client curl_cffi, equity $1,020.23. Paper money only.
+[2026-11-30 20:07:15 UTC] >> SHORT #33 Crude oil 4.69442 @ 82.5170 - Crude oil: fast EMA crossed BELOW the slow EMA on this candle, price below the trend EMA (trend EMA slope +0.18%/10h). RSI 38, trend efficiency 0.11 (choppy), price 1.5 ATR below the slow EMA, volume 3.1x average, 33% of commodity in downtrends, hourly volatility 0.79%.
+[2026-11-30 20:07:15 UTC] equity $1,022.53  free cash $48.65  v6  |  open: Bitcoin short, Solana short, Ethereum short, Crude oil short

@@ -566,3 +566,10 @@ In the 12h after exit price moved up to 3.7 ATR further in the trade's direction
 **Why:** Ethereum: fast EMA crossed BELOW the slow EMA on this candle, price below the trend EMA (trend EMA slope -0.11%/10h). RSI 42, trend efficiency 0.19 (choppy), price 0.9 ATR below the slow EMA, volume 4.0x average, 100% of crypto in downtrends, hourly volatility 1.15%.
 
 **Plan:** stop 1,683.94 (+2.5 ATR), target 1,562.06 (-4.0 ATR), trailing 2.5 ATR. Risking about $8.13 (0.8% of equity).
+
+## #33 OPEN SHORT Crude oil - 2026-11-30 19:00 UTC
+**Sold short** 4.69442 @ 82.5170 ($387.37 exposure, 5x leverage, margin $77.47, strategy v6)
+
+**Why:** Crude oil: fast EMA crossed BELOW the slow EMA on this candle, price below the trend EMA (trend EMA slope +0.18%/10h). RSI 38, trend efficiency 0.11 (choppy), price 1.5 ATR below the slow EMA, volume 3.1x average, 33% of commodity in downtrends, hourly volatility 0.79%.
+
+**Plan:** stop 84.1510 (+2.5 ATR), target 79.9026 (-4.0 ATR), trailing 2.5 ATR. Risking about $7.83 (0.8% of equity).
