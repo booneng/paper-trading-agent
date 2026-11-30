@@ -552,3 +552,10 @@ In the 12h after exit price moved up to 3.7 ATR further in the trade's direction
 **Why it worked:** The thesis played out: the downtrend carried price to the target. It won despite: the market was choppy (trend efficiency 0.07).
 
 **Tags:** clean_win, choppy, short, forex
+
+## #31 OPEN SHORT Solana - 2026-11-30 13:00 UTC
+**Sold short** 4.05095 @ 70.5047 ($285.61 exposure, strategy v6)
+
+**Why:** Solana: fast EMA crossed BELOW the slow EMA on this candle, price below the trend EMA (trend EMA slope +0.09%/10h). RSI 42, trend efficiency 0.18 (choppy), price 1.0 ATR below the slow EMA, volume 1.3x average, 100% of crypto in downtrends, hourly volatility 1.06%.
+
+**Plan:** stop 72.3812 (+2.5 ATR), target 67.5023 (-4.0 ATR), trailing 2.5 ATR. Risking about $8.17 (0.8% of equity).

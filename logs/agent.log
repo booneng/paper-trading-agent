@@ -597,3 +597,6 @@
 [2026-11-30 13:14:11 UTC] >> SHORT #30 Bitcoin 0.00560459 @ 59,495.27 - Bitcoin: fast EMA crossed BELOW the slow EMA 1h ago, price below the trend EMA (trend EMA slope -0.05%/10h). RSI 48, trend efficiency 0.09 (choppy), price 0.3 ATR below the slow EMA, volume 1.3x average, 100% of crypto in downtrends, hourly volatility 0.89%.
 [2026-11-30 13:14:12 UTC] >> CLOSE #26 short NZD/USD @ 0.54346 (target) P&L +6.51 (+1.54R) - The thesis played out: the downtrend carried price to the target. It won despite: the market was choppy (trend efficiency 0.07).
 [2026-11-30 13:14:12 UTC] equity $1,011.13  free cash $677.85  v6  |  open: Bitcoin short
+[2026-11-30 14:07:18 UTC] Paper trading agent v2.2 started in /home/runner/work/paper-trading-agent/paper-trading-agent - strategy v6, 11 markets, longs on, shorts on, Yahoo client curl_cffi, equity $1,011.13. Paper money only.
+[2026-11-30 14:07:18 UTC] >> SHORT #31 Solana 4.05095 @ 70.5047 - Solana: fast EMA crossed BELOW the slow EMA on this candle, price below the trend EMA (trend EMA slope +0.09%/10h). RSI 42, trend efficiency 0.18 (choppy), price 1.0 ATR below the slow EMA, volume 1.3x average, 100% of crypto in downtrends, hourly volatility 1.06%.
+[2026-11-30 14:07:19 UTC] equity $1,013.12  free cash $391.95  v6  |  open: Bitcoin short, Solana short
