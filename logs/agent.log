@@ -604,3 +604,5 @@
 [2026-11-30 15:07:16 UTC] >> SHORT #32 Ethereum 0.162173 @ 1,637.06 - Ethereum: fast EMA crossed BELOW the slow EMA on this candle, price below the trend EMA (trend EMA slope -0.11%/10h). RSI 42, trend efficiency 0.19 (choppy), price 0.9 ATR below the slow EMA, volume 4.0x average, 100% of crypto in downtrends, hourly volatility 1.15%.
 [2026-11-30 15:07:17 UTC] equity $1,012.35  free cash $126.20  v6  |  open: Bitcoin short, Solana short, Ethereum short
 [2026-11-30 15:15:30 UTC] Paper trading agent v2.2 started in /home/runner/work/paper-trading-agent/paper-trading-agent - strategy v6, 11 markets, longs on, shorts on, Yahoo client curl_cffi, equity $1,012.35. Paper money only.
+[2026-11-30 16:07:16 UTC] Paper trading agent v2.2 started in /home/runner/work/paper-trading-agent/paper-trading-agent - strategy v6, 11 markets, longs on, shorts on, Yahoo client curl_cffi, equity $1,012.35. Paper money only.
+[2026-11-30 16:07:17 UTC] equity $1,014.77  free cash $126.20  v6  |  open: Bitcoin short, Solana short, Ethereum short
