@@ -515,3 +515,6 @@ In the 12h after exit price moved up to 1.0 ATR further in the trade's direction
 
 ## #24 FOLLOW-UP Ethereum
 In the 12h after exit price moved up to 1.4 ATR further in the trade's direction and 1.7 ATR against it. No strong verdict on the exit.
+
+## #19 FOLLOW-UP GBP/USD
+In the 12h after exit price moved up to 0.3 ATR further in the trade's direction and 1.7 ATR against it. No strong verdict on the exit.

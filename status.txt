@@ -1,7 +1,7 @@
 
-Equity $993.39 (-0.66%)  free cash $583.30  strategy v6  agent 2.2  since 2026-11-19 15:01 UTC
-  OPEN #26 short NZD/USD   entry 0.54649 now 0.54585 stop 0.54692 target 0.54335 uP&L +1.37
-  OPEN #29 short AUD/USD   entry 0.66426 now 0.66463 stop 0.66534 target 0.66156 uP&L -1.61
+Equity $995.19 (-0.48%)  free cash $583.30  strategy v6  agent 2.2  since 2026-11-19 15:01 UTC
+  OPEN #26 short NZD/USD   entry 0.54649 now 0.54546 stop 0.54692 target 0.54335 uP&L +2.20
+  OPEN #29 short AUD/USD   entry 0.66426 now 0.66441 stop 0.66534 target 0.66156 uP&L -0.63
   Closed 27, win rate 41%, +0.01R avg, P&L -6.38
   Lessons: Trades with lower RSI in the trade's direction (split at 61.6) did better: +0.28R vs -0.24R per trade. Trades with higher distance beyond the slow EMA (split at 1.66) did better: +0.16R vs -0.16R per trade. Trades with higher volume vs average (split at 1) did better: +0.18R vs -0.57R per trade. Trades with higher trend slope (split at 0.015) did better: +0.32R vs -0.32R per trade. All long trades: 9 trades, win rate 11%, -0.65R avg, -36.15 USD. All short trades: 18 trades, win rate 56%, +0.34R avg, +29.78 USD. All crypto trades: 8 trades, win rate 50%, -0.31R avg, -15.34 USD. All forex trades: 15 trades, win rate 40%, +0.19R avg, +18.55 USD. All commodity trades: 4 trades, win rate 25%, -0.05R avg, -9.59 USD. 'entered late / overextended' trades lose: 5 trades, win rate 20%, -0.51R each, -12.59 USD total.
 
