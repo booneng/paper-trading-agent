@@ -487,3 +487,25 @@ In the 12h after exit price moved up to 1.4 ATR further in the trade's direction
 **Why it failed:** It moved only +1.3 ATR our way before failing. Entry conditions looked healthy, so this is likely normal noise - a loss the strategy expects to take.
 
 **Tags:** long, crypto
+
+## #23 CLOSE SHORT EUR/USD - 2026-11-30 00:00 UTC
+**Result:** WIN +10.07 USD (+1.55R) after 13h, exit by target @ 1.0933 (entry 1.0966)
+
+**What happened:** best point +4.4 ATR in our favour, worst -0.8 ATR against, exited at +3.9 ATR.
+
+**Why it worked:** The thesis played out: the downtrend carried price to the target.
+
+**Tags:** clean_win, short, forex
+
+## #20 FOLLOW-UP AUD/USD
+In the 12h after exit price moved up to 0.6 ATR further in the trade's direction and 1.7 ATR against it. No strong verdict on the exit.
+
+## #29 OPEN SHORT AUD/USD - 2026-11-30 00:00 UTC
+**Sold short** 4407.1 @ 0.66426 ($2,927.48 exposure, 10x leverage, margin $292.75, strategy v6)
+
+**Why:** AUD/USD: fast EMA crossed BELOW the slow EMA on this candle, price below the trend EMA (trend EMA slope +0.01%/10h). RSI 42, trend efficiency 0.23 (moderate trend), price 1.2 ATR below the slow EMA, 100% of forex in downtrends, hourly volatility 0.10%.
+
+**Plan:** stop 0.66596 (+2.5 ATR), target 0.66156 (-4.0 ATR), trailing 2.5 ATR. Risking about $7.45 (0.8% of equity).
+
+## #22 FOLLOW-UP NZD/USD
+In the 12h after exit price moved up to 1.2 ATR further in the trade's direction and 1.9 ATR against it. No strong verdict on the exit.
