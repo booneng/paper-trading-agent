@@ -587,3 +587,9 @@
 [2026-11-30 11:08:27 UTC] Paper trading agent v2.2 started in /home/runner/work/paper-trading-agent/paper-trading-agent - strategy v6, 11 markets, longs on, shorts on, Yahoo client curl_cffi, equity $1,010.53. Paper money only.
 [2026-11-30 11:08:29 UTC] >> CLOSE #29 short AUD/USD @ 0.66166 (target) P&L +11.49 (+1.54R) - The thesis played out: the downtrend carried price to the target.
 [2026-11-30 11:08:29 UTC] equity $1,009.42  free cash $887.53  v6  |  open: NZD/USD short
+[2026-11-30 12:13:10 UTC] Paper trading agent v2.2 started in /home/runner/work/paper-trading-agent/paper-trading-agent - strategy v6, 11 markets, longs on, shorts on, Yahoo client curl_cffi, equity $1,009.42. Paper money only.
+[2026-11-30 12:13:11 UTC] equity $1,010.44  free cash $887.53  v6  |  open: NZD/USD short
+[2026-11-30 12:13:11 UTC] Learning: loading 90 days of hourly prices for 11 markets...
+[2026-11-30 12:13:22 UTC] Current strategy v6: train -4.76% (DD 11.6%, 207 trades) | unseen +15.97% (DD 4.2%, 100 trades)
+[2026-11-30 12:13:24 UTC] No change adopted.
+[2026-11-30 12:13:24 UTC] Daily report written: /home/runner/work/paper-trading-agent/paper-trading-agent/reports/2026-11-30.md
