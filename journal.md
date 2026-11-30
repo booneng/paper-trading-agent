@@ -518,3 +518,9 @@ In the 12h after exit price moved up to 1.4 ATR further in the trade's direction
 
 ## #19 FOLLOW-UP GBP/USD
 In the 12h after exit price moved up to 0.3 ATR further in the trade's direction and 1.7 ATR against it. No strong verdict on the exit.
+
+## #28 FOLLOW-UP Bitcoin
+In the 12h after exit price moved up to 2.8 ATR further in the trade's direction and 1.7 ATR against it. No strong verdict on the exit.
+
+## #27 FOLLOW-UP Solana
+In the 12h after exit price moved up to 2.2 ATR further in the trade's direction and 1.7 ATR against it. No strong verdict on the exit.
