@@ -533,3 +533,22 @@ In the 12h after exit price moved up to 2.2 ATR further in the trade's direction
 **Why it worked:** The thesis played out: the downtrend carried price to the target.
 
 **Tags:** clean_win, short, forex
+
+## #30 OPEN SHORT Bitcoin - 2026-11-30 12:00 UTC
+**Sold short** 0.00560459 @ 59,495.27 ($333.45 exposure, strategy v6)
+
+**Why:** Bitcoin: fast EMA crossed BELOW the slow EMA 1h ago, price below the trend EMA (trend EMA slope -0.05%/10h). RSI 48, trend efficiency 0.09 (choppy), price 0.3 ATR below the slow EMA, volume 1.3x average, 100% of crypto in downtrends, hourly volatility 0.89%.
+
+**Plan:** stop 60,814.44 (+2.5 ATR), target 57,384.59 (-4.0 ATR), trailing 2.5 ATR. Risking about $8.06 (0.8% of equity).
+
+## #23 FOLLOW-UP EUR/USD
+In the 12h after exit price moved up to 3.7 ATR further in the trade's direction and 0.0 ATR against it. The move kept going after the exit: the exit was early. Tag: exited_early
+
+## #26 CLOSE SHORT NZD/USD - 2026-11-30 12:00 UTC
+**Result:** WIN +6.51 USD (+1.54R) after 21h, exit by target @ 0.54346 (entry 0.54649)
+
+**What happened:** best point +4.5 ATR in our favour, worst -0.4 ATR against, exited at +3.9 ATR.
+
+**Why it worked:** The thesis played out: the downtrend carried price to the target. It won despite: the market was choppy (trend efficiency 0.07).
+
+**Tags:** clean_win, choppy, short, forex
