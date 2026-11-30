@@ -524,3 +524,12 @@ In the 12h after exit price moved up to 2.8 ATR further in the trade's direction
 
 ## #27 FOLLOW-UP Solana
 In the 12h after exit price moved up to 2.2 ATR further in the trade's direction and 1.7 ATR against it. No strong verdict on the exit.
+
+## #29 CLOSE SHORT AUD/USD - 2026-11-30 10:00 UTC
+**Result:** WIN +11.49 USD (+1.54R) after 10h, exit by target @ 0.66166 (entry 0.66426)
+
+**What happened:** best point +4.1 ATR in our favour, worst -1.1 ATR against, exited at +3.9 ATR.
+
+**Why it worked:** The thesis played out: the downtrend carried price to the target.
+
+**Tags:** clean_win, short, forex
