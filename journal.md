@@ -573,3 +573,24 @@ In the 12h after exit price moved up to 3.7 ATR further in the trade's direction
 **Why:** Crude oil: fast EMA crossed BELOW the slow EMA on this candle, price below the trend EMA (trend EMA slope +0.18%/10h). RSI 38, trend efficiency 0.11 (choppy), price 1.5 ATR below the slow EMA, volume 3.1x average, 33% of commodity in downtrends, hourly volatility 0.79%.
 
 **Plan:** stop 84.1510 (+2.5 ATR), target 79.9026 (-4.0 ATR), trailing 2.5 ATR. Risking about $7.83 (0.8% of equity).
+
+## #32 CLOSE SHORT Ethereum - 2026-11-30 22:00 UTC
+**Result:** LOSS -5.32 USD (-0.65R) (incl. $0.02 short borrow fee) after 8h, exit by trailing stop @ 1,666.42 (entry 1,637.06)
+
+**What happened:** best point +1.1 ATR in our favour, worst -1.7 ATR against, exited at -1.6 ATR.
+
+**Why it failed:** It moved only +1.1 ATR our way before failing. Likely contributors: the market was choppy (trend efficiency 0.19).
+
+**Tags:** choppy, short, crypto
+
+## #31 CLOSE SHORT Solana - 2026-11-30 22:00 UTC
+**Result:** LOSS -7.03 USD (-0.86R) (incl. $0.03 short borrow fee) after 9h, exit by trailing stop @ 72.0905 (entry 70.5047)
+
+**What happened:** best point +0.6 ATR in our favour, worst -2.5 ATR against, exited at -2.1 ATR.
+
+**Why it failed:** It moved only +0.6 ATR our way before failing. Likely contributors: the market was choppy (trend efficiency 0.18).
+
+**Tags:** choppy, short, crypto
+
+## #29 FOLLOW-UP AUD/USD
+In the 12h after exit price moved up to 2.9 ATR further in the trade's direction and 0.3 ATR against it. The move kept going after the exit: the exit was early. Tag: exited_early
