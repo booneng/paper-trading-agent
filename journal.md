@@ -645,3 +645,10 @@ In the 12h after exit price moved up to 0.5 ATR further in the trade's direction
 
 ## #30 FOLLOW-UP Bitcoin
 In the 12h after exit price moved up to 0.5 ATR further in the trade's direction and 3.7 ATR against it. Price moved further against the position after the exit: getting out was right. Tag: good_exit
+
+## #37 OPEN SHORT EUR/USD - 2026-12-01 14:00 UTC
+**Sold short** 1789.29 @ 1.0887 ($1,948.07 exposure, 10x leverage, margin $194.81, strategy v6)
+
+**Why:** EUR/USD: fast EMA crossed BELOW the slow EMA on this candle, price below the trend EMA (trend EMA slope -0.04%/10h). RSI 39, trend efficiency 0.03 (choppy), price 1.8 ATR below the slow EMA, 100% of forex in downtrends, hourly volatility 0.09%.
+
+**Plan:** stop 1.0910 (+2.5 ATR), target 1.0851 (-4.0 ATR), trailing 2.5 ATR. Risking about $4.12 (0.4% of equity).
