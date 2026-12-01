@@ -652,3 +652,22 @@ In the 12h after exit price moved up to 0.5 ATR further in the trade's direction
 **Why:** EUR/USD: fast EMA crossed BELOW the slow EMA on this candle, price below the trend EMA (trend EMA slope -0.04%/10h). RSI 39, trend efficiency 0.03 (choppy), price 1.8 ATR below the slow EMA, 100% of forex in downtrends, hourly volatility 0.09%.
 
 **Plan:** stop 1.0910 (+2.5 ATR), target 1.0851 (-4.0 ATR), trailing 2.5 ATR. Risking about $4.12 (0.4% of equity).
+
+## #36 CLOSE LONG AUD/USD - 2026-12-01 15:00 UTC
+**Result:** LOSS -0.63 USD (-0.08R) after 9h, exit by trailing stop @ 0.66364 (entry 0.66380)
+
+**What happened:** best point +3.3 ATR in our favour, worst -1.2 ATR against, exited at -0.2 ATR.
+
+**Why it failed:** It was +3.3 ATR in profit but the gain was lost - the exits were too loose to protect it. Likely contributors: most other forex instruments were trending the other way.
+
+**Tags:** gave_back, against_market, long, forex
+
+## #38 OPEN SHORT NZD/USD - 2026-12-01 15:00 UTC
+**Sold short** 4524.95 @ 0.54302 ($2,457.12 exposure, 10x leverage, margin $245.71, strategy v6)
+
+**Why:** NZD/USD: fast EMA crossed BELOW the slow EMA 1h ago, price below the trend EMA (trend EMA slope -0.06%/10h). RSI 40, trend efficiency 0.04 (choppy), price 1.2 ATR below the slow EMA, 75% of forex in downtrends, hourly volatility 0.12%.
+
+**Plan:** stop 0.54467 (+2.5 ATR), target 0.54037 (-4.0 ATR), trailing 2.5 ATR. Risking about $7.48 (0.7% of equity).
+
+## #33 FOLLOW-UP Crude oil
+In the 12h after exit price moved up to 1.8 ATR further in the trade's direction and 4.4 ATR against it. Price moved further against the position after the exit: getting out was right. Tag: good_exit
