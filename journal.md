@@ -694,3 +694,12 @@ In the 12h after exit price moved up to 1.8 ATR further in the trade's direction
 **Why:** AUD/USD: fast EMA crossed BELOW the slow EMA on this candle, price below the trend EMA (trend EMA slope +0.00%/10h). RSI 41, trend efficiency 0.03 (choppy), price 1.2 ATR below the slow EMA, 100% of forex in downtrends, hourly volatility 0.12%.
 
 **Plan:** stop 0.66448 (+2.5 ATR), target 0.65934 (-4.0 ATR), trailing 2.5 ATR. Risking about $7.50 (0.8% of equity).
+
+## #34 CLOSE LONG Solana - 2026-12-01 22:00 UTC
+**Result:** LOSS -1.80 USD (-0.22R) after 23h, exit by trailing stop @ 72.1935 (entry 72.5162)
+
+**What happened:** best point +2.1 ATR in our favour, worst -0.8 ATR against, exited at -0.4 ATR.
+
+**Why it failed:** It was +2.1 ATR in profit but the gain was lost - the exits were too loose to protect it. Likely contributors: the market was choppy (trend efficiency 0.08).
+
+**Tags:** gave_back, choppy, long, crypto

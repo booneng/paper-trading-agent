@@ -1,10 +1,9 @@
 
-Equity $1,000.09 (+0.01%)  free cash $6.82  strategy v6  agent 2.2  since 2026-11-19 15:01 UTC
-  OPEN #34 long  Solana    entry 72.5162 now 73.1900 stop 72.2296 target 75.6352 uP&L +2.31
-  OPEN #37 short EUR/USD   entry 1.0887 now 1.0860 stop 1.0884 target 1.0851 uP&L +4.88
-  OPEN #38 short NZD/USD   entry 0.54302 now 0.54203 stop 0.54346 target 0.54037 uP&L +4.44
-  OPEN #39 short Gold      entry 3,635.17 now 3,631.10 stop 3,676.31 target 3,546.86 uP&L +0.05
-  OPEN #40 short AUD/USD   entry 0.66250 now 0.66260 stop 0.66448 target 0.65934 uP&L -0.38
-  Closed 35, win rate 37%, +0.01R avg, P&L -11.22
-  Lessons: Trades with higher volume vs average (split at 1) did better: +0.14R vs -0.57R per trade. Trades with higher share of its asset class trending the same way (split at 1) did better: +0.14R vs -0.40R per trade. All long trades: 11 trades, win rate 9%, -0.57R avg, -39.68 USD. All short trades: 24 trades, win rate 50%, +0.28R avg, +28.46 USD. All crypto trades: 12 trades, win rate 33%, -0.37R avg, -31.12 USD. All forex trades: 18 trades, win rate 44%, +0.33R avg, +35.92 USD. All commodity trades: 5 trades, win rate 20%, -0.20R avg, -16.02 USD. 'entered late / overextended' trades lose: 5 trades, win rate 20%, -0.51R each, -12.59 USD total.
+Equity $997.73 (-0.23%)  free cash $283.95  strategy v6  agent 2.2  since 2026-11-19 15:01 UTC
+  OPEN #37 short EUR/USD   entry 1.0887 now 1.0860 stop 1.0883 target 1.0851 uP&L +4.88
+  OPEN #38 short NZD/USD   entry 0.54302 now 0.54183 stop 0.54322 target 0.54037 uP&L +5.37
+  OPEN #39 short Gold      entry 3,635.17 now 3,632.00 stop 3,676.31 target 3,546.86 uP&L +0.04
+  OPEN #40 short AUD/USD   entry 0.66250 now 0.66238 stop 0.66434 target 0.65934 uP&L +0.46
+  Closed 36, win rate 36%, +0.01R avg, P&L -13.01
+  Lessons: Trades with lower RSI in the trade's direction (split at 61.6) did better: +0.19R vs -0.18R per trade. Trades with higher volume vs average (split at 1) did better: +0.12R vs -0.57R per trade. Trades with higher share of its asset class trending the same way (split at 1) did better: +0.14R vs -0.38R per trade. All long trades: 12 trades, win rate 8%, -0.54R avg, -41.48 USD. All short trades: 24 trades, win rate 50%, +0.28R avg, +28.46 USD. All crypto trades: 13 trades, win rate 31%, -0.36R avg, -32.92 USD. All forex trades: 18 trades, win rate 44%, +0.33R avg, +35.92 USD. All commodity trades: 5 trades, win rate 20%, -0.20R avg, -16.02 USD. 'entered late / overextended' trades lose: 5 trades, win rate 20%, -0.51R each, -12.59 USD total.
 
