@@ -681,3 +681,7 @@
 [2026-12-01 20:18:22 UTC] equity $1,002.61  free cash $0.01  v6  |  open: Solana long, Ethereum long, EUR/USD short, NZD/USD short, Gold short
 [2026-12-01 21:07:17 UTC] Paper trading agent v2.2 started in /home/runner/work/paper-trading-agent/paper-trading-agent - strategy v6, 11 markets, longs on, shorts on, Yahoo client curl_cffi, equity $1,002.61. Paper money only.
 [2026-12-01 21:07:19 UTC] equity $1,002.84  free cash $0.01  v6  |  open: Solana long, Ethereum long, EUR/USD short, NZD/USD short, Gold short
+[2026-12-01 22:15:04 UTC] Paper trading agent v2.2 started in /home/runner/work/paper-trading-agent/paper-trading-agent - strategy v6, 11 markets, longs on, shorts on, Yahoo client curl_cffi, equity $1,002.84. Paper money only.
+[2026-12-01 22:15:04 UTC] >> CLOSE #35 long Ethereum @ 1,673.28 (trailing stop) P&L -2.90 (-0.36R) - It was +1.9 ATR in profit but the gain was lost - the exits were too loose to protect it. Likely contributors: the market was choppy (trend efficiency 0.08).
+[2026-12-01 22:15:05 UTC] >> SHORT #40 AUD/USD 3798.57 @ 0.66250 - AUD/USD: fast EMA crossed BELOW the slow EMA on this candle, price below the trend EMA (trend EMA slope +0.00%/10h). RSI 41, trend efficiency 0.03 (choppy), price 1.2 ATR below the slow EMA, 100% of forex in downtrends, hourly volatility 0.12%.
+[2026-12-01 22:15:05 UTC] equity $1,000.09  free cash $6.82  v6  |  open: Solana long, EUR/USD short, NZD/USD short, Gold short, AUD/USD short

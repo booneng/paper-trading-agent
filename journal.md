@@ -678,3 +678,19 @@ In the 12h after exit price moved up to 1.8 ATR further in the trade's direction
 **Why:** Gold: fast EMA crossed BELOW the slow EMA on this candle, price below the trend EMA (trend EMA slope +0.14%/10h). RSI 42, trend efficiency 0.09 (choppy), price 1.2 ATR below the slow EMA, volume 2.0x average, 100% of commodity in downtrends, hourly volatility 0.61%.
 
 **Plan:** stop 3,690.37 (+2.5 ATR), target 3,546.86 (-4.0 ATR), trailing 2.5 ATR. Risking about $0.85 (0.1% of equity).
+
+## #35 CLOSE LONG Ethereum - 2026-12-01 21:00 UTC
+**Result:** LOSS -2.90 USD (-0.36R) after 19h, exit by trailing stop @ 1,673.28 (entry 1,688.64)
+
+**What happened:** best point +1.9 ATR in our favour, worst -0.8 ATR against, exited at -0.8 ATR.
+
+**Why it failed:** It was +1.9 ATR in profit but the gain was lost - the exits were too loose to protect it. Likely contributors: the market was choppy (trend efficiency 0.08).
+
+**Tags:** gave_back, choppy, long, crypto
+
+## #40 OPEN SHORT AUD/USD - 2026-12-01 21:00 UTC
+**Sold short** 3798.57 @ 0.66250 ($2,516.56 exposure, 10x leverage, margin $251.66, strategy v6)
+
+**Why:** AUD/USD: fast EMA crossed BELOW the slow EMA on this candle, price below the trend EMA (trend EMA slope +0.00%/10h). RSI 41, trend efficiency 0.03 (choppy), price 1.2 ATR below the slow EMA, 100% of forex in downtrends, hourly volatility 0.12%.
+
+**Plan:** stop 0.66448 (+2.5 ATR), target 0.65934 (-4.0 ATR), trailing 2.5 ATR. Risking about $7.50 (0.8% of equity).
