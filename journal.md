@@ -636,3 +636,9 @@ In the 12h after exit price moved up to 2.7 ATR further in the trade's direction
 **Why:** AUD/USD: fast EMA crossed ABOVE the slow EMA 1h ago, price above the trend EMA (trend EMA slope -0.03%/10h). RSI 58, trend efficiency 0.22 (moderate trend), price 1.2 ATR above the slow EMA, 33% of forex in uptrends, hourly volatility 0.12%.
 
 **Plan:** stop 0.66187 (-2.5 ATR), target 0.66688 (+4.0 ATR), trailing 2.5 ATR. Risking about $7.46 (0.7% of equity).
+
+## #32 FOLLOW-UP Ethereum
+In the 12h after exit price moved up to 0.7 ATR further in the trade's direction and 2.6 ATR against it. Price moved further against the position after the exit: getting out was right. Tag: good_exit
+
+## #31 FOLLOW-UP Solana
+In the 12h after exit price moved up to 0.5 ATR further in the trade's direction and 2.6 ATR against it. Price moved further against the position after the exit: getting out was right. Tag: good_exit
