@@ -1,7 +1,7 @@
 
-Equity $1,000.30 (+0.03%)  free cash $587.94  strategy v6  agent 2.2  since 2026-11-19 15:01 UTC
-  OPEN #30 short Bitcoin   entry 59,495.27 now 59,245.53 stop 59,434.52 target 57,384.59 uP&L +1.07
-  OPEN #33 short Crude oil entry 82.5170 now 82.5100 stop 83.9136 target 79.9026 uP&L -0.04
-  Closed 31, win rate 42%, +0.06R avg, P&L -0.73
-  Lessons: Trades with higher volume vs average (split at 1) did better: +0.21R vs -0.57R per trade. Trades with higher share of its asset class trending the same way (split at 1) did better: +0.17R vs -0.39R per trade. All long trades: 9 trades, win rate 11%, -0.65R avg, -36.15 USD. All short trades: 22 trades, win rate 55%, +0.35R avg, +35.43 USD. All crypto trades: 10 trades, win rate 40%, -0.40R avg, -27.69 USD. All forex trades: 17 trades, win rate 47%, +0.35R avg, +36.56 USD. All commodity trades: 4 trades, win rate 25%, -0.05R avg, -9.59 USD. 'entered late / overextended' trades lose: 5 trades, win rate 20%, -0.51R each, -12.59 USD total.
+Equity $999.03 (-0.10%)  free cash $642.27  strategy v6  agent 2.2  since 2026-11-19 15:01 UTC
+  OPEN #33 short Crude oil entry 82.5170 now 82.3500 stop 83.8196 target 79.9026 uP&L +0.71
+  OPEN #34 long  Solana    entry 72.5162 now 72.4800 stop 70.5669 target 75.6352 uP&L -0.42
+  Closed 32, win rate 41%, +0.06R avg, P&L -1.26
+  Lessons: Trades with higher volume vs average (split at 1) did better: +0.20R vs -0.57R per trade. Trades with higher share of its asset class trending the same way (split at 1) did better: +0.16R vs -0.39R per trade. Trades with higher trend slope (split at 0.015) did better: +0.23R vs -0.12R per trade. All long trades: 9 trades, win rate 11%, -0.65R avg, -36.15 USD. All short trades: 23 trades, win rate 52%, +0.33R avg, +34.89 USD. All crypto trades: 11 trades, win rate 36%, -0.37R avg, -28.23 USD. All forex trades: 17 trades, win rate 47%, +0.35R avg, +36.56 USD. All commodity trades: 4 trades, win rate 25%, -0.05R avg, -9.59 USD. 'entered late / overextended' trades lose: 5 trades, win rate 20%, -0.51R each, -12.59 USD total.
 

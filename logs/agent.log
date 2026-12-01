@@ -623,3 +623,7 @@
 [2026-11-30 23:07:18 UTC] >> CLOSE #32 short Ethereum @ 1,666.42 (trailing stop) P&L -5.32 (-0.65R) - It moved only +1.1 ATR our way before failing. Likely contributors: the market was choppy (trend efficiency 0.19).
 [2026-11-30 23:07:18 UTC] >> CLOSE #31 short Solana @ 72.0905 (trailing stop) P&L -7.03 (-0.86R) - It moved only +0.6 ATR our way before failing. Likely contributors: the market was choppy (trend efficiency 0.18).
 [2026-11-30 23:07:19 UTC] equity $1,000.30  free cash $587.94  v6  |  open: Bitcoin short, Crude oil short
+[2026-12-01 00:07:13 UTC] Paper trading agent v2.2 started in /home/runner/work/paper-trading-agent/paper-trading-agent - strategy v6, 11 markets, longs on, shorts on, Yahoo client curl_cffi, equity $1,000.30. Paper money only.
+[2026-12-01 00:07:13 UTC] >> CLOSE #30 short Bitcoin @ 59,464.23 (trailing stop) P&L -0.53 (-0.07R) - It was +3.3 ATR in profit but the gain was lost - the exits were too loose to protect it. Likely contributors: the market was choppy (trend efficiency 0.09).
+[2026-12-01 00:07:13 UTC] >> LONG  #34 Solana 3.84245 @ 72.5162 - Solana: fast EMA crossed ABOVE the slow EMA on this candle, price above the trend EMA (trend EMA slope -0.03%/10h). RSI 63, trend efficiency 0.08 (choppy), price 1.6 ATR above the slow EMA, volume 1.1x average, 67% of crypto in uptrends, hourly volatility 1.08%.
+[2026-12-01 00:07:15 UTC] equity $999.03  free cash $642.27  v6  |  open: Crude oil short, Solana long

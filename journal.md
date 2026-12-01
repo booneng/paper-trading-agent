@@ -594,3 +594,19 @@ In the 12h after exit price moved up to 3.7 ATR further in the trade's direction
 
 ## #29 FOLLOW-UP AUD/USD
 In the 12h after exit price moved up to 2.9 ATR further in the trade's direction and 0.3 ATR against it. The move kept going after the exit: the exit was early. Tag: exited_early
+
+## #30 CLOSE SHORT Bitcoin - 2026-11-30 23:00 UTC
+**Result:** LOSS -0.53 USD (-0.07R) (incl. $0.04 short borrow fee) after 11h, exit by trailing stop @ 59,464.23 (entry 59,495.27)
+
+**What happened:** best point +3.3 ATR in our favour, worst -0.5 ATR against, exited at +0.1 ATR.
+
+**Why it failed:** It was +3.3 ATR in profit but the gain was lost - the exits were too loose to protect it. Likely contributors: the market was choppy (trend efficiency 0.09).
+
+**Tags:** gave_back, choppy, short, crypto
+
+## #34 OPEN LONG Solana - 2026-11-30 23:00 UTC
+**Bought** 3.84245 @ 72.5162 ($278.64 exposure, strategy v6)
+
+**Why:** Solana: fast EMA crossed ABOVE the slow EMA on this candle, price above the trend EMA (trend EMA slope -0.03%/10h). RSI 63, trend efficiency 0.08 (choppy), price 1.6 ATR above the slow EMA, volume 1.1x average, 67% of crypto in uptrends, hourly volatility 1.08%.
+
+**Plan:** stop 70.5669 (-2.5 ATR), target 75.6352 (+4.0 ATR), trailing 2.5 ATR. Risking about $8.05 (0.8% of equity).
