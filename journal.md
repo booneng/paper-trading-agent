@@ -642,3 +642,6 @@ In the 12h after exit price moved up to 0.7 ATR further in the trade's direction
 
 ## #31 FOLLOW-UP Solana
 In the 12h after exit price moved up to 0.5 ATR further in the trade's direction and 2.6 ATR against it. Price moved further against the position after the exit: getting out was right. Tag: good_exit
+
+## #30 FOLLOW-UP Bitcoin
+In the 12h after exit price moved up to 0.5 ATR further in the trade's direction and 3.7 ATR against it. Price moved further against the position after the exit: getting out was right. Tag: good_exit
