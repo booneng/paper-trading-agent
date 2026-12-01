@@ -673,3 +673,5 @@
 [2026-12-01 17:08:04 UTC] Paper trading agent v2.2 started in /home/runner/work/paper-trading-agent/paper-trading-agent - strategy v6, 11 markets, longs on, shorts on, Yahoo client curl_cffi, equity $997.05. Paper money only.
 [2026-12-01 17:08:05 UTC] >> SHORT #39 Gold 0.0149284 @ 3,635.17 - Gold: fast EMA crossed BELOW the slow EMA on this candle, price below the trend EMA (trend EMA slope +0.14%/10h). RSI 42, trend efficiency 0.09 (choppy), price 1.2 ATR below the slow EMA, volume 2.0x average, 100% of commodity in downtrends, hourly volatility 0.61%.
 [2026-12-01 17:08:05 UTC] equity $997.94  free cash $0.01  v6  |  open: Solana long, Ethereum long, EUR/USD short, NZD/USD short, Gold short
+[2026-12-01 18:19:53 UTC] Paper trading agent v2.2 started in /home/runner/work/paper-trading-agent/paper-trading-agent - strategy v6, 11 markets, longs on, shorts on, Yahoo client curl_cffi, equity $997.94. Paper money only.
+[2026-12-01 18:19:54 UTC] equity $998.10  free cash $0.01  v6  |  open: Solana long, Ethereum long, EUR/USD short, NZD/USD short, Gold short
