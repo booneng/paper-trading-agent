@@ -629,3 +629,10 @@ In the 12h after exit price moved up to 2.7 ATR further in the trade's direction
 **Why it failed:** The setup never worked: instead of continuing to fall, price turned against the trade almost immediately. Likely contributors: the market was choppy (trend efficiency 0.11); most other commodity instruments were trending the other way.
 
 **Tags:** immediate_reversal, choppy, against_market, short, commodity
+
+## #36 OPEN LONG AUD/USD - 2026-12-01 06:00 UTC
+**Bought** 3872 @ 0.66380 ($2,570.24 exposure, 10x leverage, margin $257.02, strategy v6)
+
+**Why:** AUD/USD: fast EMA crossed ABOVE the slow EMA 1h ago, price above the trend EMA (trend EMA slope -0.03%/10h). RSI 58, trend efficiency 0.22 (moderate trend), price 1.2 ATR above the slow EMA, 33% of forex in uptrends, hourly volatility 0.12%.
+
+**Plan:** stop 0.66187 (-2.5 ATR), target 0.66688 (+4.0 ATR), trailing 2.5 ATR. Risking about $7.46 (0.7% of equity).
