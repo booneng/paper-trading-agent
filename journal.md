@@ -671,3 +671,10 @@ In the 12h after exit price moved up to 0.5 ATR further in the trade's direction
 
 ## #33 FOLLOW-UP Crude oil
 In the 12h after exit price moved up to 1.8 ATR further in the trade's direction and 4.4 ATR against it. Price moved further against the position after the exit: getting out was right. Tag: good_exit
+
+## #39 OPEN SHORT Gold - 2026-12-01 16:00 UTC
+**Sold short** 0.0149284 @ 3,635.17 ($54.27 exposure, 5x leverage, margin $10.85, strategy v6)
+
+**Why:** Gold: fast EMA crossed BELOW the slow EMA on this candle, price below the trend EMA (trend EMA slope +0.14%/10h). RSI 42, trend efficiency 0.09 (choppy), price 1.2 ATR below the slow EMA, volume 2.0x average, 100% of commodity in downtrends, hourly volatility 0.61%.
+
+**Plan:** stop 3,690.37 (+2.5 ATR), target 3,546.86 (-4.0 ATR), trailing 2.5 ATR. Risking about $0.85 (0.1% of equity).
