@@ -613,3 +613,10 @@ In the 12h after exit price moved up to 2.9 ATR further in the trade's direction
 
 ## #26 FOLLOW-UP NZD/USD
 In the 12h after exit price moved up to 2.7 ATR further in the trade's direction and 0.2 ATR against it. The move kept going after the exit: the exit was early. Tag: exited_early
+
+## #35 OPEN LONG Ethereum - 2026-12-01 02:00 UTC
+**Bought** 0.154623 @ 1,688.64 ($261.10 exposure, strategy v6)
+
+**Why:** Ethereum: fast EMA crossed ABOVE the slow EMA on this candle, price above the trend EMA (trend EMA slope -0.13%/10h). RSI 64, trend efficiency 0.08 (choppy), price 1.8 ATR above the slow EMA, volume 1.5x average, 100% of crypto in uptrends, hourly volatility 1.15%.
+
+**Plan:** stop 1,640.31 (-2.5 ATR), target 1,765.98 (+4.0 ATR), trailing 2.5 ATR. Risking about $8.00 (0.8% of equity).
