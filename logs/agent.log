@@ -645,3 +645,5 @@
 [2026-12-01 07:07:20 UTC] Paper trading agent v2.2 started in /home/runner/work/paper-trading-agent/paper-trading-agent - strategy v6, 11 markets, longs on, shorts on, Yahoo client curl_cffi, equity $996.12. Paper money only.
 [2026-12-01 07:07:21 UTC] >> LONG  #36 AUD/USD 3872 @ 0.66380 - AUD/USD: fast EMA crossed ABOVE the slow EMA 1h ago, price above the trend EMA (trend EMA slope -0.03%/10h). RSI 58, trend efficiency 0.22 (moderate trend), price 1.2 ATR above the slow EMA, 33% of forex in uptrends, hourly volatility 0.12%.
 [2026-12-01 07:07:22 UTC] equity $994.33  free cash $195.00  v6  |  open: Solana long, Ethereum long, AUD/USD long
+[2026-12-01 08:07:16 UTC] Paper trading agent v2.2 started in /home/runner/work/paper-trading-agent/paper-trading-agent - strategy v6, 11 markets, longs on, shorts on, Yahoo client curl_cffi, equity $994.33. Paper money only.
+[2026-12-01 08:07:17 UTC] equity $999.82  free cash $195.00  v6  |  open: Solana long, Ethereum long, AUD/USD long
