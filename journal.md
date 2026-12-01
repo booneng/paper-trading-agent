@@ -610,3 +610,6 @@ In the 12h after exit price moved up to 2.9 ATR further in the trade's direction
 **Why:** Solana: fast EMA crossed ABOVE the slow EMA on this candle, price above the trend EMA (trend EMA slope -0.03%/10h). RSI 63, trend efficiency 0.08 (choppy), price 1.6 ATR above the slow EMA, volume 1.1x average, 67% of crypto in uptrends, hourly volatility 1.08%.
 
 **Plan:** stop 70.5669 (-2.5 ATR), target 75.6352 (+4.0 ATR), trailing 2.5 ATR. Risking about $8.05 (0.8% of equity).
+
+## #26 FOLLOW-UP NZD/USD
+In the 12h after exit price moved up to 2.7 ATR further in the trade's direction and 0.2 ATR against it. The move kept going after the exit: the exit was early. Tag: exited_early
