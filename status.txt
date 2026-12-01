@@ -1,8 +1,7 @@
 
-Equity $999.51 (-0.05%)  free cash $380.90  strategy v6  agent 2.2  since 2026-11-19 15:01 UTC
-  OPEN #33 short Crude oil entry 82.5170 now 83.0400 stop 83.8196 target 79.9026 uP&L -2.53
-  OPEN #34 long  Solana    entry 72.5162 now 73.5500 stop 71.4691 target 75.6352 uP&L +3.69
-  OPEN #35 long  Ethereum  entry 1,688.64 now 1,687.80 stop 1,640.31 target 1,765.98 uP&L -0.39
-  Closed 32, win rate 41%, +0.06R avg, P&L -1.26
-  Lessons: Trades with higher volume vs average (split at 1) did better: +0.20R vs -0.57R per trade. Trades with higher share of its asset class trending the same way (split at 1) did better: +0.16R vs -0.39R per trade. Trades with higher trend slope (split at 0.015) did better: +0.23R vs -0.12R per trade. All long trades: 9 trades, win rate 11%, -0.65R avg, -36.15 USD. All short trades: 23 trades, win rate 52%, +0.33R avg, +34.89 USD. All crypto trades: 11 trades, win rate 36%, -0.37R avg, -28.23 USD. All forex trades: 17 trades, win rate 47%, +0.35R avg, +36.56 USD. All commodity trades: 4 trades, win rate 25%, -0.05R avg, -9.59 USD. 'entered late / overextended' trades lose: 5 trades, win rate 20%, -0.51R each, -12.59 USD total.
+Equity $999.24 (-0.08%)  free cash $452.03  strategy v6  agent 2.2  since 2026-11-19 15:01 UTC
+  OPEN #34 long  Solana    entry 72.5162 now 73.8400 stop 71.8265 target 75.6352 uP&L +4.81
+  OPEN #35 long  Ethereum  entry 1,688.64 now 1,704.08 stop 1,655.56 target 1,765.98 uP&L +2.13
+  Closed 33, win rate 39%, +0.03R avg, P&L -7.69
+  Lessons: Trades with higher volume vs average (split at 1) did better: +0.16R vs -0.57R per trade. Trades with higher share of its asset class trending the same way (split at 1) did better: +0.16R vs -0.45R per trade. All long trades: 9 trades, win rate 11%, -0.65R avg, -36.15 USD. All short trades: 24 trades, win rate 50%, +0.28R avg, +28.46 USD. All crypto trades: 11 trades, win rate 36%, -0.37R avg, -28.23 USD. All forex trades: 17 trades, win rate 47%, +0.35R avg, +36.56 USD. All commodity trades: 5 trades, win rate 20%, -0.20R avg, -16.02 USD. 'entered late / overextended' trades lose: 5 trades, win rate 20%, -0.51R each, -12.59 USD total.
 

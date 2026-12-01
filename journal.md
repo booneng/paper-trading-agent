@@ -620,3 +620,12 @@ In the 12h after exit price moved up to 2.7 ATR further in the trade's direction
 **Why:** Ethereum: fast EMA crossed ABOVE the slow EMA on this candle, price above the trend EMA (trend EMA slope -0.13%/10h). RSI 64, trend efficiency 0.08 (choppy), price 1.8 ATR above the slow EMA, volume 1.5x average, 100% of crypto in uptrends, hourly volatility 1.15%.
 
 **Plan:** stop 1,640.31 (-2.5 ATR), target 1,765.98 (+4.0 ATR), trailing 2.5 ATR. Risking about $8.00 (0.8% of equity).
+
+## #33 CLOSE SHORT Crude oil - 2026-12-01 03:00 UTC
+**Result:** LOSS -6.43 USD (-0.82R) after 8h, exit by trailing stop @ 83.8532 (entry 82.5170)
+
+**What happened:** best point +0.3 ATR in our favour, worst -2.2 ATR against, exited at -2.0 ATR.
+
+**Why it failed:** The setup never worked: instead of continuing to fall, price turned against the trade almost immediately. Likely contributors: the market was choppy (trend efficiency 0.11); most other commodity instruments were trending the other way.
+
+**Tags:** immediate_reversal, choppy, against_market, short, commodity
