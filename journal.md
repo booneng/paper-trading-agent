@@ -791,3 +791,6 @@ In the 12h after exit price moved up to 2.2 ATR further in the trade's direction
 
 ## #39 FOLLOW-UP Gold
 In the 12h after exit price moved up to 0.1 ATR further in the trade's direction and 2.7 ATR against it. Price moved further against the position after the exit: getting out was right. Tag: good_exit
+
+## #40 FOLLOW-UP AUD/USD
+In the 12h after exit price moved up to 1.7 ATR further in the trade's direction and 1.4 ATR against it. No strong verdict on the exit.
