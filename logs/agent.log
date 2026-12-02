@@ -698,3 +698,5 @@
 [2026-12-02 03:07:20 UTC] Paper trading agent v2.2 started in /home/runner/work/paper-trading-agent/paper-trading-agent - strategy v6, 11 markets, longs on, shorts on, Yahoo client curl_cffi, equity $996.35. Paper money only.
 [2026-12-02 03:07:21 UTC] >> CLOSE #38 short NZD/USD @ 0.54310 (trailing stop) P&L -0.36 (-0.05R) - It was +2.2 ATR in profit but the gain was lost - the exits were too loose to protect it. Likely contributors: the market was choppy (trend efficiency 0.04).
 [2026-12-02 03:07:21 UTC] equity $991.46  free cash $245.64  v6  |  open: EUR/USD short, Gold short, AUD/USD short, Ethereum short
+[2026-12-02 04:19:59 UTC] Paper trading agent v2.2 started in /home/runner/work/paper-trading-agent/paper-trading-agent - strategy v6, 11 markets, longs on, shorts on, Yahoo client curl_cffi, equity $991.46. Paper money only.
+[2026-12-02 04:20:00 UTC] equity $990.86  free cash $245.64  v6  |  open: EUR/USD short, Gold short, AUD/USD short, Ethereum short
