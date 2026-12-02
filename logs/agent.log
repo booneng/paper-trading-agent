@@ -688,3 +688,5 @@
 [2026-12-01 23:13:27 UTC] Paper trading agent v2.2 started in /home/runner/work/paper-trading-agent/paper-trading-agent - strategy v6, 11 markets, longs on, shorts on, Yahoo client curl_cffi, equity $1,000.09. Paper money only.
 [2026-12-01 23:13:27 UTC] >> CLOSE #34 long Solana @ 72.1935 (trailing stop) P&L -1.80 (-0.22R) - It was +2.1 ATR in profit but the gain was lost - the exits were too loose to protect it. Likely contributors: the market was choppy (trend efficiency 0.08).
 [2026-12-01 23:13:28 UTC] equity $997.73  free cash $283.95  v6  |  open: EUR/USD short, NZD/USD short, Gold short, AUD/USD short
+[2026-12-02 00:16:00 UTC] Paper trading agent v2.2 started in /home/runner/work/paper-trading-agent/paper-trading-agent - strategy v6, 11 markets, longs on, shorts on, Yahoo client curl_cffi, equity $997.73. Paper money only.
+[2026-12-02 00:16:01 UTC] equity $992.87  free cash $283.95  v6  |  open: EUR/USD short, NZD/USD short, Gold short, AUD/USD short
