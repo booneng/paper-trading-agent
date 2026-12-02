@@ -35,7 +35,7 @@
       "params_version": 6,
       "mfe": 3.60664386365219,
       "mae": 0.0,
-      "bars": 21
+      "bars": 22
     },
     "ETH-USD": {
       "id": 41,
@@ -68,7 +68,7 @@
       "params_version": 6,
       "mfe": 0.40498288541749516,
       "mae": 2.458759463353344,
-      "bars": 10
+      "bars": 11
     },
     "HG=F": {
       "id": 42,
@@ -101,7 +101,7 @@
       "params_version": 6,
       "mfe": 0.8032253268684838,
       "mae": 0.7876084209931614,
-      "bars": 5
+      "bars": 6
     },
     "AUDUSD=X": {
       "id": 43,
@@ -133,8 +133,8 @@
       "thesis": "AUD/USD: fast EMA crossed ABOVE the slow EMA on this candle, price above the trend EMA (trend EMA slope -0.01%/10h). RSI 56, trend efficiency 0.03 (choppy), price 0.7 ATR above the slow EMA, 33% of forex in uptrends, hourly volatility 0.12%.",
       "params_version": 6,
       "mfe": 0.0,
-      "mae": 0.0,
-      "bars": 0
+      "mae": 0.9858566308594541,
+      "bars": 1
     }
   },
   "followups": [
@@ -148,9 +148,9 @@
       "atr": 0.0006613627312846303,
       "code": "trailing_stop",
       "win": false,
-      "bars": 9,
+      "bars": 10,
       "hi": 0.5437442064285278,
-      "lo": 0.5428292155265808
+      "lo": 0.5425641536712646
     },
     {
       "id": 39,
@@ -162,8 +162,8 @@
       "atr": 22.077861946385212,
       "code": "trailing_stop",
       "win": false,
-      "bars": 3,
-      "hi": 3662.5,
+      "bars": 4,
+      "hi": 3668.199951171875,
       "lo": 3646.0
     },
     {
@@ -176,36 +176,36 @@
       "atr": 0.0007896686091165403,
       "code": "trailing_stop",
       "win": false,
-      "bars": 2,
+      "bars": 3,
       "hi": 0.6639784853279559,
       "lo": 0.662778377532959
     }
   ],
   "last_candle": {
-    "BTC-USD": 1796209200,
-    "ETH-USD": 1796209200,
-    "SOL-USD": 1796209200,
-    "EURUSD=X": 1796209200,
-    "GBPUSD=X": 1796209200,
-    "AUDUSD=X": 1796209200,
-    "GC=F": 1796209200,
-    "NZDUSD=X": 1796209200,
-    "SI=F": 1796209200,
-    "CL=F": 1796209200,
-    "HG=F": 1796209200
+    "BTC-USD": 1796212800,
+    "ETH-USD": 1796212800,
+    "SOL-USD": 1796212800,
+    "EURUSD=X": 1796212800,
+    "GBPUSD=X": 1796212800,
+    "AUDUSD=X": 1796212800,
+    "GC=F": 1796212800,
+    "NZDUSD=X": 1796212800,
+    "SI=F": 1796212800,
+    "CL=F": 1796212800,
+    "HG=F": 1796212800
   },
   "last_prices": {
-    "BTC-USD": 59955.42,
-    "ETH-USD": 1679.74,
-    "SOL-USD": 72.48,
-    "EURUSD=X": 1.087074637413025,
-    "GBPUSD=X": 1.3030674457550049,
-    "AUDUSD=X": 0.6638343334197998,
-    "GC=F": 3659.39990234375,
-    "NZDUSD=X": 0.5435964465141296,
+    "BTC-USD": 59950.0,
+    "ETH-USD": 1682.01,
+    "SOL-USD": 72.32,
+    "EURUSD=X": 1.0866022109985352,
+    "GBPUSD=X": 1.302677035331726,
+    "AUDUSD=X": 0.6632179617881775,
+    "GC=F": 3666.199951171875,
+    "NZDUSD=X": 0.5425935983657837,
     "SI=F": 44.064998626708984,
-    "CL=F": 87.63999938964844,
-    "HG=F": 5.6570000648498535
+    "CL=F": 87.86000061035156,
+    "HG=F": 5.632500171661377
   },
   "equity_history": [
     {
@@ -1167,10 +1167,14 @@
     {
       "time": "2026-12-02 12:22 UTC",
       "equity": 981.18
+    },
+    {
+      "time": "2026-12-02 13:07 UTC",
+      "equity": 977.11
     }
   ],
   "skipped": {
-    "weak_volume": 49,
+    "weak_volume": 50,
     "rsi": 11,
     "no_cash": 9,
     "max_positions": 2
@@ -1178,17 +1182,17 @@
   "last_learn": 1796130452.0002854,
   "next_id": 44,
   "next_check": {
-    "BTC-USD": 1796216430,
-    "ETH-USD": 1796216430,
-    "SOL-USD": 1796216430,
-    "EURUSD=X": 1796216430,
-    "GBPUSD=X": 1796216430,
-    "AUDUSD=X": 1796216430,
-    "NZDUSD=X": 1796216430,
-    "GC=F": 1796216430,
-    "SI=F": 1796216430,
-    "CL=F": 1796216430,
-    "HG=F": 1796216430
+    "BTC-USD": 1796220030,
+    "ETH-USD": 1796220030,
+    "SOL-USD": 1796220030,
+    "EURUSD=X": 1796220030,
+    "GBPUSD=X": 1796220030,
+    "AUDUSD=X": 1796220030,
+    "NZDUSD=X": 1796220030,
+    "GC=F": 1796220030,
+    "SI=F": 1796220030,
+    "CL=F": 1796220030,
+    "HG=F": 1796220030
   },
   "src_pref": {
     "BTC-USD": 0,
