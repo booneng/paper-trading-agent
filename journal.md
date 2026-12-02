@@ -729,3 +729,12 @@ In the 12h after exit price moved up to 0.4 ATR further in the trade's direction
 **Why:** Copper: fast EMA crossed ABOVE the slow EMA 2h ago, price above the trend EMA (trend EMA slope +0.07%/10h). RSI 61, trend efficiency 0.14 (choppy), price 1.4 ATR above the slow EMA, volume 1.0x average, 75% of commodity in uptrends, hourly volatility 0.56%.
 
 **Plan:** stop 5.5597 (-2.5 ATR), target 5.7640 (+4.0 ATR), trailing 2.5 ATR. Risking about $7.60 (0.8% of equity).
+
+## #39 CLOSE SHORT Gold - 2026-12-02 08:00 UTC
+**Result:** LOSS -0.20 USD (-0.24R) after 15h, exit by trailing stop @ 3,647.33 (entry 3,635.17)
+
+**What happened:** best point +1.8 ATR in our favour, worst -0.8 ATR against, exited at -0.6 ATR.
+
+**Why it failed:** It was +1.8 ATR in profit but the gain was lost - the exits were too loose to protect it. Likely contributors: the market was choppy (trend efficiency 0.09).
+
+**Tags:** gave_back, choppy, short, commodity

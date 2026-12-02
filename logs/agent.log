@@ -709,3 +709,6 @@
 [2026-12-02 07:07:17 UTC] equity $984.50  free cash $139.53  v6  |  open: EUR/USD short, Gold short, AUD/USD short, Ethereum short, Copper long
 [2026-12-02 08:07:16 UTC] Paper trading agent v2.2 started in /home/runner/work/paper-trading-agent/paper-trading-agent - strategy v6, 11 markets, longs on, shorts on, Yahoo client curl_cffi, equity $984.50. Paper money only.
 [2026-12-02 08:07:18 UTC] equity $982.44  free cash $139.53  v6  |  open: EUR/USD short, Gold short, AUD/USD short, Ethereum short, Copper long
+[2026-12-02 09:18:19 UTC] Paper trading agent v2.2 started in /home/runner/work/paper-trading-agent/paper-trading-agent - strategy v6, 11 markets, longs on, shorts on, Yahoo client curl_cffi, equity $982.44. Paper money only.
+[2026-12-02 09:18:20 UTC] >> CLOSE #39 short Gold @ 3,647.33 (trailing stop) P&L -0.20 (-0.24R) - It was +1.8 ATR in profit but the gain was lost - the exits were too loose to protect it. Likely contributors: the market was choppy (trend efficiency 0.09).
+[2026-12-02 09:18:20 UTC] equity $983.66  free cash $150.19  v6  |  open: EUR/USD short, AUD/USD short, Ethereum short, Copper long
