@@ -753,3 +753,10 @@ In the 12h after exit price moved up to 1.2 ATR further in the trade's direction
 
 ## #34 FOLLOW-UP Solana
 In the 12h after exit price moved up to 1.9 ATR further in the trade's direction and 0.4 ATR against it. No strong verdict on the exit.
+
+## #43 OPEN LONG AUD/USD - 2026-12-02 11:00 UTC
+**Bought** 3611.19 @ 0.66393 ($2,397.59 exposure, 10x leverage, margin $239.76, strategy v6)
+
+**Why:** AUD/USD: fast EMA crossed ABOVE the slow EMA on this candle, price above the trend EMA (trend EMA slope -0.01%/10h). RSI 56, trend efficiency 0.03 (choppy), price 0.7 ATR above the slow EMA, 33% of forex in uptrends, hourly volatility 0.12%.
+
+**Plan:** stop 0.66190 (-2.5 ATR), target 0.66720 (+4.0 ATR), trailing 2.5 ATR. Risking about $7.36 (0.8% of equity).
