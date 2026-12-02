@@ -788,3 +788,6 @@ In the 12h after exit price moved up to 1.9 ATR further in the trade's direction
 
 ## #38 FOLLOW-UP NZD/USD
 In the 12h after exit price moved up to 2.2 ATR further in the trade's direction and 1.0 ATR against it. No strong verdict on the exit.
+
+## #39 FOLLOW-UP Gold
+In the 12h after exit price moved up to 0.1 ATR further in the trade's direction and 2.7 ATR against it. Price moved further against the position after the exit: getting out was right. Tag: good_exit
