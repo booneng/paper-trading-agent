@@ -738,3 +738,15 @@ In the 12h after exit price moved up to 0.4 ATR further in the trade's direction
 **Why it failed:** It was +1.8 ATR in profit but the gain was lost - the exits were too loose to protect it. Likely contributors: the market was choppy (trend efficiency 0.09).
 
 **Tags:** gave_back, choppy, short, commodity
+
+## #35 FOLLOW-UP Ethereum
+In the 12h after exit price moved up to 1.2 ATR further in the trade's direction and 1.4 ATR against it. No strong verdict on the exit.
+
+## #40 CLOSE SHORT AUD/USD - 2026-12-02 09:00 UTC
+**Result:** LOSS -5.60 USD (-0.75R) after 12h, exit by trailing stop @ 0.66398 (entry 0.66250)
+
+**What happened:** best point +2.0 ATR in our favour, worst -1.8 ATR against, exited at -1.9 ATR.
+
+**Why it failed:** It was +2.0 ATR in profit but the gain was lost - the exits were too loose to protect it. Likely contributors: the market was choppy (trend efficiency 0.03).
+
+**Tags:** gave_back, choppy, short, forex
