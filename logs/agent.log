@@ -729,3 +729,7 @@
 [2026-12-02 14:07:27 UTC] Current strategy v6: train -0.77% (DD 11.6%, 200 trades) | unseen +12.06% (DD 5.8%, 112 trades)
 [2026-12-02 14:07:28 UTC] No change adopted.
 [2026-12-02 14:07:28 UTC] Daily report written: /home/runner/work/paper-trading-agent/paper-trading-agent/reports/2026-12-02.md
+[2026-12-02 15:07:25 UTC] Paper trading agent v2.2 started in /home/runner/work/paper-trading-agent/paper-trading-agent - strategy v6, 11 markets, longs on, shorts on, Yahoo client curl_cffi, equity $982.62. Paper money only.
+[2026-12-02 15:07:26 UTC] >> CLOSE #37 short EUR/USD @ 1.0852 (target) P&L +6.39 (+1.55R) - The thesis played out: the downtrend carried price to the target. It won despite: the market was choppy (trend efficiency 0.03).
+[2026-12-02 15:07:26 UTC] >> LONG  #44 AUD/USD 3246.42 @ 0.66517 - AUD/USD: fast EMA crossed ABOVE the slow EMA on this candle, price above the trend EMA (trend EMA slope -0.00%/10h). RSI 62, trend efficiency 0.21 (moderate trend), price 1.9 ATR above the slow EMA, 33% of forex in uptrends, hourly volatility 0.14%.
+[2026-12-02 15:07:27 UTC] equity $983.70  free cash $377.44  v6  |  open: Ethereum short, Copper long, AUD/USD long
