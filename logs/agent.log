@@ -722,3 +722,10 @@
 [2026-12-02 12:22:22 UTC] equity $981.18  free cash $156.48  v6  |  open: EUR/USD short, Ethereum short, Copper long, AUD/USD long
 [2026-12-02 13:07:16 UTC] Paper trading agent v2.2 started in /home/runner/work/paper-trading-agent/paper-trading-agent - strategy v6, 11 markets, longs on, shorts on, Yahoo client curl_cffi, equity $981.18. Paper money only.
 [2026-12-02 13:07:19 UTC] equity $977.11  free cash $156.48  v6  |  open: EUR/USD short, Ethereum short, Copper long, AUD/USD long
+[2026-12-02 14:07:14 UTC] Paper trading agent v2.2 started in /home/runner/work/paper-trading-agent/paper-trading-agent - strategy v6, 11 markets, longs on, shorts on, Yahoo client curl_cffi, equity $977.11. Paper money only.
+[2026-12-02 14:07:15 UTC] >> CLOSE #43 long AUD/USD @ 0.66281 (trend reversal) P&L -4.06 (-0.55R) - The setup never worked: instead of continuing to rise, price turned against the trade almost immediately. Closed early when momentum reversed, which kept the loss small. Likely contributors: the market was choppy (trend efficiency 0.03); most other forex instruments were trending the other way.
+[2026-12-02 14:07:16 UTC] equity $982.62  free cash $392.19  v6  |  open: EUR/USD short, Ethereum short, Copper long
+[2026-12-02 14:07:16 UTC] Learning: loading 90 days of hourly prices for 11 markets...
+[2026-12-02 14:07:27 UTC] Current strategy v6: train -0.77% (DD 11.6%, 200 trades) | unseen +12.06% (DD 5.8%, 112 trades)
+[2026-12-02 14:07:28 UTC] No change adopted.
+[2026-12-02 14:07:28 UTC] Daily report written: /home/runner/work/paper-trading-agent/paper-trading-agent/reports/2026-12-02.md
