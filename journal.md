@@ -722,3 +722,10 @@ In the 12h after exit price moved up to 1.8 ATR further in the trade's direction
 
 ## #36 FOLLOW-UP AUD/USD
 In the 12h after exit price moved up to 0.4 ATR further in the trade's direction and 3.6 ATR against it. Price moved further against the position after the exit: getting out was right. Tag: good_exit
+
+## #42 OPEN LONG Copper - 2026-12-02 06:00 UTC
+**Bought** 94.0011 @ 5.6383 ($530.00 exposure, 5x leverage, margin $106.00, strategy v6)
+
+**Why:** Copper: fast EMA crossed ABOVE the slow EMA 2h ago, price above the trend EMA (trend EMA slope +0.07%/10h). RSI 61, trend efficiency 0.14 (choppy), price 1.4 ATR above the slow EMA, volume 1.0x average, 75% of commodity in uptrends, hourly volatility 0.56%.
+
+**Plan:** stop 5.5597 (-2.5 ATR), target 5.7640 (+4.0 ATR), trailing 2.5 ATR. Risking about $7.60 (0.8% of equity).
