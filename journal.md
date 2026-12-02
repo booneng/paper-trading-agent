@@ -703,3 +703,10 @@ In the 12h after exit price moved up to 1.8 ATR further in the trade's direction
 **Why it failed:** It was +2.1 ATR in profit but the gain was lost - the exits were too loose to protect it. Likely contributors: the market was choppy (trend efficiency 0.08).
 
 **Tags:** gave_back, choppy, long, crypto
+
+## #41 OPEN SHORT Ethereum - 2026-12-02 01:00 UTC
+**Sold short** 0.170867 @ 1,658.48 ($283.38 exposure, strategy v6)
+
+**Why:** Ethereum: fast EMA crossed BELOW the slow EMA 1h ago, price below the trend EMA (trend EMA slope +0.05%/10h). RSI 39, trend efficiency 0.33 (moderate trend), price 1.2 ATR below the slow EMA, volume 0.9x average, 100% of crypto in downtrends, hourly volatility 0.94%.
+
+**Plan:** stop 1,697.25 (+2.5 ATR), target 1,596.45 (-4.0 ATR), trailing 2.5 ATR. Risking about $7.19 (0.7% of equity).
