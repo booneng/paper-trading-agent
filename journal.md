@@ -750,3 +750,6 @@ In the 12h after exit price moved up to 1.2 ATR further in the trade's direction
 **Why it failed:** It was +2.0 ATR in profit but the gain was lost - the exits were too loose to protect it. Likely contributors: the market was choppy (trend efficiency 0.03).
 
 **Tags:** gave_back, choppy, short, forex
+
+## #34 FOLLOW-UP Solana
+In the 12h after exit price moved up to 1.9 ATR further in the trade's direction and 0.4 ATR against it. No strong verdict on the exit.
