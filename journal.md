@@ -710,3 +710,12 @@ In the 12h after exit price moved up to 1.8 ATR further in the trade's direction
 **Why:** Ethereum: fast EMA crossed BELOW the slow EMA 1h ago, price below the trend EMA (trend EMA slope +0.05%/10h). RSI 39, trend efficiency 0.33 (moderate trend), price 1.2 ATR below the slow EMA, volume 0.9x average, 100% of crypto in downtrends, hourly volatility 0.94%.
 
 **Plan:** stop 1,697.25 (+2.5 ATR), target 1,596.45 (-4.0 ATR), trailing 2.5 ATR. Risking about $7.19 (0.7% of equity).
+
+## #38 CLOSE SHORT NZD/USD - 2026-12-02 02:00 UTC
+**Result:** LOSS -0.36 USD (-0.05R) after 11h, exit by trailing stop @ 0.54310 (entry 0.54302)
+
+**What happened:** best point +2.2 ATR in our favour, worst -0.3 ATR against, exited at -0.1 ATR.
+
+**Why it failed:** It was +2.2 ATR in profit but the gain was lost - the exits were too loose to protect it. Likely contributors: the market was choppy (trend efficiency 0.04).
+
+**Tags:** gave_back, choppy, short, forex
