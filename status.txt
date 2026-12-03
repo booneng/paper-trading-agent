@@ -1,7 +1,8 @@
 
-Equity $980.19 (-1.98%)  free cash $585.01  strategy v6  agent 2.2  since 2026-11-19 15:01 UTC
-  OPEN #41 short Ethereum  entry 1,658.48 now 1,657.71 stop 1,681.87 target 1,596.45 uP&L -0.15
-  OPEN #42 long  Copper    entry 5.6383 now 5.6985 stop 5.6318 target 5.7640 uP&L +5.56
+Equity $978.57 (-2.14%)  free cash $328.70  strategy v6  agent 2.2  since 2026-11-19 15:01 UTC
+  OPEN #41 short Ethereum  entry 1,658.48 now 1,661.34 stop 1,681.87 target 1,596.45 uP&L -0.77
+  OPEN #42 long  Copper    entry 5.6383 now 5.6920 stop 5.6318 target 5.7640 uP&L +4.95
+  OPEN #45 short AUD/USD   entry 0.66255 now 0.66265 stop 0.66445 target 0.65951 uP&L -0.38
   Closed 42, win rate 33%, -0.02R avg, P&L -25.22
   Lessons: Trades with higher volume vs average (split at 1) did better: +0.07R vs -0.57R per trade. Trades with higher share of its asset class trending the same way (split at 1) did better: +0.14R vs -0.43R per trade. All long trades: 14 trades, win rate 7%, -0.59R avg, -53.91 USD. All short trades: 28 trades, win rate 46%, +0.26R avg, +28.69 USD. All crypto trades: 13 trades, win rate 31%, -0.36R avg, -32.92 USD. All forex trades: 23 trades, win rate 39%, +0.22R avg, +23.92 USD. All commodity trades: 6 trades, win rate 17%, -0.21R avg, -16.22 USD. 'most of its asset class trended the other way' trades lose: 5 trades, win rate 0%, -0.72R each, -27.42 USD total. 'entered late / overextended' trades lose: 5 trades, win rate 20%, -0.51R each, -12.59 USD total.
 

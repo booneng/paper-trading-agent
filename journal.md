@@ -803,3 +803,13 @@ In the 12h after exit price moved up to 1.7 ATR further in the trade's direction
 **Why it failed:** The setup never worked: instead of continuing to rise, price turned against the trade almost immediately. Likely contributors: most other forex instruments were trending the other way.
 
 **Tags:** immediate_reversal, against_market, long, forex
+
+## #43 FOLLOW-UP AUD/USD
+In the 12h after exit price moved up to 2.8 ATR further in the trade's direction and 0.4 ATR against it. No strong verdict on the exit.
+
+## #45 OPEN SHORT AUD/USD - 2026-12-03 03:00 UTC
+**Sold short** 3868.55 @ 0.66255 ($2,563.10 exposure, 10x leverage, margin $256.31, strategy v6)
+
+**Why:** AUD/USD: fast EMA crossed BELOW the slow EMA on this candle, price below the trend EMA (trend EMA slope +0.00%/10h). RSI 42, trend efficiency 0.09 (choppy), price 1.2 ATR below the slow EMA, 100% of forex in downtrends, hourly volatility 0.12%.
+
+**Plan:** stop 0.66445 (+2.5 ATR), target 0.65951 (-4.0 ATR), trailing 2.5 ATR. Risking about $7.35 (0.7% of equity).
