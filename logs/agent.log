@@ -788,3 +788,5 @@
 [2026-12-03 15:07:34 UTC] Current strategy v6: train -2.25% (DD 11.5%, 200 trades) | unseen +12.37% (DD 6.2%, 115 trades)
 [2026-12-03 15:07:34 UTC] No change adopted.
 [2026-12-03 15:07:34 UTC] Daily report written: /home/runner/work/paper-trading-agent/paper-trading-agent/reports/2026-12-03.md
+[2026-12-03 16:07:13 UTC] Paper trading agent v2.2 started in /home/runner/work/paper-trading-agent/paper-trading-agent - strategy v6, 11 markets, longs on, shorts on, Yahoo client curl_cffi, equity $985.39. Paper money only.
+[2026-12-03 16:07:14 UTC] equity $984.37  free cash $727.26  v6  |  open: AUD/USD short
