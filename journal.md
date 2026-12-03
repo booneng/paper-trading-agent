@@ -825,3 +825,12 @@ In the 12h after exit price moved up to 3.9 ATR further in the trade's direction
 **Why it worked:** The thesis played out: the downtrend carried price to the target.
 
 **Tags:** clean_win, short, crypto
+
+## #42 CLOSE LONG Copper - 2026-12-03 11:00 UTC
+**Result:** LOSS -1.03 USD (-0.14R) after 27h, exit by trailing stop @ 5.6296 (entry 5.6383)
+
+**What happened:** best point +2.9 ATR in our favour, worst -0.9 ATR against, exited at -0.3 ATR.
+
+**Why it failed:** It was +2.9 ATR in profit but the gain was lost - the exits were too loose to protect it. Likely contributors: the market was choppy (trend efficiency 0.14).
+
+**Tags:** gave_back, choppy, long, commodity
