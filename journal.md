@@ -794,3 +794,12 @@ In the 12h after exit price moved up to 0.1 ATR further in the trade's direction
 
 ## #40 FOLLOW-UP AUD/USD
 In the 12h after exit price moved up to 1.7 ATR further in the trade's direction and 1.4 ATR against it. No strong verdict on the exit.
+
+## #44 CLOSE LONG AUD/USD - 2026-12-03 01:00 UTC
+**Result:** LOSS -8.37 USD (-1.13R) after 9h, exit by stop loss @ 0.66259 (entry 0.66517)
+
+**What happened:** best point +0.0 ATR in our favour, worst -2.7 ATR against, exited at -2.8 ATR.
+
+**Why it failed:** The setup never worked: instead of continuing to rise, price turned against the trade almost immediately. Likely contributors: most other forex instruments were trending the other way.
+
+**Tags:** immediate_reversal, against_market, long, forex
