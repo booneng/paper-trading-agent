@@ -837,3 +837,6 @@ In the 12h after exit price moved up to 3.9 ATR further in the trade's direction
 
 ## #44 FOLLOW-UP AUD/USD
 In the 12h after exit price moved up to 1.4 ATR further in the trade's direction and 2.2 ATR against it. Price moved further against the position after the exit: getting out was right. Tag: good_exit
+
+## #41 FOLLOW-UP Ethereum
+In the 12h after exit price moved up to 7.8 ATR further in the trade's direction and 1.7 ATR against it. The move kept going after the exit: the exit was early. Tag: exited_early
