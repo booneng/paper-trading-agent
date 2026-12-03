@@ -760,3 +760,5 @@
 [2026-12-03 04:07:14 UTC] >> SHORT #45 AUD/USD 3868.55 @ 0.66255 - AUD/USD: fast EMA crossed BELOW the slow EMA on this candle, price below the trend EMA (trend EMA slope +0.00%/10h). RSI 42, trend efficiency 0.09 (choppy), price 1.2 ATR below the slow EMA, 100% of forex in downtrends, hourly volatility 0.12%.
 [2026-12-03 04:07:15 UTC] equity $978.57  free cash $328.70  v6  |  open: Ethereum short, Copper long, AUD/USD short
 [2026-12-03 04:52:31 UTC] Paper trading agent v2.2 started in /home/runner/work/paper-trading-agent/paper-trading-agent - strategy v6, 11 markets, longs on, shorts on, Yahoo client curl_cffi, equity $978.57. Paper money only.
+[2026-12-03 05:15:04 UTC] Paper trading agent v2.2 started in /home/runner/work/paper-trading-agent/paper-trading-agent - strategy v6, 11 markets, longs on, shorts on, Yahoo client curl_cffi, equity $978.57. Paper money only.
+[2026-12-03 05:15:06 UTC] equity $984.40  free cash $328.70  v6  |  open: Ethereum short, Copper long, AUD/USD short

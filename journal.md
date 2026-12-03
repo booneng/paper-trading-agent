@@ -813,3 +813,6 @@ In the 12h after exit price moved up to 2.8 ATR further in the trade's direction
 **Why:** AUD/USD: fast EMA crossed BELOW the slow EMA on this candle, price below the trend EMA (trend EMA slope +0.00%/10h). RSI 42, trend efficiency 0.09 (choppy), price 1.2 ATR below the slow EMA, 100% of forex in downtrends, hourly volatility 0.12%.
 
 **Plan:** stop 0.66445 (+2.5 ATR), target 0.65951 (-4.0 ATR), trailing 2.5 ATR. Risking about $7.35 (0.7% of equity).
+
+## #37 FOLLOW-UP EUR/USD
+In the 12h after exit price moved up to 3.9 ATR further in the trade's direction and 1.2 ATR against it. The move kept going after the exit: the exit was early. Tag: exited_early
