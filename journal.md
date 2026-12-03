@@ -816,3 +816,12 @@ In the 12h after exit price moved up to 2.8 ATR further in the trade's direction
 
 ## #37 FOLLOW-UP EUR/USD
 In the 12h after exit price moved up to 3.9 ATR further in the trade's direction and 1.2 ATR against it. The move kept going after the exit: the exit was early. Tag: exited_early
+
+## #41 CLOSE SHORT Ethereum - 2026-12-03 05:00 UTC
+**Result:** WIN +9.82 USD (+1.36R) (incl. $0.09 short borrow fee) after 28h, exit by target @ 1,597.25 (entry 1,658.48)
+
+**What happened:** best point +5.0 ATR in our favour, worst -2.5 ATR against, exited at +3.9 ATR.
+
+**Why it worked:** The thesis played out: the downtrend carried price to the target.
+
+**Tags:** clean_win, short, crypto
