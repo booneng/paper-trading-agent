@@ -834,3 +834,6 @@ In the 12h after exit price moved up to 3.9 ATR further in the trade's direction
 **Why it failed:** It was +2.9 ATR in profit but the gain was lost - the exits were too loose to protect it. Likely contributors: the market was choppy (trend efficiency 0.14).
 
 **Tags:** gave_back, choppy, long, commodity
+
+## #44 FOLLOW-UP AUD/USD
+In the 12h after exit price moved up to 1.4 ATR further in the trade's direction and 2.2 ATR against it. Price moved further against the position after the exit: getting out was right. Tag: good_exit
