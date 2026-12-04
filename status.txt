@@ -1,6 +1,6 @@
 
-Equity $986.58 (-1.34%)  free cash $727.26  strategy v6  agent 2.2  since 2026-11-19 15:01 UTC
-  OPEN #45 short AUD/USD   entry 0.66255 now 0.66177 stop 0.66331 target 0.65951 uP&L +3.01
+Equity $982.34 (-1.77%)  free cash $727.26  strategy v6  agent 2.2  since 2026-11-19 15:01 UTC
+  OPEN #45 short AUD/USD   entry 0.66255 now 0.66287 stop 0.66331 target 0.65951 uP&L -1.23
   Closed 44, win rate 34%, +0.01R avg, P&L -16.43
   Lessons: Trades with lower RSI in the trade's direction (split at 61.4) did better: +0.16R vs -0.14R per trade. Trades with higher volume vs average (split at 1) did better: +0.06R vs -0.29R per trade. Trades with higher share of its asset class trending the same way (split at 1) did better: +0.18R vs -0.41R per trade. All long trades: 15 trades, win rate 7%, -0.56R avg, -54.93 USD. All short trades: 29 trades, win rate 48%, +0.30R avg, +38.50 USD. All crypto trades: 14 trades, win rate 36%, -0.23R avg, -23.10 USD. All forex trades: 23 trades, win rate 39%, +0.22R avg, +23.92 USD. All commodity trades: 7 trades, win rate 14%, -0.20R avg, -17.25 USD. 'most of its asset class trended the other way' trades lose: 5 trades, win rate 0%, -0.72R each, -27.42 USD total. 'entered late / overextended' trades lose: 5 trades, win rate 20%, -0.51R each, -12.59 USD total.
 
