@@ -852,3 +852,13 @@ In the 12h after exit price moved up to 2.7 ATR further in the trade's direction
 **Why it worked:** The thesis played out: the downtrend carried price to the target. It won despite: the market was choppy (trend efficiency 0.09).
 
 **Tags:** clean_win, choppy, short, forex
+
+## #45 FOLLOW-UP AUD/USD
+In the 12h after exit price moved up to 5.2 ATR further in the trade's direction and 1.2 ATR against it. The move kept going after the exit: the exit was early. Tag: exited_early
+
+## #46 OPEN LONG Silver - 2026-12-04 17:00 UTC
+**Bought** 5.34097 @ 46.2985 ($247.28 exposure, 5x leverage, margin $49.46, strategy v6)
+
+**Why:** Silver: fast EMA crossed ABOVE the slow EMA on this candle, price above the trend EMA (trend EMA slope +0.13%/10h). RSI 64, trend efficiency 0.01 (choppy), price 2.2 ATR above the slow EMA, volume 1.2x average, 100% of commodity in uptrends, hourly volatility 1.21%.
+
+**Plan:** stop 44.9014 (-2.5 ATR), target 48.5339 (+4.0 ATR), trailing 2.5 ATR. Risking about $7.56 (0.8% of equity).

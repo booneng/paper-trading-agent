@@ -847,3 +847,6 @@
 [2026-12-04 16:12:58 UTC] Daily report written: /home/runner/work/paper-trading-agent/paper-trading-agent/reports/2026-12-04.md
 [2026-12-04 17:17:52 UTC] Paper trading agent v2.2 started in /home/runner/work/paper-trading-agent/paper-trading-agent - strategy v6, 11 markets, longs on, shorts on, Yahoo client curl_cffi, equity $994.94. Paper money only.
 [2026-12-04 17:17:53 UTC] equity $994.94  free cash $994.94  v6  |  open: -
+[2026-12-04 18:09:04 UTC] Paper trading agent v2.2 started in /home/runner/work/paper-trading-agent/paper-trading-agent - strategy v6, 11 markets, longs on, shorts on, Yahoo client curl_cffi, equity $994.94. Paper money only.
+[2026-12-04 18:09:06 UTC] >> LONG  #46 Silver 5.34097 @ 46.2985 - Silver: fast EMA crossed ABOVE the slow EMA on this candle, price above the trend EMA (trend EMA slope +0.13%/10h). RSI 64, trend efficiency 0.01 (choppy), price 2.2 ATR above the slow EMA, volume 1.2x average, 100% of commodity in uptrends, hourly volatility 1.21%.
+[2026-12-04 18:09:06 UTC] equity $994.79  free cash $945.44  v6  |  open: Silver long
