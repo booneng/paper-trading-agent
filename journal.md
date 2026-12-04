@@ -840,3 +840,6 @@ In the 12h after exit price moved up to 1.4 ATR further in the trade's direction
 
 ## #41 FOLLOW-UP Ethereum
 In the 12h after exit price moved up to 7.8 ATR further in the trade's direction and 1.7 ATR against it. The move kept going after the exit: the exit was early. Tag: exited_early
+
+## #42 FOLLOW-UP Copper
+In the 12h after exit price moved up to 2.7 ATR further in the trade's direction and 0.4 ATR against it. No strong verdict on the exit.
