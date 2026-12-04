@@ -843,3 +843,12 @@ In the 12h after exit price moved up to 7.8 ATR further in the trade's direction
 
 ## #42 FOLLOW-UP Copper
 In the 12h after exit price moved up to 2.7 ATR further in the trade's direction and 0.4 ATR against it. No strong verdict on the exit.
+
+## #45 CLOSE SHORT AUD/USD - 2026-12-04 05:00 UTC
+**Result:** WIN +11.37 USD (+1.55R) after 26h, exit by target @ 0.65961 (entry 0.66255)
+
+**What happened:** best point +5.2 ATR in our favour, worst -1.7 ATR against, exited at +3.9 ATR.
+
+**Why it worked:** The thesis played out: the downtrend carried price to the target. It won despite: the market was choppy (trend efficiency 0.09).
+
+**Tags:** clean_win, choppy, short, forex
