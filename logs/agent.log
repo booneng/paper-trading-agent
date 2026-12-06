@@ -952,3 +952,9 @@
 [2026-12-06 15:12:52 UTC] equity $993.95  free cash $945.44  v6  |  open: Silver long
 [2026-12-06 16:14:19 UTC] Paper trading agent v2.2 started in /home/runner/work/paper-trading-agent/paper-trading-agent - strategy v6, 11 markets, longs on, shorts on, Yahoo client curl_cffi, equity $993.95. Paper money only.
 [2026-12-06 16:14:20 UTC] equity $993.95  free cash $945.44  v6  |  open: Silver long
+[2026-12-06 17:07:14 UTC] Paper trading agent v2.2 started in /home/runner/work/paper-trading-agent/paper-trading-agent - strategy v6, 11 markets, longs on, shorts on, Yahoo client curl_cffi, equity $993.95. Paper money only.
+[2026-12-06 17:07:15 UTC] equity $993.95  free cash $945.44  v6  |  open: Silver long
+[2026-12-06 17:07:15 UTC] Learning: loading 90 days of hourly prices for 11 markets...
+[2026-12-06 17:07:25 UTC] Current strategy v6: train +3.00% (DD 11.6%, 203 trades) | unseen +10.68% (DD 6.2%, 103 trades)
+[2026-12-06 17:07:26 UTC] No change adopted.
+[2026-12-06 17:07:26 UTC] Daily report written: /home/runner/work/paper-trading-agent/paper-trading-agent/reports/2026-12-06.md
