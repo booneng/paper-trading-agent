@@ -1,6 +1,6 @@
 
-Equity $993.95 (-0.60%)  free cash $945.44  strategy v6  agent 2.2  since 2026-11-19 15:01 UTC
-  OPEN #46 long  Silver    entry 46.2985 now 46.1230 stop 45.3399 target 48.5339 uP&L -0.99
+Equity $999.17 (-0.08%)  free cash $945.44  strategy v6  agent 2.2  since 2026-11-19 15:01 UTC
+  OPEN #46 long  Silver    entry 46.2985 now 47.1000 stop 45.7215 target 48.5339 uP&L +4.23
   Closed 45, win rate 36%, +0.04R avg, P&L -5.06
   Lessons: Trades with higher volume vs average (split at 1) did better: +0.10R vs -0.29R per trade. Trades with higher share of its asset class trending the same way (split at 1) did better: +0.22R vs -0.41R per trade. All long trades: 15 trades, win rate 7%, -0.56R avg, -54.93 USD. All short trades: 30 trades, win rate 50%, +0.34R avg, +49.88 USD. All crypto trades: 14 trades, win rate 36%, -0.23R avg, -23.10 USD. All forex trades: 24 trades, win rate 42%, +0.27R avg, +35.29 USD. All commodity trades: 7 trades, win rate 14%, -0.20R avg, -17.25 USD. 'most of its asset class trended the other way' trades lose: 5 trades, win rate 0%, -0.72R each, -27.42 USD total. 'entered late / overextended' trades lose: 5 trades, win rate 20%, -0.51R each, -12.59 USD total.
 
