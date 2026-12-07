@@ -871,3 +871,10 @@ In the 12h after exit price moved up to 5.2 ATR further in the trade's direction
 **Why it failed:** It was +2.0 ATR in profit but the gain was lost - the exits were too loose to protect it. Likely contributors: the market was choppy (trend efficiency 0.01); entry was late, 2.2 ATR beyond the slow EMA.
 
 **Tags:** gave_back, choppy, extended, long, commodity
+
+## #47 OPEN SHORT Crude oil - 2026-12-07 12:00 UTC
+**Sold short** 5.5003 @ 83.0668 ($456.89 exposure, 5x leverage, margin $91.38, strategy v6)
+
+**Why:** Crude oil: fast EMA crossed BELOW the slow EMA on this candle, price below the trend EMA (trend EMA slope -0.07%/10h). RSI 41, trend efficiency 0.16 (choppy), price 1.2 ATR below the slow EMA, volume 0.9x average, 33% of commodity in downtrends, hourly volatility 0.65%.
+
+**Plan:** stop 84.4190 (+2.5 ATR), target 80.9032 (-4.0 ATR), trailing 2.5 ATR. Risking about $7.62 (0.8% of equity).
