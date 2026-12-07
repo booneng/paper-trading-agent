@@ -862,3 +862,12 @@ In the 12h after exit price moved up to 5.2 ATR further in the trade's direction
 **Why:** Silver: fast EMA crossed ABOVE the slow EMA on this candle, price above the trend EMA (trend EMA slope +0.13%/10h). RSI 64, trend efficiency 0.01 (choppy), price 2.2 ATR above the slow EMA, volume 1.2x average, 100% of commodity in uptrends, hourly volatility 1.21%.
 
 **Plan:** stop 44.9014 (-2.5 ATR), target 48.5339 (+4.0 ATR), trailing 2.5 ATR. Risking about $7.56 (0.8% of equity).
+
+## #46 CLOSE LONG Silver - 2026-12-07 05:00 UTC
+**Result:** LOSS -3.28 USD (-0.43R) after 11h, exit by trailing stop @ 45.7032 (entry 46.2985)
+
+**What happened:** best point +2.0 ATR in our favour, worst -1.1 ATR against, exited at -1.1 ATR.
+
+**Why it failed:** It was +2.0 ATR in profit but the gain was lost - the exits were too loose to protect it. Likely contributors: the market was choppy (trend efficiency 0.01); entry was late, 2.2 ATR beyond the slow EMA.
+
+**Tags:** gave_back, choppy, extended, long, commodity

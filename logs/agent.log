@@ -984,3 +984,6 @@
 [2026-12-07 04:07:18 UTC] equity $993.11  free cash $945.44  v6  |  open: Silver long
 [2026-12-07 05:07:14 UTC] Paper trading agent v2.2 started in /home/runner/work/paper-trading-agent/paper-trading-agent - strategy v6, 11 markets, longs on, shorts on, Yahoo client curl_cffi, equity $993.11. Paper money only.
 [2026-12-07 05:07:15 UTC] equity $994.87  free cash $945.44  v6  |  open: Silver long
+[2026-12-07 06:07:15 UTC] Paper trading agent v2.2 started in /home/runner/work/paper-trading-agent/paper-trading-agent - strategy v6, 11 markets, longs on, shorts on, Yahoo client curl_cffi, equity $994.87. Paper money only.
+[2026-12-07 06:07:16 UTC] >> CLOSE #46 long Silver @ 45.7032 (trailing stop) P&L -3.28 (-0.43R) - It was +2.0 ATR in profit but the gain was lost - the exits were too loose to protect it. Likely contributors: the market was choppy (trend efficiency 0.01); entry was late, 2.2 ATR beyond the slow EMA.
+[2026-12-07 06:07:16 UTC] equity $991.66  free cash $991.66  v6  |  open: -
