@@ -888,3 +888,10 @@ In the 12h after exit price moved up to 1.2 ATR further in the trade's direction
 **Why:** Silver: fast EMA crossed BELOW the slow EMA 2h ago, price below the trend EMA (trend EMA slope +0.21%/10h). RSI 38, trend efficiency 0.31 (moderate trend), price 1.5 ATR below the slow EMA, volume 0.9x average, 50% of commodity in downtrends, hourly volatility 1.05%.
 
 **Plan:** stop 45.9791 (+2.5 ATR), target 42.9058 (-4.0 ATR), trailing 2.5 ATR. Risking about $7.58 (0.8% of equity).
+
+## #49 OPEN SHORT Solana - 2026-12-07 18:00 UTC
+**Sold short** 2.87853 @ 59.6002 ($171.56 exposure, strategy v6)
+
+**Why:** Solana: fast EMA crossed BELOW the slow EMA on this candle, price below the trend EMA (trend EMA slope -0.34%/10h). RSI 40, trend efficiency 0.10 (choppy), price 1.3 ATR below the slow EMA, volume 1.2x average, 100% of crypto in downtrends, hourly volatility 1.74%.
+
+**Plan:** stop 62.1984 (+2.5 ATR), target 55.4430 (-4.0 ATR), trailing 2.5 ATR. Risking about $7.82 (0.8% of equity).
