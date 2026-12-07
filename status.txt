@@ -1,6 +1,7 @@
 
-Equity $995.79 (-0.42%)  free cash $900.19  strategy v6  agent 2.2  since 2026-11-19 15:01 UTC
-  OPEN #47 short Crude oil entry 83.0668 now 82.3000 stop 83.7710 target 80.9032 uP&L +4.13
+Equity $997.21 (-0.28%)  free cash $843.53  strategy v6  agent 2.2  since 2026-11-19 15:01 UTC
+  OPEN #47 short Crude oil entry 83.0668 now 82.0100 stop 83.4652 target 80.9032 uP&L +5.72
+  OPEN #48 short Silver    entry 44.7971 now 44.8150 stop 45.9791 target 42.9058 uP&L -0.17
   Closed 46, win rate 35%, +0.03R avg, P&L -8.34
   Lessons: Trades with lower RSI in the trade's direction (split at 61.4) did better: +0.22R vs -0.16R per trade. Trades with higher volume vs average (split at 1) did better: +0.09R vs -0.29R per trade. Trades with higher share of its asset class trending the same way (split at 1) did better: +0.20R vs -0.41R per trade. All long trades: 16 trades, win rate 6%, -0.55R avg, -58.21 USD. All short trades: 30 trades, win rate 50%, +0.34R avg, +49.88 USD. All crypto trades: 14 trades, win rate 36%, -0.23R avg, -23.10 USD. All forex trades: 24 trades, win rate 42%, +0.27R avg, +35.29 USD. All commodity trades: 8 trades, win rate 12%, -0.23R avg, -20.53 USD. 'most of its asset class trended the other way' trades lose: 5 trades, win rate 0%, -0.72R each, -27.42 USD total. 'entered late / overextended' trades lose: 6 trades, win rate 17%, -0.49R each, -15.87 USD total.
 

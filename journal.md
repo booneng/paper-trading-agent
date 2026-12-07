@@ -878,3 +878,13 @@ In the 12h after exit price moved up to 5.2 ATR further in the trade's direction
 **Why:** Crude oil: fast EMA crossed BELOW the slow EMA on this candle, price below the trend EMA (trend EMA slope -0.07%/10h). RSI 41, trend efficiency 0.16 (choppy), price 1.2 ATR below the slow EMA, volume 0.9x average, 33% of commodity in downtrends, hourly volatility 0.65%.
 
 **Plan:** stop 84.4190 (+2.5 ATR), target 80.9032 (-4.0 ATR), trailing 2.5 ATR. Risking about $7.62 (0.8% of equity).
+
+## #46 FOLLOW-UP Silver
+In the 12h after exit price moved up to 1.2 ATR further in the trade's direction and 1.7 ATR against it. No strong verdict on the exit.
+
+## #48 OPEN SHORT Silver - 2026-12-07 17:00 UTC
+**Sold short** 6.31828 @ 44.7971 ($283.04 exposure, 5x leverage, margin $56.61, strategy v6)
+
+**Why:** Silver: fast EMA crossed BELOW the slow EMA 2h ago, price below the trend EMA (trend EMA slope +0.21%/10h). RSI 38, trend efficiency 0.31 (moderate trend), price 1.5 ATR below the slow EMA, volume 0.9x average, 50% of commodity in downtrends, hourly volatility 1.05%.
+
+**Plan:** stop 45.9791 (+2.5 ATR), target 42.9058 (-4.0 ATR), trailing 2.5 ATR. Risking about $7.58 (0.8% of equity).

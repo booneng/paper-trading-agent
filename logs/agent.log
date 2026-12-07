@@ -1011,3 +1011,10 @@
 [2026-12-07 16:07:26 UTC] equity $992.38  free cash $900.19  v6  |  open: Crude oil short
 [2026-12-07 17:07:10 UTC] Paper trading agent v2.2 started in /home/runner/work/paper-trading-agent/paper-trading-agent - strategy v6, 11 markets, longs on, shorts on, Yahoo client curl_cffi, equity $992.38. Paper money only.
 [2026-12-07 17:07:12 UTC] equity $995.79  free cash $900.19  v6  |  open: Crude oil short
+[2026-12-07 18:07:11 UTC] Paper trading agent v2.2 started in /home/runner/work/paper-trading-agent/paper-trading-agent - strategy v6, 11 markets, longs on, shorts on, Yahoo client curl_cffi, equity $995.79. Paper money only.
+[2026-12-07 18:07:12 UTC] >> SHORT #48 Silver 6.31828 @ 44.7971 - Silver: fast EMA crossed BELOW the slow EMA 2h ago, price below the trend EMA (trend EMA slope +0.21%/10h). RSI 38, trend efficiency 0.31 (moderate trend), price 1.5 ATR below the slow EMA, volume 0.9x average, 50% of commodity in downtrends, hourly volatility 1.05%.
+[2026-12-07 18:07:12 UTC] equity $997.21  free cash $843.53  v6  |  open: Crude oil short, Silver short
+[2026-12-07 18:07:12 UTC] Learning: loading 90 days of hourly prices for 11 markets...
+[2026-12-07 18:07:23 UTC] Current strategy v6: train +0.40% (DD 11.6%, 208 trades) | unseen +13.72% (DD 6.2%, 95 trades)
+[2026-12-07 18:07:24 UTC] No change adopted.
+[2026-12-07 18:07:24 UTC] Daily report written: /home/runner/work/paper-trading-agent/paper-trading-agent/reports/2026-12-07.md
