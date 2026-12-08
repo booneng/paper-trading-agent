@@ -943,3 +943,12 @@ In the 12h after exit price moved up to 1.2 ATR further in the trade's direction
 **Why it failed:** The setup never worked: instead of continuing to fall, price turned against the trade almost immediately. Closed early when momentum reversed, which kept the loss small. Likely contributors: the market was choppy (trend efficiency 0.13).
 
 **Tags:** immediate_reversal, choppy, short, forex
+
+## #50 CLOSE SHORT AUD/USD - 2026-12-08 07:00 UTC
+**Result:** WIN +0.90 USD (+0.12R) after 12h, exit by trailing stop @ 0.65833 (entry 0.65858)
+
+**What happened:** best point +3.9 ATR in our favour, worst -0.7 ATR against, exited at +0.3 ATR.
+
+**Why it worked:** The trend ran +3.9 ATR our way and the trailing stop locked in part of it, but 3.6 ATR of open profit was given back. It won despite: the market was choppy (trend efficiency 0.01).
+
+**Tags:** gave_back, choppy, short, forex
