@@ -1065,3 +1065,6 @@
 [2026-12-08 13:11:00 UTC] equity $990.23  free cash $300.63  v6  |  open: Solana short, Ethereum short, EUR/USD short
 [2026-12-08 14:12:03 UTC] Paper trading agent v2.2 started in /home/runner/work/paper-trading-agent/paper-trading-agent - strategy v6, 11 markets, longs on, shorts on, Yahoo client curl_cffi, equity $990.23. Paper money only.
 [2026-12-08 14:12:04 UTC] equity $989.58  free cash $300.63  v6  |  open: Solana short, Ethereum short, EUR/USD short
+[2026-12-08 15:08:25 UTC] Paper trading agent v2.2 started in /home/runner/work/paper-trading-agent/paper-trading-agent - strategy v6, 11 markets, longs on, shorts on, Yahoo client curl_cffi, equity $989.58. Paper money only.
+[2026-12-08 15:08:26 UTC] >> SHORT #54 Copper 114.165 @ 5.5723 - Copper: fast EMA crossed BELOW the slow EMA on this candle, price below the trend EMA (trend EMA slope -0.00%/10h). RSI 42, trend efficiency 0.13 (choppy), price 1.0 ATR below the slow EMA, volume 1.7x average, 50% of commodity in downtrends, hourly volatility 0.47%.
+[2026-12-08 15:08:26 UTC] equity $995.50  free cash $173.27  v6  |  open: Solana short, Ethereum short, EUR/USD short, Copper short

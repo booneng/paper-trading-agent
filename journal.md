@@ -962,3 +962,10 @@ In the 12h after exit price moved up to 1.2 ATR further in the trade's direction
 
 ## #47 FOLLOW-UP Crude oil
 In the 12h after exit price moved up to 0.1 ATR further in the trade's direction and 3.2 ATR against it. Price moved further against the position after the exit: getting out was right. Tag: good_exit
+
+## #54 OPEN SHORT Copper - 2026-12-08 14:00 UTC
+**Sold short** 114.165 @ 5.5723 ($636.16 exposure, 5x leverage, margin $127.23, strategy v6)
+
+**Why:** Copper: fast EMA crossed BELOW the slow EMA on this candle, price below the trend EMA (trend EMA slope -0.00%/10h). RSI 42, trend efficiency 0.13 (choppy), price 1.0 ATR below the slow EMA, volume 1.7x average, 50% of commodity in downtrends, hourly volatility 0.47%.
+
+**Plan:** stop 5.6377 (+2.5 ATR), target 5.4676 (-4.0 ATR), trailing 2.5 ATR. Risking about $7.72 (0.8% of equity).
