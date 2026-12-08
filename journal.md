@@ -927,3 +927,10 @@ In the 12h after exit price moved up to 1.2 ATR further in the trade's direction
 **Why it failed:** The setup never worked: instead of continuing to fall, price turned against the trade almost immediately. Entry conditions looked healthy, so this is likely normal noise - a loss the strategy expects to take.
 
 **Tags:** immediate_reversal, short, commodity
+
+## #52 OPEN SHORT GBP/USD - 2026-12-08 05:00 UTC
+**Sold short** 2546.07 @ 1.2985 ($3,306.01 exposure, 10x leverage, margin $330.60, strategy v6)
+
+**Why:** GBP/USD: fast EMA crossed BELOW the slow EMA on this candle, price below the trend EMA (trend EMA slope -0.01%/10h). RSI 46, trend efficiency 0.13 (choppy), price 0.4 ATR below the slow EMA, 50% of forex in downtrends, hourly volatility 0.08%.
+
+**Plan:** stop 1.3011 (+2.5 ATR), target 1.2943 (-4.0 ATR), trailing 2.5 ATR. Risking about $6.64 (0.7% of equity).
