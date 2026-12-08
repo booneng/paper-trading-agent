@@ -988,3 +988,10 @@ In the 12h after exit price moved up to 2.0 ATR further in the trade's direction
 **Why:** Silver: fast EMA crossed BELOW the slow EMA on this candle, price below the trend EMA (trend EMA slope +0.22%/10h). RSI 40, trend efficiency 0.05 (choppy), price 1.2 ATR below the slow EMA, volume 2.4x average, 50% of commodity in downtrends, hourly volatility 0.88%.
 
 **Plan:** stop 46.1341 (+2.5 ATR), target 43.5414 (-4.0 ATR), trailing 2.5 ATR. Risking about $7.57 (0.8% of equity).
+
+## #56 OPEN SHORT Bitcoin - 2026-12-08 16:00 UTC
+**Sold short** 0.00514014 @ 46,218.20 ($237.57 exposure, strategy v6)
+
+**Why:** Bitcoin: fast EMA crossed BELOW the slow EMA on this candle, price below the trend EMA (trend EMA slope -0.28%/10h). RSI 36, trend efficiency 0.34 (moderate trend), price 1.6 ATR below the slow EMA, volume 1.7x average, 100% of crypto in downtrends, hourly volatility 1.25%.
+
+**Plan:** stop 47,664.98 (+2.5 ATR), target 43,903.35 (-4.0 ATR), trailing 2.5 ATR. Risking about $7.91 (0.8% of equity).
