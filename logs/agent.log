@@ -1060,3 +1060,6 @@
 [2026-12-08 11:09:11 UTC] equity $990.09  free cash $605.16  v6  |  open: Solana short, Ethereum short
 [2026-12-08 12:09:14 UTC] Paper trading agent v2.2 started in /home/runner/work/paper-trading-agent/paper-trading-agent - strategy v6, 11 markets, longs on, shorts on, Yahoo client curl_cffi, equity $990.09. Paper money only.
 [2026-12-08 12:09:15 UTC] equity $988.01  free cash $605.16  v6  |  open: Solana short, Ethereum short
+[2026-12-08 13:10:59 UTC] Paper trading agent v2.2 started in /home/runner/work/paper-trading-agent/paper-trading-agent - strategy v6, 11 markets, longs on, shorts on, Yahoo client curl_cffi, equity $988.01. Paper money only.
+[2026-12-08 13:11:00 UTC] >> SHORT #53 EUR/USD 2807.15 @ 1.0848 - EUR/USD: fast EMA crossed BELOW the slow EMA on this candle, price below the trend EMA (trend EMA slope +0.01%/10h). RSI 43, trend efficiency 0.24 (moderate trend), price 1.0 ATR below the slow EMA, 100% of forex in downtrends, hourly volatility 0.10%.
+[2026-12-08 13:11:00 UTC] equity $990.23  free cash $300.63  v6  |  open: Solana short, Ethereum short, EUR/USD short

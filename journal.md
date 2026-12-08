@@ -952,3 +952,10 @@ In the 12h after exit price moved up to 1.2 ATR further in the trade's direction
 **Why it worked:** The trend ran +3.9 ATR our way and the trailing stop locked in part of it, but 3.6 ATR of open profit was given back. It won despite: the market was choppy (trend efficiency 0.01).
 
 **Tags:** gave_back, choppy, short, forex
+
+## #53 OPEN SHORT EUR/USD - 2026-12-08 12:00 UTC
+**Sold short** 2807.15 @ 1.0848 ($3,045.32 exposure, 10x leverage, margin $304.53, strategy v6)
+
+**Why:** EUR/USD: fast EMA crossed BELOW the slow EMA on this candle, price below the trend EMA (trend EMA slope +0.01%/10h). RSI 43, trend efficiency 0.24 (moderate trend), price 1.0 ATR below the slow EMA, 100% of forex in downtrends, hourly volatility 0.10%.
+
+**Plan:** stop 1.0875 (+2.5 ATR), target 1.0806 (-4.0 ATR), trailing 2.5 ATR. Risking about $7.43 (0.8% of equity).
