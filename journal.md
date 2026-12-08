@@ -902,3 +902,19 @@ In the 12h after exit price moved up to 1.2 ATR further in the trade's direction
 **Why:** AUD/USD: fast EMA crossed BELOW the slow EMA on this candle, price below the trend EMA (trend EMA slope -0.04%/10h). RSI 45, trend efficiency 0.01 (choppy), price 0.7 ATR below the slow EMA, 67% of forex in downtrends, hourly volatility 0.12%.
 
 **Plan:** stop 0.66062 (+2.5 ATR), target 0.65531 (-4.0 ATR), trailing 2.5 ATR. Risking about $7.47 (0.7% of equity).
+
+## #51 OPEN SHORT Ethereum - 2026-12-08 00:00 UTC
+**Sold short** 0.151525 @ 1,432.96 ($217.13 exposure, strategy v6)
+
+**Why:** Ethereum: fast EMA crossed BELOW the slow EMA on this candle, price below the trend EMA (trend EMA slope -0.26%/10h). RSI 42, trend efficiency 0.29 (moderate trend), price 0.9 ATR below the slow EMA, volume 0.9x average, 100% of crypto in downtrends, hourly volatility 1.38%.
+
+**Plan:** stop 1,482.42 (+2.5 ATR), target 1,353.83 (-4.0 ATR), trailing 2.5 ATR. Risking about $7.93 (0.8% of equity).
+
+## #47 CLOSE SHORT Crude oil - 2026-12-08 00:00 UTC
+**Result:** WIN +11.54 USD (+1.51R) after 12h, exit by target @ 80.9356 (entry 83.0668)
+
+**What happened:** best point +4.2 ATR in our favour, worst -1.1 ATR against, exited at +3.9 ATR.
+
+**Why it worked:** The thesis played out: the downtrend carried price to the target. It won despite: the market was choppy (trend efficiency 0.16); most other commodity instruments were trending the other way.
+
+**Tags:** clean_win, choppy, against_market, short, commodity
