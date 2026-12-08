@@ -1086,3 +1086,5 @@
 [2026-12-08 19:16:12 UTC] >> CLOSE #56 short Bitcoin @ 47,688.82 (stop loss) P&L -8.05 (-1.02R) - The setup never worked: instead of continuing to fall, price turned against the trade almost immediately. Entry conditions looked healthy, so this is likely normal noise - a loss the strategy expects to take.
 [2026-12-08 19:16:13 UTC] >> CLOSE #49 short Solana @ 60.6031 (trailing stop) P&L -3.28 (-0.42R) - It moved only +1.0 ATR our way before failing. Likely contributors: the market was choppy (trend efficiency 0.10).
 [2026-12-08 19:16:14 UTC] equity $972.15  free cash $563.08  v6  |  open: Ethereum short, Copper short, Silver short
+[2026-12-08 20:20:46 UTC] Paper trading agent v2.2 started in /home/runner/work/paper-trading-agent/paper-trading-agent - strategy v6, 11 markets, longs on, shorts on, Yahoo client curl_cffi, equity $972.15. Paper money only.
+[2026-12-08 20:20:48 UTC] equity $971.89  free cash $563.08  v6  |  open: Ethereum short, Copper short, Silver short

@@ -1016,3 +1016,6 @@ In the 12h after exit price moved up to 2.0 ATR further in the trade's direction
 
 ## #52 FOLLOW-UP GBP/USD
 In the 12h after exit price moved up to 1.2 ATR further in the trade's direction and 2.0 ATR against it. Price moved further against the position after the exit: getting out was right. Tag: good_exit
+
+## #50 FOLLOW-UP AUD/USD
+In the 12h after exit price moved up to 2.3 ATR further in the trade's direction and 0.1 ATR against it. The move kept going after the exit: the exit was early. Tag: exited_early
