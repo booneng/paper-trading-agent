@@ -995,3 +995,24 @@ In the 12h after exit price moved up to 2.0 ATR further in the trade's direction
 **Why:** Bitcoin: fast EMA crossed BELOW the slow EMA on this candle, price below the trend EMA (trend EMA slope -0.28%/10h). RSI 36, trend efficiency 0.34 (moderate trend), price 1.6 ATR below the slow EMA, volume 1.7x average, 100% of crypto in downtrends, hourly volatility 1.25%.
 
 **Plan:** stop 47,664.98 (+2.5 ATR), target 43,903.35 (-4.0 ATR), trailing 2.5 ATR. Risking about $7.91 (0.8% of equity).
+
+## #56 CLOSE SHORT Bitcoin - 2026-12-08 18:00 UTC
+**Result:** LOSS -8.05 USD (-1.02R) (incl. $0.01 short borrow fee) after 2h, exit by stop loss @ 47,688.82 (entry 46,218.20)
+
+**What happened:** best point +0.0 ATR in our favour, worst -2.7 ATR against, exited at -2.5 ATR.
+
+**Why it failed:** The setup never worked: instead of continuing to fall, price turned against the trade almost immediately. Entry conditions looked healthy, so this is likely normal noise - a loss the strategy expects to take.
+
+**Tags:** immediate_reversal, short, crypto
+
+## #49 CLOSE SHORT Solana - 2026-12-08 18:00 UTC
+**Result:** LOSS -3.28 USD (-0.42R) (incl. $0.05 short borrow fee) after 24h, exit by trailing stop @ 60.6031 (entry 59.6002)
+
+**What happened:** best point +1.0 ATR in our favour, worst -1.5 ATR against, exited at -1.0 ATR.
+
+**Why it failed:** It moved only +1.0 ATR our way before failing. Likely contributors: the market was choppy (trend efficiency 0.10).
+
+**Tags:** choppy, short, crypto
+
+## #52 FOLLOW-UP GBP/USD
+In the 12h after exit price moved up to 1.2 ATR further in the trade's direction and 2.0 ATR against it. Price moved further against the position after the exit: getting out was right. Tag: good_exit
