@@ -918,3 +918,12 @@ In the 12h after exit price moved up to 1.2 ATR further in the trade's direction
 **Why it worked:** The thesis played out: the downtrend carried price to the target. It won despite: the market was choppy (trend efficiency 0.16); most other commodity instruments were trending the other way.
 
 **Tags:** clean_win, choppy, against_market, short, commodity
+
+## #48 CLOSE SHORT Silver - 2026-12-08 02:00 UTC
+**Result:** LOSS -7.70 USD (-1.02R) after 9h, exit by stop loss @ 45.9975 (entry 44.7971)
+
+**What happened:** best point +0.0 ATR in our favour, worst -3.0 ATR against, exited at -2.5 ATR.
+
+**Why it failed:** The setup never worked: instead of continuing to fall, price turned against the trade almost immediately. Entry conditions looked healthy, so this is likely normal noise - a loss the strategy expects to take.
+
+**Tags:** immediate_reversal, short, commodity

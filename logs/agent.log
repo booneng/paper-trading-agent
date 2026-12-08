@@ -1038,3 +1038,6 @@
 [2026-12-08 01:07:11 UTC] equity $1,008.82  free cash $316.74  v6  |  open: Silver short, Solana short, AUD/USD short, Ethereum short
 [2026-12-08 02:07:15 UTC] Paper trading agent v2.2 started in /home/runner/work/paper-trading-agent/paper-trading-agent - strategy v6, 11 markets, longs on, shorts on, Yahoo client curl_cffi, equity $1,008.82. Paper money only.
 [2026-12-08 02:07:16 UTC] equity $1,006.14  free cash $316.74  v6  |  open: Silver short, Solana short, AUD/USD short, Ethereum short
+[2026-12-08 03:07:16 UTC] Paper trading agent v2.2 started in /home/runner/work/paper-trading-agent/paper-trading-agent - strategy v6, 11 markets, longs on, shorts on, Yahoo client curl_cffi, equity $1,006.14. Paper money only.
+[2026-12-08 03:07:17 UTC] >> CLOSE #48 short Silver @ 45.9975 (stop loss) P&L -7.70 (-1.02R) - The setup never worked: instead of continuing to fall, price turned against the trade almost immediately. Entry conditions looked healthy, so this is likely normal noise - a loss the strategy expects to take.
+[2026-12-08 03:07:17 UTC] equity $1,004.11  free cash $365.70  v6  |  open: Solana short, AUD/USD short, Ethereum short
