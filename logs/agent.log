@@ -1054,3 +1054,5 @@
 [2026-12-08 09:19:26 UTC] Paper trading agent v2.2 started in /home/runner/work/paper-trading-agent/paper-trading-agent - strategy v6, 11 markets, longs on, shorts on, Yahoo client curl_cffi, equity $992.65. Paper money only.
 [2026-12-08 09:19:26 UTC] >> CLOSE #50 short AUD/USD @ 0.65833 (trailing stop) P&L +0.90 (+0.12R) - The trend ran +3.9 ATR our way and the trailing stop locked in part of it, but 3.6 ATR of open profit was given back. It won despite: the market was choppy (trend efficiency 0.01).
 [2026-12-08 09:19:27 UTC] equity $991.15  free cash $605.16  v6  |  open: Solana short, Ethereum short
+[2026-12-08 10:08:03 UTC] Paper trading agent v2.2 started in /home/runner/work/paper-trading-agent/paper-trading-agent - strategy v6, 11 markets, longs on, shorts on, Yahoo client curl_cffi, equity $991.15. Paper money only.
+[2026-12-08 10:08:04 UTC] equity $991.17  free cash $605.16  v6  |  open: Solana short, Ethereum short
