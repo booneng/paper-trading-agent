@@ -969,3 +969,22 @@ In the 12h after exit price moved up to 0.1 ATR further in the trade's direction
 **Why:** Copper: fast EMA crossed BELOW the slow EMA on this candle, price below the trend EMA (trend EMA slope -0.00%/10h). RSI 42, trend efficiency 0.13 (choppy), price 1.0 ATR below the slow EMA, volume 1.7x average, 50% of commodity in downtrends, hourly volatility 0.47%.
 
 **Plan:** stop 5.6377 (+2.5 ATR), target 5.4676 (-4.0 ATR), trailing 2.5 ATR. Risking about $7.72 (0.8% of equity).
+
+## #53 CLOSE SHORT EUR/USD - 2026-12-08 15:00 UTC
+**Result:** LOSS -7.73 USD (-1.04R) after 3h, exit by stop loss @ 1.0876 (entry 1.0848)
+
+**What happened:** best point +0.1 ATR in our favour, worst -2.8 ATR against, exited at -2.6 ATR.
+
+**Why it failed:** The setup never worked: instead of continuing to fall, price turned against the trade almost immediately. Entry conditions looked healthy, so this is likely normal noise - a loss the strategy expects to take.
+
+**Tags:** immediate_reversal, short, forex
+
+## #48 FOLLOW-UP Silver
+In the 12h after exit price moved up to 2.0 ATR further in the trade's direction and 0.4 ATR against it. No strong verdict on the exit.
+
+## #55 OPEN SHORT Silver - 2026-12-08 15:00 UTC
+**Sold short** 7.4578 @ 45.1369 ($336.62 exposure, 5x leverage, margin $67.32, strategy v6)
+
+**Why:** Silver: fast EMA crossed BELOW the slow EMA on this candle, price below the trend EMA (trend EMA slope +0.22%/10h). RSI 40, trend efficiency 0.05 (choppy), price 1.2 ATR below the slow EMA, volume 2.4x average, 50% of commodity in downtrends, hourly volatility 0.88%.
+
+**Plan:** stop 46.1341 (+2.5 ATR), target 43.5414 (-4.0 ATR), trailing 2.5 ATR. Risking about $7.57 (0.8% of equity).
