@@ -1048,3 +1048,6 @@
 [2026-12-08 06:07:18 UTC] Paper trading agent v2.2 started in /home/runner/work/paper-trading-agent/paper-trading-agent - strategy v6, 11 markets, longs on, shorts on, Yahoo client curl_cffi, equity $1,003.21. Paper money only.
 [2026-12-08 06:07:19 UTC] >> SHORT #52 GBP/USD 2546.07 @ 1.2985 - GBP/USD: fast EMA crossed BELOW the slow EMA on this candle, price below the trend EMA (trend EMA slope -0.01%/10h). RSI 46, trend efficiency 0.13 (choppy), price 0.4 ATR below the slow EMA, 50% of forex in downtrends, hourly volatility 0.08%.
 [2026-12-08 06:07:19 UTC] equity $995.44  free cash $35.10  v6  |  open: Solana short, AUD/USD short, Ethereum short, GBP/USD short
+[2026-12-08 07:07:16 UTC] Paper trading agent v2.2 started in /home/runner/work/paper-trading-agent/paper-trading-agent - strategy v6, 11 markets, longs on, shorts on, Yahoo client curl_cffi, equity $995.44. Paper money only.
+[2026-12-08 07:07:17 UTC] >> CLOSE #52 short GBP/USD @ 1.2993 (trend reversal) P&L -2.17 (-0.33R) - The setup never worked: instead of continuing to fall, price turned against the trade almost immediately. Closed early when momentum reversed, which kept the loss small. Likely contributors: the market was choppy (trend efficiency 0.13).
+[2026-12-08 07:07:17 UTC] equity $992.65  free cash $363.54  v6  |  open: Solana short, AUD/USD short, Ethereum short

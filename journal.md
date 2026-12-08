@@ -934,3 +934,12 @@ In the 12h after exit price moved up to 1.2 ATR further in the trade's direction
 **Why:** GBP/USD: fast EMA crossed BELOW the slow EMA on this candle, price below the trend EMA (trend EMA slope -0.01%/10h). RSI 46, trend efficiency 0.13 (choppy), price 0.4 ATR below the slow EMA, 50% of forex in downtrends, hourly volatility 0.08%.
 
 **Plan:** stop 1.3011 (+2.5 ATR), target 1.2943 (-4.0 ATR), trailing 2.5 ATR. Risking about $6.64 (0.7% of equity).
+
+## #52 CLOSE SHORT GBP/USD - 2026-12-08 06:00 UTC
+**Result:** LOSS -2.17 USD (-0.33R) after 1h, exit by trend reversal @ 1.2993 (entry 1.2985)
+
+**What happened:** best point +0.1 ATR in our favour, worst -1.1 ATR against, exited at -0.8 ATR.
+
+**Why it failed:** The setup never worked: instead of continuing to fall, price turned against the trade almost immediately. Closed early when momentum reversed, which kept the loss small. Likely contributors: the market was choppy (trend efficiency 0.13).
+
+**Tags:** immediate_reversal, choppy, short, forex
