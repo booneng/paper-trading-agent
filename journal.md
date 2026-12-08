@@ -959,3 +959,6 @@ In the 12h after exit price moved up to 1.2 ATR further in the trade's direction
 **Why:** EUR/USD: fast EMA crossed BELOW the slow EMA on this candle, price below the trend EMA (trend EMA slope +0.01%/10h). RSI 43, trend efficiency 0.24 (moderate trend), price 1.0 ATR below the slow EMA, 100% of forex in downtrends, hourly volatility 0.10%.
 
 **Plan:** stop 1.0875 (+2.5 ATR), target 1.0806 (-4.0 ATR), trailing 2.5 ATR. Risking about $7.43 (0.8% of equity).
+
+## #47 FOLLOW-UP Crude oil
+In the 12h after exit price moved up to 0.1 ATR further in the trade's direction and 3.2 ATR against it. Price moved further against the position after the exit: getting out was right. Tag: good_exit
