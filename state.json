@@ -35,7 +35,7 @@
       "params_version": 6,
       "mfe": 1.3759897501769174,
       "mae": 1.668830268904512,
-      "bars": 24
+      "bars": 25
     },
     "HG=F": {
       "id": 54,
@@ -66,9 +66,9 @@
       },
       "thesis": "Copper: fast EMA crossed BELOW the slow EMA on this candle, price below the trend EMA (trend EMA slope -0.00%/10h). RSI 42, trend efficiency 0.13 (choppy), price 1.0 ATR below the slow EMA, volume 1.7x average, 50% of commodity in downtrends, hourly volatility 0.47%.",
       "params_version": 6,
-      "mfe": 0.5644116090513027,
+      "mfe": 1.2140108930867861,
       "mae": 0.7730329800903345,
-      "bars": 10
+      "bars": 11
     },
     "SI=F": {
       "id": 55,
@@ -81,7 +81,7 @@
       "notional": 336.6221809127376,
       "margin": 67.32443618254752,
       "entry_fee": 0.06732443618254752,
-      "stop": 45.8027647890431,
+      "stop": 45.71669722411692,
       "init_stop": 46.13413445345644,
       "tp": 43.541420501911105,
       "atr": 0.398879069468513,
@@ -99,9 +99,9 @@
       },
       "thesis": "Silver: fast EMA crossed BELOW the slow EMA on this candle, price below the trend EMA (trend EMA slope +0.22%/10h). RSI 40, trend efficiency 0.05 (choppy), price 1.2 ATR below the slow EMA, volume 2.4x average, 50% of commodity in downtrends, hourly volatility 0.88%.",
       "params_version": 6,
-      "mfe": 0.5814744824724212,
+      "mfe": 1.8725910866468372,
       "mae": 0.8600670947921212,
-      "bars": 9
+      "bars": 10
     }
   },
   "followups": [
@@ -115,7 +115,7 @@
       "atr": 0.0010585893108425286,
       "code": "stop_loss",
       "win": false,
-      "bars": 9,
+      "bars": 10,
       "hi": 1.0877841711044312,
       "lo": 1.086130142211914
     },
@@ -129,7 +129,7 @@
       "atr": 578.7133910159239,
       "code": "stop_loss",
       "win": false,
-      "bars": 6,
+      "bars": 7,
       "hi": 47846.78,
       "lo": 47179.58
     },
@@ -143,36 +143,36 @@
       "atr": 1.0392960461819103,
       "code": "trailing_stop",
       "win": false,
-      "bars": 6,
+      "bars": 7,
       "hi": 60.76,
       "lo": 59.59
     }
   ],
   "last_candle": {
-    "BTC-USD": 1796774400,
-    "ETH-USD": 1796774400,
-    "SOL-USD": 1796774400,
-    "EURUSD=X": 1796774400,
-    "GBPUSD=X": 1796774400,
-    "AUDUSD=X": 1796774400,
-    "GC=F": 1796774400,
-    "NZDUSD=X": 1796774400,
-    "SI=F": 1796774400,
-    "CL=F": 1796774400,
-    "HG=F": 1796774400
+    "BTC-USD": 1796778000,
+    "ETH-USD": 1796778000,
+    "SOL-USD": 1796778000,
+    "EURUSD=X": 1796778000,
+    "GBPUSD=X": 1796778000,
+    "AUDUSD=X": 1796778000,
+    "GC=F": 1796778000,
+    "NZDUSD=X": 1796778000,
+    "SI=F": 1796778000,
+    "CL=F": 1796778000,
+    "HG=F": 1796778000
   },
   "last_prices": {
-    "BTC-USD": 47330.91,
-    "ETH-USD": 1427.13,
-    "SOL-USD": 59.78,
-    "EURUSD=X": 1.0864840745925903,
-    "GBPUSD=X": 1.3017781972885132,
-    "AUDUSD=X": 0.65845787525177,
-    "GC=F": 3789.0,
-    "NZDUSD=X": 0.5420054197311401,
-    "SI=F": 45.2400016784668,
-    "CL=F": 82.05999755859375,
-    "HG=F": 5.569499969482422
+    "BTC-USD": 47687.34,
+    "ETH-USD": 1433.75,
+    "SOL-USD": 59.97,
+    "EURUSD=X": 1.08695650100708,
+    "GBPUSD=X": 1.3020495176315308,
+    "AUDUSD=X": 0.6599788665771484,
+    "GC=F": 3767.89990234375,
+    "NZDUSD=X": 0.5448700785636902,
+    "SI=F": 44.755001068115234,
+    "CL=F": 82.33999633789062,
+    "HG=F": 5.578000068664551
   },
   "equity_history": [
     {
@@ -1754,28 +1754,32 @@
     {
       "time": "2026-12-09 01:08 UTC",
       "equity": 975.2
+    },
+    {
+      "time": "2026-12-09 02:07 UTC",
+      "equity": 976.84
     }
   ],
   "skipped": {
     "weak_volume": 65,
-    "rsi": 28,
+    "rsi": 29,
     "no_cash": 9,
     "max_positions": 4
   },
   "last_learn": 1796753737.807523,
   "next_id": 57,
   "next_check": {
-    "BTC-USD": 1796781630,
-    "ETH-USD": 1796781630,
-    "SOL-USD": 1796781630,
-    "EURUSD=X": 1796781630,
-    "GBPUSD=X": 1796781630,
-    "AUDUSD=X": 1796781630,
-    "NZDUSD=X": 1796781630,
-    "GC=F": 1796781630,
-    "SI=F": 1796781630,
-    "CL=F": 1796781630,
-    "HG=F": 1796781630
+    "BTC-USD": 1796785230,
+    "ETH-USD": 1796785230,
+    "SOL-USD": 1796785230,
+    "EURUSD=X": 1796785230,
+    "GBPUSD=X": 1796785230,
+    "AUDUSD=X": 1796785230,
+    "NZDUSD=X": 1796785230,
+    "GC=F": 1796785230,
+    "SI=F": 1796785230,
+    "CL=F": 1796785230,
+    "HG=F": 1796785230
   },
   "src_pref": {
     "BTC-USD": 0,
