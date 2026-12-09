@@ -1074,3 +1074,12 @@ In the 12h after exit price moved up to 1.7 ATR further in the trade's direction
 **Why:** Ethereum: fast EMA crossed ABOVE the slow EMA 1h ago, price above the trend EMA (trend EMA slope -0.22%/10h). RSI 65, trend efficiency 0.39 (moderate trend), price 2.1 ATR above the slow EMA, volume 1.6x average, 100% of crypto in uptrends, hourly volatility 1.16%.
 
 **Plan:** stop 1,430.47 (-2.5 ATR), target 1,541.03 (+4.0 ATR), trailing 2.5 ATR. Risking about $7.69 (0.8% of equity).
+
+## #55 CLOSE SHORT Silver - 2026-12-09 13:00 UTC
+**Result:** LOSS -4.60 USD (-0.61R) after 21h, exit by trailing stop @ 45.7350 (entry 45.1369)
+
+**What happened:** best point +1.9 ATR in our favour, worst -1.9 ATR against, exited at -1.5 ATR.
+
+**Why it failed:** It was +1.9 ATR in profit but the gain was lost - the exits were too loose to protect it. Likely contributors: the market was choppy (trend efficiency 0.05).
+
+**Tags:** gave_back, choppy, short, commodity
