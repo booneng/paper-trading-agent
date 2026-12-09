@@ -1132,3 +1132,6 @@
 [2026-12-09 14:14:04 UTC] Paper trading agent v2.2 started in /home/runner/work/paper-trading-agent/paper-trading-agent - strategy v6, 11 markets, longs on, shorts on, Yahoo client curl_cffi, equity $960.09. Paper money only.
 [2026-12-09 14:14:05 UTC] >> CLOSE #55 short Silver @ 45.7350 (trailing stop) P&L -4.60 (-0.61R) - It was +1.9 ATR in profit but the gain was lost - the exits were too loose to protect it. Likely contributors: the market was choppy (trend efficiency 0.05).
 [2026-12-09 14:14:05 UTC] equity $964.20  free cash $217.13  v6  |  open: AUD/USD long, Copper long, Gold long, Ethereum long
+[2026-12-09 15:18:54 UTC] Paper trading agent v2.2 started in /home/runner/work/paper-trading-agent/paper-trading-agent - strategy v6, 11 markets, longs on, shorts on, Yahoo client curl_cffi, equity $964.20. Paper money only.
+[2026-12-09 15:18:55 UTC] >> LONG  #61 Silver 7.55761 @ 46.1985 - Silver: fast EMA crossed ABOVE the slow EMA 1h ago, price above the trend EMA (trend EMA slope +0.11%/10h). RSI 64, trend efficiency 0.24 (moderate trend), price 1.9 ATR above the slow EMA, volume 3.1x average, 100% of commodity in uptrends, hourly volatility 0.84%.
+[2026-12-09 15:18:55 UTC] equity $977.67  free cash $147.23  v6  |  open: AUD/USD long, Copper long, Gold long, Ethereum long, Silver long

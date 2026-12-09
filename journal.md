@@ -1083,3 +1083,10 @@ In the 12h after exit price moved up to 1.7 ATR further in the trade's direction
 **Why it failed:** It was +1.9 ATR in profit but the gain was lost - the exits were too loose to protect it. Likely contributors: the market was choppy (trend efficiency 0.05).
 
 **Tags:** gave_back, choppy, short, commodity
+
+## #61 OPEN LONG Silver - 2026-12-09 14:00 UTC
+**Bought** 7.55761 @ 46.1985 ($349.15 exposure, 5x leverage, margin $69.83, strategy v6)
+
+**Why:** Silver: fast EMA crossed ABOVE the slow EMA 1h ago, price above the trend EMA (trend EMA slope +0.11%/10h). RSI 64, trend efficiency 0.24 (moderate trend), price 1.9 ATR above the slow EMA, volume 3.1x average, 100% of commodity in uptrends, hourly volatility 0.84%.
+
+**Plan:** stop 45.2304 (-2.5 ATR), target 47.7474 (+4.0 ATR), trailing 2.5 ATR. Risking about $7.46 (0.8% of equity).
