@@ -1090,3 +1090,6 @@ In the 12h after exit price moved up to 1.7 ATR further in the trade's direction
 **Why:** Silver: fast EMA crossed ABOVE the slow EMA 1h ago, price above the trend EMA (trend EMA slope +0.11%/10h). RSI 64, trend efficiency 0.24 (moderate trend), price 1.9 ATR above the slow EMA, volume 3.1x average, 100% of commodity in uptrends, hourly volatility 0.84%.
 
 **Plan:** stop 45.2304 (-2.5 ATR), target 47.7474 (+4.0 ATR), trailing 2.5 ATR. Risking about $7.46 (0.8% of equity).
+
+## #54 FOLLOW-UP Copper
+In the 12h after exit price moved up to 0.9 ATR further in the trade's direction and 3.1 ATR against it. Price moved further against the position after the exit: getting out was right. Tag: good_exit
