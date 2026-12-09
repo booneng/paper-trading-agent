@@ -1058,3 +1058,12 @@ In the 12h after exit price moved up to 1.7 ATR further in the trade's direction
 **Why:** Gold: fast EMA crossed ABOVE the slow EMA on this candle, price above the trend EMA (trend EMA slope +0.15%/10h). RSI 55, trend efficiency 0.05 (choppy), price 0.7 ATR above the slow EMA, volume 0.9x average, 100% of commodity in uptrends, hourly volatility 0.46%.
 
 **Plan:** stop 3,762.34 (-2.5 ATR), target 3,876.27 (+4.0 ATR), trailing 2.5 ATR. Risking about $7.49 (0.8% of equity).
+
+## #51 CLOSE SHORT Ethereum - 2026-12-09 10:00 UTC
+**Result:** LOSS -3.22 USD (-0.41R) (incl. $0.08 short borrow fee) after 34h, exit by trailing stop @ 1,450.80 (entry 1,432.96)
+
+**What happened:** best point +1.6 ATR in our favour, worst -1.7 ATR against, exited at -0.9 ATR.
+
+**Why it failed:** It was +1.6 ATR in profit but the gain was lost - the exits were too loose to protect it. Entry conditions looked healthy, so this is likely normal noise - a loss the strategy expects to take.
+
+**Tags:** gave_back, short, crypto
