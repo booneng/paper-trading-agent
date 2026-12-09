@@ -1051,3 +1051,10 @@ In the 12h after exit price moved up to 1.7 ATR further in the trade's direction
 **Why:** Copper: fast EMA crossed ABOVE the slow EMA 1h ago, price above the trend EMA (trend EMA slope -0.02%/10h). RSI 63, trend efficiency 0.09 (choppy), price 1.5 ATR above the slow EMA, volume 0.9x average, 75% of commodity in uptrends, hourly volatility 0.47%.
 
 **Plan:** stop 5.5736 (-2.5 ATR), target 5.7443 (+4.0 ATR), trailing 2.5 ATR. Risking about $7.49 (0.8% of equity).
+
+## #59 OPEN LONG Gold - 2026-12-09 09:00 UTC
+**Bought** 0.165198 @ 3,806.16 ($628.77 exposure, 5x leverage, margin $125.75, strategy v6)
+
+**Why:** Gold: fast EMA crossed ABOVE the slow EMA on this candle, price above the trend EMA (trend EMA slope +0.15%/10h). RSI 55, trend efficiency 0.05 (choppy), price 0.7 ATR above the slow EMA, volume 0.9x average, 100% of commodity in uptrends, hourly volatility 0.46%.
+
+**Plan:** stop 3,762.34 (-2.5 ATR), target 3,876.27 (+4.0 ATR), trailing 2.5 ATR. Risking about $7.49 (0.8% of equity).
