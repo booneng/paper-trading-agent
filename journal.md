@@ -1029,3 +1029,12 @@ In the 12h after exit price moved up to 2.3 ATR further in the trade's direction
 
 ## #53 FOLLOW-UP EUR/USD
 In the 12h after exit price moved up to 1.4 ATR further in the trade's direction and 0.2 ATR against it. No strong verdict on the exit.
+
+## #54 CLOSE SHORT Copper - 2026-12-09 05:00 UTC
+**Result:** LOSS -5.19 USD (-0.67R) after 14h, exit by trailing stop @ 5.6155 (entry 5.5723)
+
+**What happened:** best point +1.2 ATR in our favour, worst -2.1 ATR against, exited at -1.7 ATR.
+
+**Why it failed:** It moved only +1.2 ATR our way before failing. Likely contributors: the market was choppy (trend efficiency 0.13).
+
+**Tags:** choppy, short, commodity
