@@ -1067,3 +1067,10 @@ In the 12h after exit price moved up to 1.7 ATR further in the trade's direction
 **Why it failed:** It was +1.6 ATR in profit but the gain was lost - the exits were too loose to protect it. Entry conditions looked healthy, so this is likely normal noise - a loss the strategy expects to take.
 
 **Tags:** gave_back, short, crypto
+
+## #60 OPEN LONG Ethereum - 2026-12-09 12:00 UTC
+**Bought** 0.169028 @ 1,473.00 ($248.98 exposure, strategy v6)
+
+**Why:** Ethereum: fast EMA crossed ABOVE the slow EMA 1h ago, price above the trend EMA (trend EMA slope -0.22%/10h). RSI 65, trend efficiency 0.39 (moderate trend), price 2.1 ATR above the slow EMA, volume 1.6x average, 100% of crypto in uptrends, hourly volatility 1.16%.
+
+**Plan:** stop 1,430.47 (-2.5 ATR), target 1,541.03 (+4.0 ATR), trailing 2.5 ATR. Risking about $7.69 (0.8% of equity).
