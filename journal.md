@@ -1044,3 +1044,10 @@ In the 12h after exit price moved up to 1.5 ATR further in the trade's direction
 
 ## #49 FOLLOW-UP Solana
 In the 12h after exit price moved up to 1.7 ATR further in the trade's direction and 0.2 ATR against it. No strong verdict on the exit.
+
+## #58 OPEN LONG Copper - 2026-12-09 08:00 UTC
+**Bought** 110.33 @ 5.6393 ($622.18 exposure, 5x leverage, margin $124.44, strategy v6)
+
+**Why:** Copper: fast EMA crossed ABOVE the slow EMA 1h ago, price above the trend EMA (trend EMA slope -0.02%/10h). RSI 63, trend efficiency 0.09 (choppy), price 1.5 ATR above the slow EMA, volume 0.9x average, 75% of commodity in uptrends, hourly volatility 0.47%.
+
+**Plan:** stop 5.5736 (-2.5 ATR), target 5.7443 (+4.0 ATR), trailing 2.5 ATR. Risking about $7.49 (0.8% of equity).

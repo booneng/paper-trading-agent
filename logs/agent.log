@@ -1115,3 +1115,6 @@
 [2026-12-09 07:07:16 UTC] equity $967.52  free cash $439.88  v6  |  open: Ethereum short, Silver short, AUD/USD long
 [2026-12-09 08:07:14 UTC] Paper trading agent v2.2 started in /home/runner/work/paper-trading-agent/paper-trading-agent - strategy v6, 11 markets, longs on, shorts on, Yahoo client curl_cffi, equity $967.52. Paper money only.
 [2026-12-09 08:07:15 UTC] equity $964.04  free cash $439.88  v6  |  open: Ethereum short, Silver short, AUD/USD long
+[2026-12-09 09:07:21 UTC] Paper trading agent v2.2 started in /home/runner/work/paper-trading-agent/paper-trading-agent - strategy v6, 11 markets, longs on, shorts on, Yahoo client curl_cffi, equity $964.04. Paper money only.
+[2026-12-09 09:07:23 UTC] >> LONG  #58 Copper 110.33 @ 5.6393 - Copper: fast EMA crossed ABOVE the slow EMA 1h ago, price above the trend EMA (trend EMA slope -0.02%/10h). RSI 63, trend efficiency 0.09 (choppy), price 1.5 ATR above the slow EMA, volume 0.9x average, 75% of commodity in uptrends, hourly volatility 0.47%.
+[2026-12-09 09:07:23 UTC] equity $965.56  free cash $315.32  v6  |  open: Ethereum short, Silver short, AUD/USD long, Copper long
