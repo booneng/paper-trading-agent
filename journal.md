@@ -1138,3 +1138,6 @@ In the 12h after exit price moved up to 0.9 ATR further in the trade's direction
 **Why it failed:** It was +2.2 ATR in profit but the gain was lost - the exits were too loose to protect it. Likely contributors: the market was choppy (trend efficiency 0.09).
 
 **Tags:** gave_back, choppy, long, commodity
+
+## #51 FOLLOW-UP Ethereum
+In the 12h after exit price moved up to 0.6 ATR further in the trade's direction and 4.5 ATR against it. Price moved further against the position after the exit: getting out was right. Tag: good_exit
