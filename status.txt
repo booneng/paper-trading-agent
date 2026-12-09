@@ -1,10 +1,5 @@
 
-Equity $971.57 (-2.84%)  free cash $147.23  strategy v6  agent 2.2  since 2026-11-19 15:01 UTC
-  OPEN #57 long  AUD/USD   entry 0.65956 now 0.66002 stop 0.65884 target 0.66272 uP&L +1.74
-  OPEN #58 long  Copper    entry 5.6393 now 5.6545 stop 5.6065 target 5.7443 uP&L +1.56
-  OPEN #59 long  Gold      entry 3,806.16 now 3,810.20 stop 3,779.23 target 3,876.27 uP&L +0.54
-  OPEN #60 long  Ethereum  entry 1,473.00 now 1,513.12 stop 1,477.59 target 1,541.03 uP&L +6.53
-  OPEN #61 long  Silver    entry 46.1985 now 46.0800 stop 45.2304 target 47.7474 uP&L -0.97
-  Closed 56, win rate 32%, -0.04R avg, P&L -37.83
-  Lessons: Trades with higher share of its asset class trending the same way (split at 1) did better: +0.10R vs -0.33R per trade. All long trades: 16 trades, win rate 6%, -0.55R avg, -58.21 USD. All short trades: 40 trades, win rate 42%, +0.16R avg, +20.38 USD. All crypto trades: 17 trades, win rate 29%, -0.30R avg, -37.65 USD. All forex trades: 27 trades, win rate 41%, +0.20R avg, +26.30 USD. All commodity trades: 12 trades, win rate 17%, -0.22R avg, -26.48 USD. 'most of its asset class trended the other way' trades lose: 6 trades, win rate 17%, -0.35R each, -15.88 USD total. 'entered late / overextended' trades lose: 6 trades, win rate 17%, -0.49R each, -15.87 USD total.
+Equity $941.83 (-5.82%)  free cash $941.83  strategy v6  agent 2.2  since 2026-11-19 15:01 UTC
+  Closed 61, win rate 31%, -0.08R avg, P&L -58.18
+  Lessons: Trades with higher share of its asset class trending the same way (split at 1) did better: +0.04R vs -0.34R per trade. All long trades: 21 trades, win rate 10%, -0.55R avg, -78.55 USD. All short trades: 40 trades, win rate 42%, +0.16R avg, +20.38 USD. All crypto trades: 18 trades, win rate 33%, -0.28R avg, -37.50 USD. All forex trades: 28 trades, win rate 39%, +0.17R avg, +22.33 USD. All commodity trades: 15 trades, win rate 13%, -0.32R avg, -43.00 USD. 'most of its asset class trended the other way' trades lose: 6 trades, win rate 17%, -0.35R each, -15.88 USD total. 'entered late / overextended' trades lose: 7 trades, win rate 29%, -0.42R each, -15.71 USD total.
 

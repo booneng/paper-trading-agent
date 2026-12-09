@@ -1093,3 +1093,48 @@ In the 12h after exit price moved up to 1.7 ATR further in the trade's direction
 
 ## #54 FOLLOW-UP Copper
 In the 12h after exit price moved up to 0.9 ATR further in the trade's direction and 3.1 ATR against it. Price moved further against the position after the exit: getting out was right. Tag: good_exit
+
+## #60 CLOSE LONG Ethereum - 2026-12-09 19:00 UTC
+**Result:** WIN +0.15 USD (+0.02R) after 7h, exit by trailing stop @ 1,476.86 (entry 1,473.00)
+
+**What happened:** best point +4.0 ATR in our favour, worst -0.5 ATR against, exited at +0.2 ATR.
+
+**Why it worked:** The trend ran +4.0 ATR our way and the trailing stop locked in part of it, but 3.7 ATR of open profit was given back. It won despite: entry was late, 2.1 ATR beyond the slow EMA.
+
+**Tags:** gave_back, extended, long, crypto
+
+## #57 CLOSE LONG AUD/USD - 2026-12-09 19:00 UTC
+**Result:** LOSS -3.97 USD (-0.54R) after 17h, exit by trailing stop @ 0.65849 (entry 0.65956)
+
+**What happened:** best point +2.4 ATR in our favour, worst -5.2 ATR against, exited at -1.3 ATR.
+
+**Why it failed:** It was +2.4 ATR in profit but the gain was lost - the exits were too loose to protect it. Entry conditions looked healthy, so this is likely normal noise - a loss the strategy expects to take.
+
+**Tags:** gave_back, long, forex
+
+## #59 CLOSE LONG Gold - 2026-12-09 19:00 UTC
+**Result:** LOSS -4.82 USD (-0.64R) after 10h, exit by trailing stop @ 3,778.48 (entry 3,806.16)
+
+**What happened:** best point +2.0 ATR in our favour, worst -3.8 ATR against, exited at -1.6 ATR.
+
+**Why it failed:** It was +2.0 ATR in profit but the gain was lost - the exits were too loose to protect it. Likely contributors: the market was choppy (trend efficiency 0.05).
+
+**Tags:** gave_back, choppy, long, commodity
+
+## #61 CLOSE LONG Silver - 2026-12-09 19:00 UTC
+**Result:** LOSS -7.59 USD (-1.02R) after 5h, exit by stop loss @ 45.2123 (entry 46.1985)
+
+**What happened:** best point +1.2 ATR in our favour, worst -3.7 ATR against, exited at -2.5 ATR.
+
+**Why it failed:** It moved only +1.2 ATR our way before failing. Entry conditions looked healthy, so this is likely normal noise - a loss the strategy expects to take.
+
+**Tags:** long, commodity
+
+## #58 CLOSE LONG Copper - 2026-12-09 19:00 UTC
+**Result:** LOSS -4.11 USD (-0.55R) after 11h, exit by trailing stop @ 5.6042 (entry 5.6393)
+
+**What happened:** best point +2.2 ATR in our favour, worst -2.6 ATR against, exited at -1.3 ATR.
+
+**Why it failed:** It was +2.2 ATR in profit but the gain was lost - the exits were too loose to protect it. Likely contributors: the market was choppy (trend efficiency 0.09).
+
+**Tags:** gave_back, choppy, long, commodity
