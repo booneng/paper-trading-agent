@@ -1038,3 +1038,9 @@ In the 12h after exit price moved up to 1.4 ATR further in the trade's direction
 **Why it failed:** It moved only +1.2 ATR our way before failing. Likely contributors: the market was choppy (trend efficiency 0.13).
 
 **Tags:** choppy, short, commodity
+
+## #56 FOLLOW-UP Bitcoin
+In the 12h after exit price moved up to 1.5 ATR further in the trade's direction and 0.3 ATR against it. No strong verdict on the exit.
+
+## #49 FOLLOW-UP Solana
+In the 12h after exit price moved up to 1.7 ATR further in the trade's direction and 0.2 ATR against it. No strong verdict on the exit.
