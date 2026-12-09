@@ -1155,3 +1155,5 @@
 [2026-12-09 20:07:40 UTC] >> CLOSE #61 long Silver @ 45.2123 (stop loss) P&L -7.59 (-1.02R) - It moved only +1.2 ATR our way before failing. Entry conditions looked healthy, so this is likely normal noise - a loss the strategy expects to take.
 [2026-12-09 20:07:41 UTC] >> CLOSE #58 long Copper @ 5.6042 (trailing stop) P&L -4.11 (-0.55R) - It was +2.2 ATR in profit but the gain was lost - the exits were too loose to protect it. Likely contributors: the market was choppy (trend efficiency 0.09).
 [2026-12-09 20:07:41 UTC] equity $941.83  free cash $941.83  v6  |  open: -
+[2026-12-09 21:15:48 UTC] Paper trading agent v2.2 started in /home/runner/work/paper-trading-agent/paper-trading-agent - strategy v6, 11 markets, longs on, shorts on, Yahoo client curl_cffi, equity $941.83. Paper money only.
+[2026-12-09 21:15:49 UTC] equity $941.83  free cash $941.83  v6  |  open: -
