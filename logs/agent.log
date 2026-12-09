@@ -1142,3 +1142,9 @@
 [2026-12-09 17:12:23 UTC] equity $971.44  free cash $147.23  v6  |  open: AUD/USD long, Copper long, Gold long, Ethereum long, Silver long
 [2026-12-09 18:13:19 UTC] Paper trading agent v2.2 started in /home/runner/work/paper-trading-agent/paper-trading-agent - strategy v6, 11 markets, longs on, shorts on, Yahoo client curl_cffi, equity $971.44. Paper money only.
 [2026-12-09 18:13:20 UTC] equity $969.55  free cash $147.23  v6  |  open: AUD/USD long, Copper long, Gold long, Ethereum long, Silver long
+[2026-12-09 19:19:25 UTC] Paper trading agent v2.2 started in /home/runner/work/paper-trading-agent/paper-trading-agent - strategy v6, 11 markets, longs on, shorts on, Yahoo client curl_cffi, equity $969.55. Paper money only.
+[2026-12-09 19:19:26 UTC] equity $971.57  free cash $147.23  v6  |  open: AUD/USD long, Copper long, Gold long, Ethereum long, Silver long
+[2026-12-09 19:19:26 UTC] Learning: loading 90 days of hourly prices for 11 markets...
+[2026-12-09 19:19:39 UTC] Current strategy v6: train -1.49% (DD 11.5%, 203 trades) | unseen +10.39% (DD 8.5%, 104 trades)
+[2026-12-09 19:19:40 UTC] No change adopted.
+[2026-12-09 19:19:40 UTC] Daily report written: /home/runner/work/paper-trading-agent/paper-trading-agent/reports/2026-12-09.md
