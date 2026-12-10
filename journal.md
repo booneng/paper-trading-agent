@@ -1203,3 +1203,26 @@ In the 12h after exit price moved up to 3.8 ATR further in the trade's direction
 **Why it failed:** The setup never worked: instead of continuing to fall, price turned against the trade almost immediately. Likely contributors: the market was choppy (trend efficiency 0.13).
 
 **Tags:** immediate_reversal, choppy, short, commodity
+
+## #67 OPEN SHORT Ethereum - 2026-12-10 14:00 UTC
+**Sold short** 0.091166 @ 1,461.70 ($133.26 exposure, strategy v6)
+
+**Why:** Ethereum: fast EMA crossed BELOW the slow EMA 1h ago, price below the trend EMA (trend EMA slope +0.08%/10h). RSI 45, trend efficiency 0.32 (moderate trend), price 0.6 ATR below the slow EMA, volume 0.8x average, 100% of crypto in downtrends, hourly volatility 1.24%.
+
+**Plan:** stop 1,507.00 (+2.5 ATR), target 1,389.22 (-4.0 ATR), trailing 2.5 ATR. Risking about $4.40 (0.5% of equity).
+
+## #66 CLOSE SHORT GBP/USD - 2026-12-10 14:00 UTC
+**Result:** WIN +10.88 USD (+1.56R) after 2h, exit by target @ 1.2957 (entry 1.3011)
+
+**What happened:** best point +4.2 ATR in our favour, worst -1.6 ATR against, exited at +3.9 ATR.
+
+**Why it worked:** The thesis played out: the downtrend carried price to the target.
+
+**Tags:** clean_win, short, forex
+
+## #68 OPEN LONG Crude oil - 2026-12-10 14:00 UTC
+**Bought** 5.74564 @ 82.8631 ($476.10 exposure, 5x leverage, margin $95.22, strategy v6)
+
+**Why:** Crude oil: fast EMA crossed ABOVE the slow EMA 1h ago, price above the trend EMA (trend EMA slope -0.10%/10h). RSI 60, trend efficiency 0.14 (choppy), price 1.2 ATR above the slow EMA, volume 3.0x average, 67% of commodity in uptrends, hourly volatility 0.61%.
+
+**Plan:** stop 81.6069 (-2.5 ATR), target 84.8730 (+4.0 ATR), trailing 2.5 ATR. Risking about $7.41 (0.8% of equity).
