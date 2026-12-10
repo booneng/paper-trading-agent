@@ -1208,3 +1208,6 @@
 [2026-12-10 16:07:17 UTC] >> CLOSE #65 short NZD/USD @ 0.53739 (target) P&L +10.98 (+1.56R) - The thesis played out: the downtrend carried price to the target.
 [2026-12-10 16:07:17 UTC] >> CLOSE #68 long Crude oil @ 81.5743 (stop loss) P&L -7.59 (-1.03R) - The setup never worked: instead of continuing to rise, price turned against the trade almost immediately. Likely contributors: the market was choppy (trend efficiency 0.14).
 [2026-12-10 16:07:17 UTC] equity $961.99  free cash $614.19  v6  |  open: Solana short, Ethereum short
+[2026-12-10 17:07:17 UTC] Paper trading agent v2.2 started in /home/runner/work/paper-trading-agent/paper-trading-agent - strategy v6, 11 markets, longs on, shorts on, Yahoo client curl_cffi, equity $961.99. Paper money only.
+[2026-12-10 17:07:19 UTC] >> SHORT #69 Crude oil 5.20621 @ 81.7773 - Crude oil: fast EMA crossed BELOW the slow EMA 1h ago, price below the trend EMA (trend EMA slope -0.13%/10h). RSI 46, trend efficiency 0.04 (choppy), price 0.6 ATR below the slow EMA, volume 3.4x average, 100% of commodity in downtrends, hourly volatility 0.68%.
+[2026-12-10 17:07:19 UTC] equity $959.41  free cash $528.95  v6  |  open: Solana short, Ethereum short, Crude oil short

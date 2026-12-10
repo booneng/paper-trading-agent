@@ -1253,3 +1253,10 @@ In the 12h after exit price moved up to 3.8 ATR further in the trade's direction
 **Why it failed:** The setup never worked: instead of continuing to rise, price turned against the trade almost immediately. Likely contributors: the market was choppy (trend efficiency 0.14).
 
 **Tags:** immediate_reversal, choppy, long, commodity
+
+## #69 OPEN SHORT Crude oil - 2026-12-10 16:00 UTC
+**Sold short** 5.20621 @ 81.7773 ($425.75 exposure, 5x leverage, margin $85.15, strategy v6)
+
+**Why:** Crude oil: fast EMA crossed BELOW the slow EMA 1h ago, price below the trend EMA (trend EMA slope -0.13%/10h). RSI 46, trend efficiency 0.04 (choppy), price 0.6 ATR below the slow EMA, volume 3.4x average, 100% of commodity in downtrends, hourly volatility 0.68%.
+
+**Plan:** stop 83.1598 (+2.5 ATR), target 79.5653 (-4.0 ATR), trailing 2.5 ATR. Risking about $7.37 (0.8% of equity).
