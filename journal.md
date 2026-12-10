@@ -1141,3 +1141,6 @@ In the 12h after exit price moved up to 0.9 ATR further in the trade's direction
 
 ## #51 FOLLOW-UP Ethereum
 In the 12h after exit price moved up to 0.6 ATR further in the trade's direction and 4.5 ATR against it. Price moved further against the position after the exit: getting out was right. Tag: good_exit
+
+## #55 FOLLOW-UP Silver
+In the 12h after exit price moved up to 2.4 ATR further in the trade's direction and 4.3 ATR against it. Price moved further against the position after the exit: getting out was right. Tag: good_exit
