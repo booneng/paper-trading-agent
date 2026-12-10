@@ -1215,3 +1215,9 @@
 [2026-12-10 18:07:22 UTC] equity $959.57  free cash $528.95  v6  |  open: Solana short, Ethereum short, Crude oil short
 [2026-12-10 19:07:12 UTC] Paper trading agent v2.2 started in /home/runner/work/paper-trading-agent/paper-trading-agent - strategy v6, 11 markets, longs on, shorts on, Yahoo client curl_cffi, equity $959.57. Paper money only.
 [2026-12-10 19:07:14 UTC] equity $960.32  free cash $528.95  v6  |  open: Solana short, Ethereum short, Crude oil short
+[2026-12-10 20:07:16 UTC] Paper trading agent v2.2 started in /home/runner/work/paper-trading-agent/paper-trading-agent - strategy v6, 11 markets, longs on, shorts on, Yahoo client curl_cffi, equity $960.32. Paper money only.
+[2026-12-10 20:07:17 UTC] equity $960.12  free cash $528.95  v6  |  open: Solana short, Ethereum short, Crude oil short
+[2026-12-10 20:07:17 UTC] Learning: loading 90 days of hourly prices for 11 markets...
+[2026-12-10 20:07:28 UTC] Current strategy v6: train -0.10% (DD 11.6%, 204 trades) | unseen +8.14% (DD 11.0%, 112 trades)
+[2026-12-10 20:07:30 UTC] No change adopted.
+[2026-12-10 20:07:30 UTC] Daily report written: /home/runner/work/paper-trading-agent/paper-trading-agent/reports/2026-12-10.md
