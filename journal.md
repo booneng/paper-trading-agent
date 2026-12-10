@@ -1194,3 +1194,12 @@ In the 12h after exit price moved up to 3.8 ATR further in the trade's direction
 **Why:** GBP/USD: fast EMA crossed BELOW the slow EMA 1h ago, price below the trend EMA (trend EMA slope +0.02%/10h). RSI 38, trend efficiency 0.29 (moderate trend), price 1.4 ATR below the slow EMA, 100% of forex in downtrends, hourly volatility 0.11%.
 
 **Plan:** stop 1.3046 (+2.5 ATR), target 1.2955 (-4.0 ATR), trailing 2.5 ATR. Risking about $7.00 (0.8% of equity).
+
+## #64 CLOSE SHORT Copper - 2026-12-10 13:00 UTC
+**Result:** LOSS -7.39 USD (-1.02R) after 5h, exit by stop loss @ 5.6700 (entry 5.5678)
+
+**What happened:** best point +0.1 ATR in our favour, worst -2.9 ATR against, exited at -2.6 ATR.
+
+**Why it failed:** The setup never worked: instead of continuing to fall, price turned against the trade almost immediately. Likely contributors: the market was choppy (trend efficiency 0.13).
+
+**Tags:** immediate_reversal, choppy, short, commodity
