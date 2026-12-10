@@ -1188,3 +1188,5 @@
 [2026-12-10 10:07:15 UTC] Paper trading agent v2.2 started in /home/runner/work/paper-trading-agent/paper-trading-agent - strategy v6, 11 markets, longs on, shorts on, Yahoo client curl_cffi, equity $942.16. Paper money only.
 [2026-12-10 10:07:15 UTC] >> SHORT #65 NZD/USD 2800.25 @ 0.54131 - NZD/USD: fast EMA crossed BELOW the slow EMA 2h ago, price below the trend EMA (trend EMA slope +0.02%/10h). RSI 43, trend efficiency 0.24 (moderate trend), price 0.9 ATR below the slow EMA, 50% of forex in downtrends, hourly volatility 0.19%.
 [2026-12-10 10:07:16 UTC] equity $937.50  free cash $323.86  v6  |  open: AUD/USD short, Solana short, Copper short, NZD/USD short
+[2026-12-10 11:07:15 UTC] Paper trading agent v2.2 started in /home/runner/work/paper-trading-agent/paper-trading-agent - strategy v6, 11 markets, longs on, shorts on, Yahoo client curl_cffi, equity $937.50. Paper money only.
+[2026-12-10 11:07:16 UTC] equity $932.58  free cash $323.86  v6  |  open: AUD/USD short, Solana short, Copper short, NZD/USD short
