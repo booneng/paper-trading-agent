@@ -1226,3 +1226,30 @@ In the 12h after exit price moved up to 3.8 ATR further in the trade's direction
 **Why:** Crude oil: fast EMA crossed ABOVE the slow EMA 1h ago, price above the trend EMA (trend EMA slope -0.10%/10h). RSI 60, trend efficiency 0.14 (choppy), price 1.2 ATR above the slow EMA, volume 3.0x average, 67% of commodity in uptrends, hourly volatility 0.61%.
 
 **Plan:** stop 81.6069 (-2.5 ATR), target 84.8730 (+4.0 ATR), trailing 2.5 ATR. Risking about $7.41 (0.8% of equity).
+
+## #62 CLOSE SHORT AUD/USD - 2026-12-10 15:00 UTC
+**Result:** WIN +11.04 USD (+1.56R) after 8h, exit by target @ 0.65370 (entry 0.65784)
+
+**What happened:** best point +4.2 ATR in our favour, worst -1.9 ATR against, exited at +3.9 ATR.
+
+**Why it worked:** The thesis played out: the downtrend carried price to the target. It won despite: the market was choppy (trend efficiency 0.07); most other forex instruments were trending the other way.
+
+**Tags:** clean_win, choppy, against_market, short, forex
+
+## #65 CLOSE SHORT NZD/USD - 2026-12-10 15:00 UTC
+**Result:** WIN +10.98 USD (+1.56R) after 6h, exit by target @ 0.53739 (entry 0.54131)
+
+**What happened:** best point +4.0 ATR in our favour, worst -0.7 ATR against, exited at +3.9 ATR.
+
+**Why it worked:** The thesis played out: the downtrend carried price to the target.
+
+**Tags:** clean_win, short, forex
+
+## #68 CLOSE LONG Crude oil - 2026-12-10 15:00 UTC
+**Result:** LOSS -7.59 USD (-1.03R) after 1h, exit by stop loss @ 81.5743 (entry 82.8631)
+
+**What happened:** best point +0.0 ATR in our favour, worst -2.8 ATR against, exited at -2.6 ATR.
+
+**Why it failed:** The setup never worked: instead of continuing to rise, price turned against the trade almost immediately. Likely contributors: the market was choppy (trend efficiency 0.14).
+
+**Tags:** immediate_reversal, choppy, long, commodity
