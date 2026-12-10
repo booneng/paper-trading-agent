@@ -1,8 +1,9 @@
 
-Equity $942.16 (-5.78%)  free cash $475.44  strategy v6  agent 2.2  since 2026-11-19 15:01 UTC
-  OPEN #62 short AUD/USD   entry 0.65784 now 0.65751 stop 0.66017 target 0.65360 uP&L +0.89
-  OPEN #63 short Solana    entry 59.5802 now 59.6100 stop 61.5652 target 56.4041 uP&L -0.32
-  OPEN #64 short Copper    entry 5.5678 now 5.5700 stop 5.6677 target 5.4079 uP&L -0.24
+Equity $937.50 (-6.25%)  free cash $323.86  strategy v6  agent 2.2  since 2026-11-19 15:01 UTC
+  OPEN #62 short AUD/USD   entry 0.65784 now 0.65837 stop 0.66017 target 0.65360 uP&L -1.42
+  OPEN #63 short Solana    entry 59.5802 now 59.6200 stop 61.5222 target 56.4041 uP&L -0.35
+  OPEN #64 short Copper    entry 5.5678 now 5.5985 stop 5.6677 target 5.4079 uP&L -2.25
+  OPEN #65 short NZD/USD   entry 0.54131 now 0.54142 stop 0.54383 target 0.53728 uP&L -0.30
   Closed 61, win rate 31%, -0.08R avg, P&L -58.18
   Lessons: Trades with higher share of its asset class trending the same way (split at 1) did better: +0.04R vs -0.34R per trade. All long trades: 21 trades, win rate 10%, -0.55R avg, -78.55 USD. All short trades: 40 trades, win rate 42%, +0.16R avg, +20.38 USD. All crypto trades: 18 trades, win rate 33%, -0.28R avg, -37.50 USD. All forex trades: 28 trades, win rate 39%, +0.17R avg, +22.33 USD. All commodity trades: 15 trades, win rate 13%, -0.32R avg, -43.00 USD. 'most of its asset class trended the other way' trades lose: 6 trades, win rate 17%, -0.35R each, -15.88 USD total. 'entered late / overextended' trades lose: 7 trades, win rate 29%, -0.42R each, -15.71 USD total.
 

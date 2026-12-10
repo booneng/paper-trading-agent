@@ -1171,3 +1171,19 @@ In the 12h after exit price moved up to 2.5 ATR further in the trade's direction
 **Why:** Copper: fast EMA crossed BELOW the slow EMA on this candle, price below the trend EMA (trend EMA slope +0.02%/10h). RSI 38, trend efficiency 0.13 (choppy), price 1.4 ATR below the slow EMA, volume 0.9x average, 75% of commodity in downtrends, hourly volatility 0.72%.
 
 **Plan:** stop 5.6677 (+2.5 ATR), target 5.4079 (-4.0 ATR), trailing 2.5 ATR. Risking about $7.23 (0.8% of equity).
+
+## #65 OPEN SHORT NZD/USD - 2026-12-10 09:00 UTC
+**Sold short** 2800.25 @ 0.54131 ($1,515.81 exposure, 10x leverage, margin $151.58, strategy v6)
+
+**Why:** NZD/USD: fast EMA crossed BELOW the slow EMA 2h ago, price below the trend EMA (trend EMA slope +0.02%/10h). RSI 43, trend efficiency 0.24 (moderate trend), price 0.9 ATR below the slow EMA, 50% of forex in downtrends, hourly volatility 0.19%.
+
+**Plan:** stop 0.54383 (+2.5 ATR), target 0.53728 (-4.0 ATR), trailing 2.5 ATR. Risking about $7.05 (0.8% of equity).
+
+## #59 FOLLOW-UP Gold
+In the 12h after exit price moved up to 5.9 ATR further in the trade's direction and 0.7 ATR against it. No strong verdict on the exit.
+
+## #61 FOLLOW-UP Silver
+In the 12h after exit price moved up to 5.7 ATR further in the trade's direction and 0.6 ATR against it. After the stop, price went well past the entry in our direction: the stop was likely too tight. Tag: shaken_out
+
+## #58 FOLLOW-UP Copper
+In the 12h after exit price moved up to 3.8 ATR further in the trade's direction and 2.9 ATR against it. Price moved further against the position after the exit: getting out was right. Tag: good_exit
