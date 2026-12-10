@@ -1187,3 +1187,10 @@ In the 12h after exit price moved up to 5.7 ATR further in the trade's direction
 
 ## #58 FOLLOW-UP Copper
 In the 12h after exit price moved up to 3.8 ATR further in the trade's direction and 2.9 ATR against it. Price moved further against the position after the exit: getting out was right. Tag: good_exit
+
+## #66 OPEN SHORT GBP/USD - 2026-12-10 12:00 UTC
+**Sold short** 2011.9 @ 1.3011 ($2,617.71 exposure, 10x leverage, margin $261.77, strategy v6)
+
+**Why:** GBP/USD: fast EMA crossed BELOW the slow EMA 1h ago, price below the trend EMA (trend EMA slope +0.02%/10h). RSI 38, trend efficiency 0.29 (moderate trend), price 1.4 ATR below the slow EMA, 100% of forex in downtrends, hourly volatility 0.11%.
+
+**Plan:** stop 1.3046 (+2.5 ATR), target 1.2955 (-4.0 ATR), trailing 2.5 ATR. Risking about $7.00 (0.8% of equity).
