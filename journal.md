@@ -1154,3 +1154,20 @@ In the 12h after exit price moved up to 2.3 ATR further in the trade's direction
 **Why:** AUD/USD: fast EMA crossed BELOW the slow EMA on this candle, price below the trend EMA (trend EMA slope -0.00%/10h). RSI 40, trend efficiency 0.07 (choppy), price 1.3 ATR below the slow EMA, 33% of forex in downtrends, hourly volatility 0.16%.
 
 **Plan:** stop 0.66049 (+2.5 ATR), target 0.65360 (-4.0 ATR), trailing 2.5 ATR. Risking about $7.06 (0.7% of equity).
+
+## #63 OPEN SHORT Solana - 2026-12-10 08:00 UTC
+**Sold short** 3.55744 @ 59.5802 ($211.95 exposure, strategy v6)
+
+**Why:** Solana: fast EMA crossed BELOW the slow EMA on this candle, price below the trend EMA (trend EMA slope -0.05%/10h). RSI 38, trend efficiency 0.24 (moderate trend), price 1.7 ATR below the slow EMA, volume 0.9x average, 100% of crypto in downtrends, hourly volatility 1.33%.
+
+**Plan:** stop 61.5652 (+2.5 ATR), target 56.4041 (-4.0 ATR), trailing 2.5 ATR. Risking about $7.49 (0.8% of equity).
+
+## #57 FOLLOW-UP AUD/USD
+In the 12h after exit price moved up to 2.5 ATR further in the trade's direction and 2.2 ATR against it. Price moved further against the position after the exit: getting out was right. Tag: good_exit
+
+## #64 OPEN SHORT Copper - 2026-12-10 08:00 UTC
+**Sold short** 70.7176 @ 5.5678 ($393.74 exposure, 5x leverage, margin $78.75, strategy v6)
+
+**Why:** Copper: fast EMA crossed BELOW the slow EMA on this candle, price below the trend EMA (trend EMA slope +0.02%/10h). RSI 38, trend efficiency 0.13 (choppy), price 1.4 ATR below the slow EMA, volume 0.9x average, 75% of commodity in downtrends, hourly volatility 0.72%.
+
+**Plan:** stop 5.6677 (+2.5 ATR), target 5.4079 (-4.0 ATR), trailing 2.5 ATR. Risking about $7.23 (0.8% of equity).
