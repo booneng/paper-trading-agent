@@ -1144,3 +1144,13 @@ In the 12h after exit price moved up to 0.6 ATR further in the trade's direction
 
 ## #55 FOLLOW-UP Silver
 In the 12h after exit price moved up to 2.4 ATR further in the trade's direction and 4.3 ATR against it. Price moved further against the position after the exit: getting out was right. Tag: good_exit
+
+## #60 FOLLOW-UP Ethereum
+In the 12h after exit price moved up to 2.3 ATR further in the trade's direction and 0.6 ATR against it. The move kept going after the exit: the exit was early. Tag: exited_early
+
+## #62 OPEN SHORT AUD/USD - 2026-12-10 07:00 UTC
+**Sold short** 2666.26 @ 0.65784 ($1,753.97 exposure, 10x leverage, margin $175.40, strategy v6)
+
+**Why:** AUD/USD: fast EMA crossed BELOW the slow EMA on this candle, price below the trend EMA (trend EMA slope -0.00%/10h). RSI 40, trend efficiency 0.07 (choppy), price 1.3 ATR below the slow EMA, 33% of forex in downtrends, hourly volatility 0.16%.
+
+**Plan:** stop 0.66049 (+2.5 ATR), target 0.65360 (-4.0 ATR), trailing 2.5 ATR. Risking about $7.06 (0.7% of equity).
