@@ -1,8 +1,8 @@
 
-Equity $964.53 (-3.55%)  free cash $528.95  strategy v6  agent 2.2  since 2026-11-19 15:01 UTC
-  OPEN #63 short Solana    entry 59.5802 now 58.7500 stop 60.4933 target 56.4041 uP&L +2.74
-  OPEN #67 short Ethereum  entry 1,461.70 now 1,459.62 stop 1,501.69 target 1,389.22 uP&L +0.06
-  OPEN #69 short Crude oil entry 81.7773 now 81.3800 stop 82.6772 target 79.5653 uP&L +1.98
+Equity $969.73 (-3.03%)  free cash $528.95  strategy v6  agent 2.2  since 2026-11-19 15:01 UTC
+  OPEN #63 short Solana    entry 59.5802 now 57.9400 stop 59.6995 target 56.4041 uP&L +5.62
+  OPEN #67 short Ethereum  entry 1,461.70 now 1,447.90 stop 1,490.42 target 1,389.22 uP&L +1.12
+  OPEN #69 short Crude oil entry 81.7773 now 81.1400 stop 82.4070 target 79.5653 uP&L +3.23
   Closed 66, win rate 33%, -0.04R avg, P&L -40.26
   Lessons: Trades with higher volume vs average (split at 1) did better: +0.03R vs -0.32R per trade. Trades with higher share of its asset class trending the same way (split at 1) did better: +0.08R vs -0.24R per trade. All long trades: 22 trades, win rate 9%, -0.57R avg, -86.15 USD. All short trades: 44 trades, win rate 45%, +0.23R avg, +45.89 USD. All crypto trades: 18 trades, win rate 33%, -0.28R avg, -37.50 USD. All forex trades: 31 trades, win rate 45%, +0.30R avg, +55.23 USD. All commodity trades: 17 trades, win rate 12%, -0.40R avg, -57.99 USD. 'entered late / overextended' trades lose: 7 trades, win rate 29%, -0.42R each, -15.71 USD total.
 
