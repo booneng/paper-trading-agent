@@ -1275,3 +1275,12 @@ In the 12h after exit price moved up to 2.7 ATR further in the trade's direction
 
 ## #68 FOLLOW-UP Crude oil
 In the 12h after exit price moved up to 1.7 ATR further in the trade's direction and 3.3 ATR against it. Price moved further against the position after the exit: getting out was right. Tag: good_exit
+
+## #69 CLOSE SHORT Crude oil - 2026-12-11 05:00 UTC
+**Result:** WIN +11.18 USD (+1.52R) after 12h, exit by target @ 79.5971 (entry 81.7773)
+
+**What happened:** best point +4.8 ATR in our favour, worst -1.2 ATR against, exited at +3.9 ATR.
+
+**Why it worked:** The thesis played out: the downtrend carried price to the target. It won despite: the market was choppy (trend efficiency 0.04).
+
+**Tags:** clean_win, choppy, short, commodity
