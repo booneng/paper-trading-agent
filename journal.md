@@ -1284,3 +1284,12 @@ In the 12h after exit price moved up to 1.7 ATR further in the trade's direction
 **Why it worked:** The thesis played out: the downtrend carried price to the target. It won despite: the market was choppy (trend efficiency 0.04).
 
 **Tags:** clean_win, choppy, short, commodity
+
+## #63 CLOSE SHORT Solana - 2026-12-11 14:00 UTC
+**Result:** WIN +10.71 USD (+1.43R) (incl. $0.07 short borrow fee) after 30h, exit by target @ 56.4323 (entry 59.5802)
+
+**What happened:** best point +4.6 ATR in our favour, worst -1.6 ATR against, exited at +4.0 ATR.
+
+**Why it worked:** The thesis played out: the downtrend carried price to the target.
+
+**Tags:** clean_win, short, crypto
