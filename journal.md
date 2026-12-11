@@ -1266,3 +1266,9 @@ In the 12h after exit price moved up to 3.9 ATR further in the trade's direction
 
 ## #64 FOLLOW-UP Copper
 In the 12h after exit price moved up to 5.2 ATR further in the trade's direction and 0.0 ATR against it. After the stop, price went well past the entry in our direction: the stop was likely too tight. Tag: shaken_out
+
+## #62 FOLLOW-UP AUD/USD
+In the 12h after exit price moved up to 4.7 ATR further in the trade's direction and 0.2 ATR against it. The move kept going after the exit: the exit was early. Tag: exited_early
+
+## #65 FOLLOW-UP NZD/USD
+In the 12h after exit price moved up to 2.7 ATR further in the trade's direction and 0.3 ATR against it. The move kept going after the exit: the exit was early. Tag: exited_early
