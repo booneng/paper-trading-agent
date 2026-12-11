@@ -1260,3 +1260,9 @@ In the 12h after exit price moved up to 3.8 ATR further in the trade's direction
 **Why:** Crude oil: fast EMA crossed BELOW the slow EMA 1h ago, price below the trend EMA (trend EMA slope -0.13%/10h). RSI 46, trend efficiency 0.04 (choppy), price 0.6 ATR below the slow EMA, volume 3.4x average, 100% of commodity in downtrends, hourly volatility 0.68%.
 
 **Plan:** stop 83.1598 (+2.5 ATR), target 79.5653 (-4.0 ATR), trailing 2.5 ATR. Risking about $7.37 (0.8% of equity).
+
+## #66 FOLLOW-UP GBP/USD
+In the 12h after exit price moved up to 3.9 ATR further in the trade's direction and 0.6 ATR against it. The move kept going after the exit: the exit was early. Tag: exited_early
+
+## #64 FOLLOW-UP Copper
+In the 12h after exit price moved up to 5.2 ATR further in the trade's direction and 0.0 ATR against it. After the stop, price went well past the entry in our direction: the stop was likely too tight. Tag: shaken_out
