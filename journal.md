@@ -1272,3 +1272,6 @@ In the 12h after exit price moved up to 4.7 ATR further in the trade's direction
 
 ## #65 FOLLOW-UP NZD/USD
 In the 12h after exit price moved up to 2.7 ATR further in the trade's direction and 0.3 ATR against it. The move kept going after the exit: the exit was early. Tag: exited_early
+
+## #68 FOLLOW-UP Crude oil
+In the 12h after exit price moved up to 1.7 ATR further in the trade's direction and 3.3 ATR against it. Price moved further against the position after the exit: getting out was right. Tag: good_exit
