@@ -1293,3 +1293,6 @@ In the 12h after exit price moved up to 1.7 ATR further in the trade's direction
 **Why it worked:** The thesis played out: the downtrend carried price to the target.
 
 **Tags:** clean_win, short, crypto
+
+## #69 FOLLOW-UP Crude oil
+In the 12h after exit price moved up to 7.1 ATR further in the trade's direction and 0.0 ATR against it. The move kept going after the exit: the exit was early. Tag: exited_early
