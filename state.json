@@ -2,13 +2,47 @@
   "created": "2026-11-19 15:01 UTC",
   "agent_version": "2.2",
   "starting_cash": 1000.0,
-  "cash": 981.7177756413859,
-  "positions": {},
+  "cash": 657.4269428137668,
+  "positions": {
+    "SOL-USD": {
+      "id": 70,
+      "symbol": "SOL-USD",
+      "side": "short",
+      "dir": -1,
+      "opened_t": 1797109200,
+      "entry": 57.501235,
+      "qty": 5.634085354195563,
+      "notional": 323.96686596165733,
+      "margin": 323.96686596165733,
+      "entry_fee": 0.32396686596165736,
+      "stop": 58.55452677769073,
+      "init_stop": 58.55452677769073,
+      "tp": 55.81596815569483,
+      "atr": 0.4213167110762926,
+      "risk_usd": 6.582269510305275,
+      "features": {
+        "rsi": 53.4,
+        "rsi_raw": 46.6,
+        "er": 0.018,
+        "ext_atr": 0.34,
+        "trend_slope": 0.362,
+        "vol_ratio": 0.88,
+        "atr_pct": 0.732,
+        "breadth": 0.33,
+        "cross_ago": 0
+      },
+      "thesis": "Solana: fast EMA crossed BELOW the slow EMA on this candle, price below the trend EMA (trend EMA slope -0.36%/10h). RSI 47, trend efficiency 0.02 (choppy), price 0.3 ATR below the slow EMA, volume 0.9x average, 33% of crypto in downtrends, hourly volatility 0.73%.",
+      "params_version": 6,
+      "mfe": 0.0,
+      "mae": 0.0,
+      "bars": 0
+    }
+  },
   "followups": [],
   "last_candle": {
-    "BTC-USD": 1797105600,
-    "ETH-USD": 1797105600,
-    "SOL-USD": 1797105600,
+    "BTC-USD": 1797109200,
+    "ETH-USD": 1797109200,
+    "SOL-USD": 1797109200,
     "EURUSD=X": 1797026400,
     "GBPUSD=X": 1797026400,
     "AUDUSD=X": 1797030000,
@@ -19,9 +53,9 @@
     "HG=F": 1797026398
   },
   "last_prices": {
-    "BTC-USD": 47799.81,
-    "ETH-USD": 1462.56,
-    "SOL-USD": 57.48,
+    "BTC-USD": 47993.91,
+    "ETH-USD": 1467.05,
+    "SOL-USD": 57.53,
     "EURUSD=X": 1.079097867012024,
     "GBPUSD=X": 1.2917894124984741,
     "AUDUSD=X": 0.6526136994361877,
@@ -1967,6 +2001,10 @@
     {
       "time": "2026-12-12 21:07 UTC",
       "equity": 981.72
+    },
+    {
+      "time": "2026-12-12 22:07 UTC",
+      "equity": 981.23
     }
   ],
   "skipped": {
@@ -1975,20 +2013,20 @@
     "no_cash": 9,
     "max_positions": 5
   },
-  "last_learn": 1797023250.0824554,
-  "next_id": 70,
+  "last_learn": 1797113249.834626,
+  "next_id": 71,
   "next_check": {
-    "BTC-USD": 1797112830,
-    "ETH-USD": 1797112830,
-    "SOL-USD": 1797112830,
-    "EURUSD=X": 1797110236.760606,
-    "GBPUSD=X": 1797110237.2613015,
-    "AUDUSD=X": 1797110237.3222737,
-    "NZDUSD=X": 1797110237.3887315,
-    "GC=F": 1797110237.4484391,
-    "SI=F": 1797110237.5096953,
-    "CL=F": 1797110237.5692177,
-    "HG=F": 1797110237.641341
+    "BTC-USD": 1797116430,
+    "ETH-USD": 1797116430,
+    "SOL-USD": 1797116430,
+    "EURUSD=X": 1797113835.5047972,
+    "GBPUSD=X": 1797113836.4934056,
+    "AUDUSD=X": 1797113836.6053512,
+    "NZDUSD=X": 1797113836.7483282,
+    "GC=F": 1797113836.8551567,
+    "SI=F": 1797113836.958534,
+    "CL=F": 1797113837.0616758,
+    "HG=F": 1797113837.1879797
   },
   "src_pref": {
     "BTC-USD": 0,

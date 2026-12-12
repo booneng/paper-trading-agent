@@ -1322,3 +1322,10 @@
 [2026-12-12 20:07:16 UTC] equity $981.72  free cash $981.72  v6  |  open: -
 [2026-12-12 21:07:16 UTC] Paper trading agent v2.2 started in /home/runner/work/paper-trading-agent/paper-trading-agent - strategy v6, 11 markets, longs on, shorts on, Yahoo client curl_cffi, equity $981.72. Paper money only.
 [2026-12-12 21:07:17 UTC] equity $981.72  free cash $981.72  v6  |  open: -
+[2026-12-12 22:07:15 UTC] Paper trading agent v2.2 started in /home/runner/work/paper-trading-agent/paper-trading-agent - strategy v6, 11 markets, longs on, shorts on, Yahoo client curl_cffi, equity $981.72. Paper money only.
+[2026-12-12 22:07:15 UTC] >> SHORT #70 Solana 5.63409 @ 57.5012 - Solana: fast EMA crossed BELOW the slow EMA on this candle, price below the trend EMA (trend EMA slope -0.36%/10h). RSI 47, trend efficiency 0.02 (choppy), price 0.3 ATR below the slow EMA, volume 0.9x average, 33% of crypto in downtrends, hourly volatility 0.73%.
+[2026-12-12 22:07:17 UTC] equity $981.23  free cash $657.43  v6  |  open: Solana short
+[2026-12-12 22:07:17 UTC] Learning: loading 90 days of hourly prices for 11 markets...
+[2026-12-12 22:07:28 UTC] Current strategy v6: train +1.18% (DD 11.6%, 218 trades) | unseen +10.50% (DD 11.0%, 99 trades)
+[2026-12-12 22:07:29 UTC] No change adopted.
+[2026-12-12 22:07:29 UTC] Daily report written: /home/runner/work/paper-trading-agent/paper-trading-agent/reports/2026-12-12.md

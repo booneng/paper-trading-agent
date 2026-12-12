@@ -1311,3 +1311,10 @@ In the 12h after exit price moved up to 0.7 ATR further in the trade's direction
 
 ## #67 FOLLOW-UP Ethereum
 In the 12h after exit price moved up to 0.4 ATR further in the trade's direction and 0.7 ATR against it. No strong verdict on the exit.
+
+## #70 OPEN SHORT Solana - 2026-12-12 21:00 UTC
+**Sold short** 5.63409 @ 57.5012 ($323.97 exposure, strategy v6)
+
+**Why:** Solana: fast EMA crossed BELOW the slow EMA on this candle, price below the trend EMA (trend EMA slope -0.36%/10h). RSI 47, trend efficiency 0.02 (choppy), price 0.3 ATR below the slow EMA, volume 0.9x average, 33% of crypto in downtrends, hourly volatility 0.73%.
+
+**Plan:** stop 58.5545 (+2.5 ATR), target 55.8160 (-4.0 ATR), trailing 2.5 ATR. Risking about $6.58 (0.7% of equity).
