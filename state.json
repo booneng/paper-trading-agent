@@ -34,15 +34,15 @@
       "thesis": "Solana: fast EMA crossed BELOW the slow EMA on this candle, price below the trend EMA (trend EMA slope -0.36%/10h). RSI 47, trend efficiency 0.02 (choppy), price 0.3 ATR below the slow EMA, volume 0.9x average, 33% of crypto in downtrends, hourly volatility 0.73%.",
       "params_version": 6,
       "mfe": 0.0,
-      "mae": 0.0,
-      "bars": 0
+      "mae": 0.448035871916352,
+      "bars": 1
     }
   },
   "followups": [],
   "last_candle": {
-    "BTC-USD": 1797109200,
-    "ETH-USD": 1797109200,
-    "SOL-USD": 1797109200,
+    "BTC-USD": 1797112800,
+    "ETH-USD": 1797112800,
+    "SOL-USD": 1797112800,
     "EURUSD=X": 1797026400,
     "GBPUSD=X": 1797026400,
     "AUDUSD=X": 1797030000,
@@ -53,9 +53,9 @@
     "HG=F": 1797026398
   },
   "last_prices": {
-    "BTC-USD": 47993.91,
-    "ETH-USD": 1467.05,
-    "SOL-USD": 57.53,
+    "BTC-USD": 48026.69,
+    "ETH-USD": 1468.29,
+    "SOL-USD": 57.62,
     "EURUSD=X": 1.079097867012024,
     "GBPUSD=X": 1.2917894124984741,
     "AUDUSD=X": 0.6526136994361877,
@@ -2005,6 +2005,10 @@
     {
       "time": "2026-12-12 22:07 UTC",
       "equity": 981.23
+    },
+    {
+      "time": "2026-12-12 23:07 UTC",
+      "equity": 980.72
     }
   ],
   "skipped": {
@@ -2016,17 +2020,17 @@
   "last_learn": 1797113249.834626,
   "next_id": 71,
   "next_check": {
-    "BTC-USD": 1797116430,
-    "ETH-USD": 1797116430,
-    "SOL-USD": 1797116430,
-    "EURUSD=X": 1797113835.5047972,
-    "GBPUSD=X": 1797113836.4934056,
-    "AUDUSD=X": 1797113836.6053512,
-    "NZDUSD=X": 1797113836.7483282,
-    "GC=F": 1797113836.8551567,
-    "SI=F": 1797113836.958534,
-    "CL=F": 1797113837.0616758,
-    "HG=F": 1797113837.1879797
+    "BTC-USD": 1797120030,
+    "ETH-USD": 1797120030,
+    "SOL-USD": 1797120030,
+    "EURUSD=X": 1797117434.2296846,
+    "GBPUSD=X": 1797117434.8248363,
+    "AUDUSD=X": 1797117434.903945,
+    "NZDUSD=X": 1797117434.9787824,
+    "GC=F": 1797117435.0497935,
+    "SI=F": 1797117435.1147597,
+    "CL=F": 1797117435.1754375,
+    "HG=F": 1797117435.2328765
   },
   "src_pref": {
     "BTC-USD": 0,
