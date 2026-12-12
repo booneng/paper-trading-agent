@@ -1308,3 +1308,6 @@ In the 12h after exit price moved up to 7.1 ATR further in the trade's direction
 
 ## #63 FOLLOW-UP Solana
 In the 12h after exit price moved up to 0.7 ATR further in the trade's direction and 1.7 ATR against it. No strong verdict on the exit.
+
+## #67 FOLLOW-UP Ethereum
+In the 12h after exit price moved up to 0.4 ATR further in the trade's direction and 0.7 ATR against it. No strong verdict on the exit.
