@@ -1305,3 +1305,6 @@ In the 12h after exit price moved up to 7.1 ATR further in the trade's direction
 **Why it worked:** The trend ran +2.8 ATR our way and the trailing stop locked in part of it, but 2.6 ATR of open profit was given back.
 
 **Tags:** gave_back, short, crypto
+
+## #63 FOLLOW-UP Solana
+In the 12h after exit price moved up to 0.7 ATR further in the trade's direction and 1.7 ATR against it. No strong verdict on the exit.
