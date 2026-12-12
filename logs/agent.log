@@ -1278,3 +1278,6 @@
 [2026-12-11 23:07:19 UTC] equity $983.06  free cash $848.25  v6  |  open: Ethereum short
 [2026-12-12 00:07:11 UTC] Paper trading agent v2.2 started in /home/runner/work/paper-trading-agent/paper-trading-agent - strategy v6, 11 markets, longs on, shorts on, Yahoo client curl_cffi, equity $983.06. Paper money only.
 [2026-12-12 00:07:13 UTC] equity $982.66  free cash $848.25  v6  |  open: Ethereum short
+[2026-12-12 01:07:13 UTC] Paper trading agent v2.2 started in /home/runner/work/paper-trading-agent/paper-trading-agent - strategy v6, 11 markets, longs on, shorts on, Yahoo client curl_cffi, equity $982.66. Paper money only.
+[2026-12-12 01:07:13 UTC] >> CLOSE #67 short Ethereum @ 1,457.36 (trailing stop) P&L +0.08 (+0.02R) - The trend ran +2.8 ATR our way and the trailing stop locked in part of it, but 2.6 ATR of open profit was given back.
+[2026-12-12 01:07:15 UTC] equity $981.72  free cash $981.72  v6  |  open: -

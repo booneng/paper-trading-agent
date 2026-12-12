@@ -1296,3 +1296,12 @@ In the 12h after exit price moved up to 1.7 ATR further in the trade's direction
 
 ## #69 FOLLOW-UP Crude oil
 In the 12h after exit price moved up to 7.1 ATR further in the trade's direction and 0.0 ATR against it. The move kept going after the exit: the exit was early. Tag: exited_early
+
+## #67 CLOSE SHORT Ethereum - 2026-12-12 00:00 UTC
+**Result:** WIN +0.08 USD (+0.02R) (incl. $0.05 short borrow fee) after 34h, exit by trailing stop @ 1,457.36 (entry 1,461.70)
+
+**What happened:** best point +2.8 ATR in our favour, worst -0.9 ATR against, exited at +0.2 ATR.
+
+**Why it worked:** The trend ran +2.8 ATR our way and the trailing stop locked in part of it, but 2.6 ATR of open profit was given back.
+
+**Tags:** gave_back, short, crypto
