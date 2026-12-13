@@ -1327,3 +1327,6 @@ In the 12h after exit price moved up to 0.4 ATR further in the trade's direction
 **Why it failed:** It was +1.6 ATR in profit but the gain was lost - the exits were too loose to protect it. Likely contributors: the market was choppy (trend efficiency 0.02); most other crypto instruments were trending the other way.
 
 **Tags:** gave_back, choppy, against_market, short, crypto
+
+## #70 FOLLOW-UP Solana
+In the 12h after exit price moved up to 2.7 ATR further in the trade's direction and 0.2 ATR against it. No strong verdict on the exit.
