@@ -15,7 +15,7 @@
       "notional": 323.96686596165733,
       "margin": 323.96686596165733,
       "entry_fee": 0.32396686596165736,
-      "stop": 58.55452677769073,
+      "stop": 58.170899543025584,
       "init_stop": 58.55452677769073,
       "tp": 55.81596815569483,
       "atr": 0.4213167110762926,
@@ -33,16 +33,16 @@
       },
       "thesis": "Solana: fast EMA crossed BELOW the slow EMA on this candle, price below the trend EMA (trend EMA slope -0.36%/10h). RSI 47, trend efficiency 0.02 (choppy), price 0.3 ATR below the slow EMA, volume 0.9x average, 33% of crypto in downtrends, hourly volatility 0.73%.",
       "params_version": 6,
-      "mfe": 0.0,
+      "mfe": 1.6169190114954686,
       "mae": 0.448035871916352,
-      "bars": 1
+      "bars": 2
     }
   },
   "followups": [],
   "last_candle": {
-    "BTC-USD": 1797112800,
-    "ETH-USD": 1797112800,
-    "SOL-USD": 1797112800,
+    "BTC-USD": 1797116400,
+    "ETH-USD": 1797116400,
+    "SOL-USD": 1797116400,
     "EURUSD=X": 1797026400,
     "GBPUSD=X": 1797026400,
     "AUDUSD=X": 1797030000,
@@ -53,9 +53,9 @@
     "HG=F": 1797026398
   },
   "last_prices": {
-    "BTC-USD": 48026.69,
-    "ETH-USD": 1468.29,
-    "SOL-USD": 57.62,
+    "BTC-USD": 47606.49,
+    "ETH-USD": 1457.75,
+    "SOL-USD": 57.09,
     "EURUSD=X": 1.079097867012024,
     "GBPUSD=X": 1.2917894124984741,
     "AUDUSD=X": 0.6526136994361877,
@@ -2009,6 +2009,10 @@
     {
       "time": "2026-12-12 23:07 UTC",
       "equity": 980.72
+    },
+    {
+      "time": "2026-12-13 00:07 UTC",
+      "equity": 983.71
     }
   ],
   "skipped": {
@@ -2020,9 +2024,9 @@
   "last_learn": 1797113249.834626,
   "next_id": 71,
   "next_check": {
-    "BTC-USD": 1797120030,
-    "ETH-USD": 1797120030,
-    "SOL-USD": 1797120030,
+    "BTC-USD": 1797123630,
+    "ETH-USD": 1797123630,
+    "SOL-USD": 1797123630,
     "EURUSD=X": 1797120545.7348948,
     "GBPUSD=X": 1797120546.1974053,
     "AUDUSD=X": 1797120546.257249,
