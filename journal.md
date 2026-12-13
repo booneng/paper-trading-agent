@@ -1318,3 +1318,12 @@ In the 12h after exit price moved up to 0.4 ATR further in the trade's direction
 **Why:** Solana: fast EMA crossed BELOW the slow EMA on this candle, price below the trend EMA (trend EMA slope -0.36%/10h). RSI 47, trend efficiency 0.02 (choppy), price 0.3 ATR below the slow EMA, volume 0.9x average, 33% of crypto in downtrends, hourly volatility 0.73%.
 
 **Plan:** stop 58.5545 (+2.5 ATR), target 55.8160 (-4.0 ATR), trailing 2.5 ATR. Risking about $6.58 (0.7% of equity).
+
+## #70 CLOSE SHORT Solana - 2026-12-13 05:00 UTC
+**Result:** LOSS -4.62 USD (-0.70R) (incl. $0.03 short borrow fee) after 8h, exit by trailing stop @ 58.2000 (entry 57.5012)
+
+**What happened:** best point +1.6 ATR in our favour, worst -2.8 ATR against, exited at -1.7 ATR.
+
+**Why it failed:** It was +1.6 ATR in profit but the gain was lost - the exits were too loose to protect it. Likely contributors: the market was choppy (trend efficiency 0.02); most other crypto instruments were trending the other way.
+
+**Tags:** gave_back, choppy, against_market, short, crypto

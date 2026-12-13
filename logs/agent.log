@@ -1344,3 +1344,6 @@
 [2026-12-13 04:07:22 UTC] equity $981.23  free cash $657.43  v6  |  open: Solana short
 [2026-12-13 05:07:15 UTC] Paper trading agent v2.2 started in /home/runner/work/paper-trading-agent/paper-trading-agent - strategy v6, 11 markets, longs on, shorts on, Yahoo client curl_cffi, equity $981.23. Paper money only.
 [2026-12-13 05:07:17 UTC] equity $979.54  free cash $657.43  v6  |  open: Solana short
+[2026-12-13 06:07:15 UTC] Paper trading agent v2.2 started in /home/runner/work/paper-trading-agent/paper-trading-agent - strategy v6, 11 markets, longs on, shorts on, Yahoo client curl_cffi, equity $979.54. Paper money only.
+[2026-12-13 06:07:15 UTC] >> CLOSE #70 short Solana @ 58.2000 (trailing stop) P&L -4.62 (-0.70R) - It was +1.6 ATR in profit but the gain was lost - the exits were too loose to protect it. Likely contributors: the market was choppy (trend efficiency 0.02); most other crypto instruments were trending the other way.
+[2026-12-13 06:07:16 UTC] equity $977.10  free cash $977.10  v6  |  open: -
