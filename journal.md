@@ -1358,3 +1358,12 @@ In the 12h after exit price moved up to 2.7 ATR further in the trade's direction
 **Why:** NZD/USD: fast EMA crossed BELOW the slow EMA on this candle, price below the trend EMA (trend EMA slope -0.05%/10h). RSI 42, trend efficiency 0.16 (choppy), price 1.1 ATR below the slow EMA, 100% of forex in downtrends, hourly volatility 0.14%.
 
 **Plan:** stop 0.53919 (+2.5 ATR), target 0.53426 (-4.0 ATR), trailing 2.5 ATR. Risking about $0.30 (0.0% of equity).
+
+## #73 CLOSE SHORT Ethereum - 2026-12-14 02:00 UTC
+**Result:** LOSS -6.93 USD (-1.03R) after 1h, exit by stop loss @ 1,485.12 (entry 1,456.80)
+
+**What happened:** best point +0.1 ATR in our favour, worst -2.9 ATR against, exited at -2.6 ATR.
+
+**Why it failed:** The setup never worked: instead of continuing to fall, price turned against the trade almost immediately. Entry conditions looked healthy, so this is likely normal noise - a loss the strategy expects to take.
+
+**Tags:** immediate_reversal, short, crypto
