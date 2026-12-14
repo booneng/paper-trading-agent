@@ -1390,3 +1390,6 @@ In the 12h after exit price moved up to 2.7 ATR further in the trade's direction
 **Why:** Ethereum: fast EMA crossed BELOW the slow EMA on this candle, price below the trend EMA (trend EMA slope +0.03%/10h). RSI 40, trend efficiency 0.19 (choppy), price 1.4 ATR below the slow EMA, volume 1.0x average, 100% of crypto in downtrends, hourly volatility 0.84%.
 
 **Plan:** stop 1,485.17 (+2.5 ATR), target 1,405.54 (-4.0 ATR), trailing 2.5 ATR. Risking about $7.24 (0.7% of equity).
+
+## #73 FOLLOW-UP Ethereum
+In the 12h after exit price moved up to 3.8 ATR further in the trade's direction and 0.4 ATR against it. After the stop, price went well past the entry in our direction: the stop was likely too tight. Tag: shaken_out
