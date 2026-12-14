@@ -1390,3 +1390,5 @@
 [2026-12-14 00:07:16 UTC] >> SHORT #71 Bitcoin 0.0067819 @ 47,544.62 - Bitcoin: fast EMA crossed BELOW the slow EMA on this candle, price below the trend EMA (trend EMA slope -0.07%/10h). RSI 42, trend efficiency 0.12 (choppy), price 0.9 ATR below the slow EMA, volume 1.0x average, 100% of crypto in downtrends, hourly volatility 0.69%.
 [2026-12-14 00:07:16 UTC] >> SHORT #72 Solana 5.61456 @ 57.4013 - Solana: fast EMA crossed BELOW the slow EMA on this candle, price below the trend EMA (trend EMA slope -0.33%/10h). RSI 45, trend efficiency 0.03 (choppy), price 0.6 ATR below the slow EMA, volume 1.0x average, 100% of crypto in downtrends, hourly volatility 0.77%.
 [2026-12-14 00:07:18 UTC] equity $976.13  free cash $331.73  v7  |  open: Bitcoin short, Solana short
+[2026-12-14 01:07:16 UTC] Paper trading agent v2.2 started in /home/runner/work/paper-trading-agent/paper-trading-agent - strategy v7, 11 markets, longs on, shorts on, Yahoo client curl_cffi, equity $976.13. Paper money only.
+[2026-12-14 01:07:18 UTC] equity $974.71  free cash $331.73  v7  |  open: Bitcoin short, Solana short
