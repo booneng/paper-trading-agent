@@ -1383,3 +1383,10 @@ In the 12h after exit price moved up to 2.7 ATR further in the trade's direction
 **Why:** Solana: fast EMA crossed BELOW the slow EMA on this candle, price below the trend EMA (trend EMA slope -0.30%/10h). RSI 43, trend efficiency 0.04 (choppy), price 0.7 ATR below the slow EMA, volume 1.1x average, 100% of crypto in downtrends, hourly volatility 0.87%.
 
 **Plan:** stop 58.4732 (+2.5 ATR), target 55.2444 (-4.0 ATR), trailing 2.5 ATR. Risking about $7.59 (0.8% of equity).
+
+## #76 OPEN SHORT Ethereum - 2026-12-14 10:00 UTC
+**Sold short** 0.215763 @ 1,454.54 ($313.84 exposure, strategy v7)
+
+**Why:** Ethereum: fast EMA crossed BELOW the slow EMA on this candle, price below the trend EMA (trend EMA slope +0.03%/10h). RSI 40, trend efficiency 0.19 (choppy), price 1.4 ATR below the slow EMA, volume 1.0x average, 100% of crypto in downtrends, hourly volatility 0.84%.
+
+**Plan:** stop 1,485.17 (+2.5 ATR), target 1,405.54 (-4.0 ATR), trailing 2.5 ATR. Risking about $7.24 (0.7% of equity).
