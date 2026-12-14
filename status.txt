@@ -1,7 +1,8 @@
 
-Equity $969.75 (-3.03%)  free cash $635.24  strategy v7  agent 2.2  since 2026-11-19 15:01 UTC
-  OPEN #71 short Bitcoin   entry 47,544.62 now 47,012.12 stop 47,952.28 target 46,225.79 uP&L +3.29
-  OPEN #74 short NZD/USD   entry 0.53730 now 0.53740 stop 0.53897 target 0.53426 uP&L -0.02
+Equity $970.69 (-2.93%)  free cash $314.46  strategy v7  agent 2.2  since 2026-11-19 15:01 UTC
+  OPEN #71 short Bitcoin   entry 47,544.62 now 46,814.82 stop 47,744.95 target 46,225.79 uP&L +4.63
+  OPEN #74 short NZD/USD   entry 0.53730 now 0.53688 stop 0.53873 target 0.53426 uP&L +0.06
+  OPEN #75 short Solana    entry 57.2314 now 57.2600 stop 58.4732 target 55.2444 uP&L -0.48
   Closed 72, win rate 35%, -0.03R avg, P&L -33.52
   Lessons: Trades with higher share of its asset class trending the same way (split at 1) did better: +0.10R vs -0.26R per trade. All long trades: 22 trades, win rate 9%, -0.57R avg, -86.15 USD. All short trades: 50 trades, win rate 46%, +0.21R avg, +52.62 USD. All crypto trades: 23 trades, win rate 35%, -0.26R avg, -41.95 USD. All forex trades: 31 trades, win rate 45%, +0.30R avg, +55.23 USD. All commodity trades: 18 trades, win rate 17%, -0.30R avg, -46.80 USD. 'entered late / overextended' trades lose: 7 trades, win rate 29%, -0.42R each, -15.71 USD total.
 

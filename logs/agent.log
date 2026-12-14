@@ -1413,3 +1413,6 @@
 [2026-12-14 08:07:19 UTC] equity $967.78  free cash $635.24  v7  |  open: Bitcoin short, NZD/USD short
 [2026-12-14 09:07:15 UTC] Paper trading agent v2.2 started in /home/runner/work/paper-trading-agent/paper-trading-agent - strategy v7, 11 markets, longs on, shorts on, Yahoo client curl_cffi, equity $967.78. Paper money only.
 [2026-12-14 09:07:16 UTC] equity $969.75  free cash $635.24  v7  |  open: Bitcoin short, NZD/USD short
+[2026-12-14 10:07:16 UTC] Paper trading agent v2.2 started in /home/runner/work/paper-trading-agent/paper-trading-agent - strategy v7, 11 markets, longs on, shorts on, Yahoo client curl_cffi, equity $969.75. Paper money only.
+[2026-12-14 10:07:16 UTC] >> SHORT #75 Solana 5.59936 @ 57.2314 - Solana: fast EMA crossed BELOW the slow EMA on this candle, price below the trend EMA (trend EMA slope -0.30%/10h). RSI 43, trend efficiency 0.04 (choppy), price 0.7 ATR below the slow EMA, volume 1.1x average, 100% of crypto in downtrends, hourly volatility 0.87%.
+[2026-12-14 10:07:17 UTC] equity $970.69  free cash $314.46  v7  |  open: Bitcoin short, NZD/USD short, Solana short
