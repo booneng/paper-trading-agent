@@ -1344,3 +1344,17 @@ In the 12h after exit price moved up to 2.7 ATR further in the trade's direction
 **Why:** Solana: fast EMA crossed BELOW the slow EMA on this candle, price below the trend EMA (trend EMA slope -0.33%/10h). RSI 45, trend efficiency 0.03 (choppy), price 0.6 ATR below the slow EMA, volume 1.0x average, 100% of crypto in downtrends, hourly volatility 0.77%.
 
 **Plan:** stop 58.5054 (+2.5 ATR), target 55.6348 (-4.0 ATR), trailing 2.5 ATR. Risking about $6.84 (0.7% of equity).
+
+## #73 OPEN SHORT Ethereum - 2026-12-14 01:00 UTC
+**Sold short** 0.22167 @ 1,456.80 ($322.93 exposure, strategy v7)
+
+**Why:** Ethereum: fast EMA crossed BELOW the slow EMA on this candle, price below the trend EMA (trend EMA slope +0.03%/10h). RSI 39, trend efficiency 0.29 (moderate trend), price 1.4 ATR below the slow EMA, volume 1.7x average, 100% of crypto in downtrends, hourly volatility 0.76%.
+
+**Plan:** stop 1,484.38 (+2.5 ATR), target 1,412.68 (-4.0 ATR), trailing 2.5 ATR. Risking about $6.76 (0.7% of equity).
+
+## #74 OPEN SHORT NZD/USD - 2026-12-14 01:00 UTC
+**Sold short** 157.618 @ 0.53730 ($84.69 exposure, 10x leverage, margin $8.47, strategy v7)
+
+**Why:** NZD/USD: fast EMA crossed BELOW the slow EMA on this candle, price below the trend EMA (trend EMA slope -0.05%/10h). RSI 42, trend efficiency 0.16 (choppy), price 1.1 ATR below the slow EMA, 100% of forex in downtrends, hourly volatility 0.14%.
+
+**Plan:** stop 0.53919 (+2.5 ATR), target 0.53426 (-4.0 ATR), trailing 2.5 ATR. Risking about $0.30 (0.0% of equity).
