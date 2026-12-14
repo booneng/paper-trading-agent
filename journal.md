@@ -1330,3 +1330,17 @@ In the 12h after exit price moved up to 0.4 ATR further in the trade's direction
 
 ## #70 FOLLOW-UP Solana
 In the 12h after exit price moved up to 2.7 ATR further in the trade's direction and 0.2 ATR against it. No strong verdict on the exit.
+
+## #71 OPEN SHORT Bitcoin - 2026-12-13 23:00 UTC
+**Sold short** 0.0067819 @ 47,544.62 ($322.44 exposure, strategy v7)
+
+**Why:** Bitcoin: fast EMA crossed BELOW the slow EMA on this candle, price below the trend EMA (trend EMA slope -0.07%/10h). RSI 42, trend efficiency 0.12 (choppy), price 0.9 ATR below the slow EMA, volume 1.0x average, 100% of crypto in downtrends, hourly volatility 0.69%.
+
+**Plan:** stop 48,368.88 (+2.5 ATR), target 46,225.79 (-4.0 ATR), trailing 2.5 ATR. Risking about $6.23 (0.6% of equity).
+
+## #72 OPEN SHORT Solana - 2026-12-13 23:00 UTC
+**Sold short** 5.61456 @ 57.4013 ($322.28 exposure, strategy v7)
+
+**Why:** Solana: fast EMA crossed BELOW the slow EMA on this candle, price below the trend EMA (trend EMA slope -0.33%/10h). RSI 45, trend efficiency 0.03 (choppy), price 0.6 ATR below the slow EMA, volume 1.0x average, 100% of crypto in downtrends, hourly volatility 0.77%.
+
+**Plan:** stop 58.5054 (+2.5 ATR), target 55.6348 (-4.0 ATR), trailing 2.5 ATR. Risking about $6.84 (0.7% of equity).
