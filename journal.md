@@ -1396,3 +1396,12 @@ In the 12h after exit price moved up to 3.8 ATR further in the trade's direction
 
 ## #72 FOLLOW-UP Solana
 In the 12h after exit price moved up to 3.1 ATR further in the trade's direction and 0.7 ATR against it. No strong verdict on the exit.
+
+## #71 CLOSE SHORT Bitcoin - 2026-12-14 21:00 UTC
+**Result:** WIN +8.07 USD (+1.29R) (incl. $0.08 short borrow fee) after 22h, exit by target @ 46,248.90 (entry 47,544.62)
+
+**What happened:** best point +4.4 ATR in our favour, worst -1.4 ATR against, exited at +3.9 ATR.
+
+**Why it worked:** The thesis played out: the downtrend carried price to the target. It won despite: the market was choppy (trend efficiency 0.12).
+
+**Tags:** clean_win, choppy, short, crypto

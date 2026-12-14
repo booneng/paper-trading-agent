@@ -1439,3 +1439,6 @@
 [2026-12-14 20:19:59 UTC] equity $973.95  free cash $0.31  v7  |  open: Bitcoin short, NZD/USD short, Solana short, Ethereum short
 [2026-12-14 21:08:31 UTC] Paper trading agent v2.2 started in /home/runner/work/paper-trading-agent/paper-trading-agent - strategy v7, 11 markets, longs on, shorts on, Yahoo client curl_cffi, equity $973.95. Paper money only.
 [2026-12-14 21:08:32 UTC] equity $982.65  free cash $0.31  v7  |  open: Bitcoin short, NZD/USD short, Solana short, Ethereum short
+[2026-12-14 22:07:48 UTC] Paper trading agent v2.2 started in /home/runner/work/paper-trading-agent/paper-trading-agent - strategy v7, 11 markets, longs on, shorts on, Yahoo client curl_cffi, equity $982.65. Paper money only.
+[2026-12-14 22:07:48 UTC] >> CLOSE #71 short Bitcoin @ 46,248.90 (target) P&L +8.07 (+1.29R) - The thesis played out: the downtrend carried price to the target. It won despite: the market was choppy (trend efficiency 0.12).
+[2026-12-14 22:07:49 UTC] equity $984.74  free cash $331.15  v7  |  open: NZD/USD short, Solana short, Ethereum short
