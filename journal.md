@@ -1393,3 +1393,6 @@ In the 12h after exit price moved up to 2.7 ATR further in the trade's direction
 
 ## #73 FOLLOW-UP Ethereum
 In the 12h after exit price moved up to 3.8 ATR further in the trade's direction and 0.4 ATR against it. After the stop, price went well past the entry in our direction: the stop was likely too tight. Tag: shaken_out
+
+## #72 FOLLOW-UP Solana
+In the 12h after exit price moved up to 3.1 ATR further in the trade's direction and 0.7 ATR against it. No strong verdict on the exit.
