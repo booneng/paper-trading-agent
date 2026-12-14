@@ -1367,3 +1367,12 @@ In the 12h after exit price moved up to 2.7 ATR further in the trade's direction
 **Why it failed:** The setup never worked: instead of continuing to fall, price turned against the trade almost immediately. Entry conditions looked healthy, so this is likely normal noise - a loss the strategy expects to take.
 
 **Tags:** immediate_reversal, short, crypto
+
+## #72 CLOSE SHORT Solana - 2026-12-14 05:00 UTC
+**Result:** LOSS -3.69 USD (-0.54R) (incl. $0.02 short borrow fee) after 6h, exit by trend reversal @ 57.9390 (entry 57.4013)
+
+**What happened:** best point +1.3 ATR in our favour, worst -1.4 ATR against, exited at -1.2 ATR.
+
+**Why it failed:** It moved only +1.3 ATR our way before failing. Closed early when momentum reversed, which kept the loss small. Likely contributors: the market was choppy (trend efficiency 0.03).
+
+**Tags:** choppy, short, crypto
