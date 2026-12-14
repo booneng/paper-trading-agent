@@ -1443,3 +1443,11 @@
 [2026-12-14 22:07:48 UTC] >> CLOSE #71 short Bitcoin @ 46,248.90 (target) P&L +8.07 (+1.29R) - The thesis played out: the downtrend carried price to the target. It won despite: the market was choppy (trend efficiency 0.12).
 [2026-12-14 22:07:49 UTC] equity $984.74  free cash $331.15  v7  |  open: NZD/USD short, Solana short, Ethereum short
 [2026-12-14 22:23:52 UTC] Paper trading agent v2.2 started in /home/runner/work/paper-trading-agent/paper-trading-agent - strategy v7, 11 markets, longs on, shorts on, Yahoo client curl_cffi, equity $984.74. Paper money only.
+[2026-12-14 23:12:12 UTC] Paper trading agent v2.2 started in /home/runner/work/paper-trading-agent/paper-trading-agent - strategy v7, 11 markets, longs on, shorts on, Yahoo client curl_cffi, equity $984.74. Paper money only.
+[2026-12-14 23:12:12 UTC] >> CLOSE #76 short Ethereum @ 1,406.24 (target) P&L +9.76 (+1.35R) - The thesis played out: the downtrend carried price to the target. It won despite: the market was choppy (trend efficiency 0.19).
+[2026-12-14 23:12:12 UTC] >> CLOSE #75 short Solana @ 55.2720 (target) P&L +10.29 (+1.36R) - The thesis played out: the downtrend carried price to the target. It won despite: the market was choppy (trend efficiency 0.04).
+[2026-12-14 23:12:14 UTC] equity $995.04  free cash $986.13  v7  |  open: NZD/USD short
+[2026-12-14 23:12:14 UTC] Learning: loading 90 days of hourly prices for 11 markets...
+[2026-12-14 23:12:27 UTC] Current strategy v7: train -2.61% (DD 11.4%, 203 trades) | unseen +11.82% (DD 10.5%, 93 trades)
+[2026-12-14 23:12:28 UTC] No change adopted.
+[2026-12-14 23:12:28 UTC] Daily report written: /home/runner/work/paper-trading-agent/paper-trading-agent/reports/2026-12-14.md

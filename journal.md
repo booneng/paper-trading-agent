@@ -1405,3 +1405,21 @@ In the 12h after exit price moved up to 3.1 ATR further in the trade's direction
 **Why it worked:** The thesis played out: the downtrend carried price to the target. It won despite: the market was choppy (trend efficiency 0.12).
 
 **Tags:** clean_win, choppy, short, crypto
+
+## #76 CLOSE SHORT Ethereum - 2026-12-14 22:00 UTC
+**Result:** WIN +9.76 USD (+1.35R) (incl. $0.04 short borrow fee) after 12h, exit by target @ 1,406.24 (entry 1,454.54)
+
+**What happened:** best point +7.3 ATR in our favour, worst -1.6 ATR against, exited at +3.9 ATR.
+
+**Why it worked:** The thesis played out: the downtrend carried price to the target. It won despite: the market was choppy (trend efficiency 0.19).
+
+**Tags:** clean_win, choppy, short, crypto
+
+## #75 CLOSE SHORT Solana - 2026-12-14 22:00 UTC
+**Result:** WIN +10.29 USD (+1.36R) (incl. $0.05 short borrow fee) after 13h, exit by target @ 55.2720 (entry 57.2314)
+
+**What happened:** best point +5.3 ATR in our favour, worst -1.8 ATR against, exited at +3.9 ATR.
+
+**Why it worked:** The thesis played out: the downtrend carried price to the target. It won despite: the market was choppy (trend efficiency 0.04).
+
+**Tags:** clean_win, choppy, short, crypto
