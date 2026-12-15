@@ -1432,3 +1432,6 @@ In the 12h after exit price moved up to 3.1 ATR further in the trade's direction
 **Why it worked:** The thesis played out: the downtrend carried price to the target. It won despite: the market was choppy (trend efficiency 0.16).
 
 **Tags:** clean_win, choppy, short, forex
+
+## #71 FOLLOW-UP Bitcoin
+In the 12h after exit price moved up to 7.9 ATR further in the trade's direction and 0.5 ATR against it. The move kept going after the exit: the exit was early. Tag: exited_early
