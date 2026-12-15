@@ -1423,3 +1423,12 @@ In the 12h after exit price moved up to 3.1 ATR further in the trade's direction
 **Why it worked:** The thesis played out: the downtrend carried price to the target. It won despite: the market was choppy (trend efficiency 0.04).
 
 **Tags:** clean_win, choppy, short, crypto
+
+## #74 CLOSE SHORT NZD/USD - 2026-12-15 01:00 UTC
+**Result:** WIN +0.46 USD (+1.54R) after 24h, exit by target @ 0.53437 (entry 0.53730)
+
+**What happened:** best point +4.1 ATR in our favour, worst -1.3 ATR against, exited at +3.9 ATR.
+
+**Why it worked:** The thesis played out: the downtrend carried price to the target. It won despite: the market was choppy (trend efficiency 0.16).
+
+**Tags:** clean_win, choppy, short, forex
