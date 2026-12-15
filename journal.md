@@ -1435,3 +1435,9 @@ In the 12h after exit price moved up to 3.1 ATR further in the trade's direction
 
 ## #71 FOLLOW-UP Bitcoin
 In the 12h after exit price moved up to 7.9 ATR further in the trade's direction and 0.5 ATR against it. The move kept going after the exit: the exit was early. Tag: exited_early
+
+## #76 FOLLOW-UP Ethereum
+In the 12h after exit price moved up to 4.6 ATR further in the trade's direction and 0.0 ATR against it. The move kept going after the exit: the exit was early. Tag: exited_early
+
+## #75 FOLLOW-UP Solana
+In the 12h after exit price moved up to 1.3 ATR further in the trade's direction and 1.4 ATR against it. No strong verdict on the exit.
