@@ -1441,3 +1441,13 @@ In the 12h after exit price moved up to 4.6 ATR further in the trade's direction
 
 ## #75 FOLLOW-UP Solana
 In the 12h after exit price moved up to 1.3 ATR further in the trade's direction and 1.4 ATR against it. No strong verdict on the exit.
+
+## #74 FOLLOW-UP NZD/USD
+In the 12h after exit price moved up to 0.2 ATR further in the trade's direction and 1.5 ATR against it. No strong verdict on the exit.
+
+## #77 OPEN SHORT Silver - 2026-12-15 13:00 UTC
+**Sold short** 7.95646 @ 42.6629 ($339.45 exposure, 5x leverage, margin $67.89, strategy v7)
+
+**Why:** Silver: fast EMA crossed BELOW the slow EMA on this candle, price below the trend EMA (trend EMA slope -0.34%/10h). RSI 49, trend efficiency 0.20 (choppy), price 0.2 ATR below the slow EMA, volume 4.0x average, 100% of commodity in downtrends, hourly volatility 0.88%.
+
+**Plan:** stop 43.6009 (+2.5 ATR), target 41.1622 (-4.0 ATR), trailing 2.5 ATR. Risking about $7.60 (0.8% of equity).
