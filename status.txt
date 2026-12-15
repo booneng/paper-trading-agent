@@ -1,6 +1,6 @@
 
-Equity $994.98 (-0.50%)  free cash $986.13  strategy v7  agent 2.2  since 2026-11-19 15:01 UTC
-  OPEN #74 short NZD/USD   entry 0.53730 now 0.53490 stop 0.53606 target 0.53426 uP&L +0.38
+Equity $995.03 (-0.50%)  free cash $986.13  strategy v7  agent 2.2  since 2026-11-19 15:01 UTC
+  OPEN #74 short NZD/USD   entry 0.53730 now 0.53459 stop 0.53606 target 0.53426 uP&L +0.43
   Closed 75, win rate 37%, +0.03R avg, P&L -5.40
   Lessons: Trades with higher share of its asset class trending the same way (split at 1) did better: +0.17R vs -0.26R per trade. All long trades: 22 trades, win rate 9%, -0.57R avg, -86.15 USD. All short trades: 53 trades, win rate 49%, +0.28R avg, +80.75 USD. All crypto trades: 26 trades, win rate 42%, -0.07R avg, -13.82 USD. All forex trades: 31 trades, win rate 45%, +0.30R avg, +55.23 USD. All commodity trades: 18 trades, win rate 17%, -0.30R avg, -46.80 USD. 'stopped out, then price recovered' trades lose: 4 trades, win rate 0%, -1.02R each, -29.78 USD total. 'entered late / overextended' trades lose: 7 trades, win rate 29%, -0.42R each, -15.71 USD total.
 
