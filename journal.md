@@ -1521,3 +1521,12 @@ In the 12h after exit price moved up to 2.5 ATR further in the trade's direction
 
 ## #78 FOLLOW-UP Silver
 In the 12h after exit price moved up to 3.3 ATR further in the trade's direction and 0.1 ATR against it. No strong verdict on the exit.
+
+## #81 CLOSE SHORT Copper - 2026-12-16 21:00 UTC
+**Result:** LOSS -2.16 USD (-0.28R) after 7h, exit by trend reversal @ 5.3396 (entry 5.3184)
+
+**What happened:** best point +1.1 ATR in our favour, worst -0.8 ATR against, exited at -0.7 ATR.
+
+**Why it failed:** It moved only +1.1 ATR our way before failing. Closed early when momentum reversed, which kept the loss small. Likely contributors: the market was choppy (trend efficiency 0.01).
+
+**Tags:** choppy, short, commodity
