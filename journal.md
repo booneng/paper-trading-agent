@@ -1493,3 +1493,12 @@ In the 12h after exit price moved up to 2.5 ATR further in the trade's direction
 **Why:** EUR/USD: fast EMA crossed BELOW the slow EMA on this candle, price below the trend EMA (trend EMA slope -0.05%/10h). RSI 41, trend efficiency 0.02 (choppy), price 1.3 ATR below the slow EMA, 100% of forex in downtrends, hourly volatility 0.08%.
 
 **Plan:** stop 1.0765 (+2.5 ATR), target 1.0709 (-4.0 ATR), trailing 2.5 ATR. Risking about $6.55 (0.7% of equity).
+
+## #80 CLOSE SHORT EUR/USD - 2026-12-16 11:00 UTC
+**Result:** WIN +10.16 USD (+1.55R) after 7h, exit by target @ 1.0710 (entry 1.0744)
+
+**What happened:** best point +4.5 ATR in our favour, worst -0.7 ATR against, exited at +3.9 ATR.
+
+**Why it worked:** The thesis played out: the downtrend carried price to the target. It won despite: the market was choppy (trend efficiency 0.02).
+
+**Tags:** clean_win, choppy, short, forex
