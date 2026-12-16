@@ -1486,3 +1486,10 @@ In the 12h after exit price moved up to 2.5 ATR further in the trade's direction
 **Why it failed:** The setup never worked: instead of continuing to fall, price turned against the trade almost immediately. Closed early when momentum reversed, which kept the loss small. Likely contributors: the market was choppy (trend efficiency 0.07).
 
 **Tags:** immediate_reversal, choppy, short, commodity
+
+## #80 OPEN SHORT EUR/USD - 2026-12-16 04:00 UTC
+**Sold short** 3033.84 @ 1.0744 ($3,259.42 exposure, 10x leverage, margin $325.94, strategy v7)
+
+**Why:** EUR/USD: fast EMA crossed BELOW the slow EMA on this candle, price below the trend EMA (trend EMA slope -0.05%/10h). RSI 41, trend efficiency 0.02 (choppy), price 1.3 ATR below the slow EMA, 100% of forex in downtrends, hourly volatility 0.08%.
+
+**Plan:** stop 1.0765 (+2.5 ATR), target 1.0709 (-4.0 ATR), trailing 2.5 ATR. Risking about $6.55 (0.7% of equity).
