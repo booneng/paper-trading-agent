@@ -1502,3 +1502,10 @@ In the 12h after exit price moved up to 2.5 ATR further in the trade's direction
 **Why it worked:** The thesis played out: the downtrend carried price to the target. It won despite: the market was choppy (trend efficiency 0.02).
 
 **Tags:** clean_win, choppy, short, forex
+
+## #81 OPEN SHORT Copper - 2026-12-16 14:00 UTC
+**Sold short** 92.2904 @ 5.3184 ($490.83 exposure, 5x leverage, margin $98.17, strategy v7)
+
+**Why:** Copper: fast EMA crossed BELOW the slow EMA on this candle, price below the trend EMA (trend EMA slope -0.30%/10h). RSI 49, trend efficiency 0.01 (choppy), price 0.1 ATR below the slow EMA, volume 3.6x average, 100% of commodity in downtrends, hourly volatility 0.61%.
+
+**Plan:** stop 5.4000 (+2.5 ATR), target 5.1878 (-4.0 ATR), trailing 2.5 ATR. Risking about $7.73 (0.8% of equity).
