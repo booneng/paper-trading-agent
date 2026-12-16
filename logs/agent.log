@@ -1513,3 +1513,6 @@
 [2026-12-16 01:07:17 UTC] equity $991.63  free cash $991.63  v7  |  open: -
 [2026-12-16 02:07:16 UTC] Paper trading agent v2.2 started in /home/runner/work/paper-trading-agent/paper-trading-agent - strategy v7, 11 markets, longs on, shorts on, Yahoo client curl_cffi, equity $991.63. Paper money only.
 [2026-12-16 02:07:17 UTC] equity $991.63  free cash $991.63  v7  |  open: -
+[2026-12-16 03:07:15 UTC] Paper trading agent v2.2 started in /home/runner/work/paper-trading-agent/paper-trading-agent - strategy v7, 11 markets, longs on, shorts on, Yahoo client curl_cffi, equity $991.63. Paper money only.
+[2026-12-16 03:07:17 UTC] >> SHORT #78 Silver 7.03998 @ 42.4730 - Silver: fast EMA crossed BELOW the slow EMA on this candle, price below the trend EMA (trend EMA slope -0.25%/10h). RSI 43, trend efficiency 0.07 (choppy), price 0.9 ATR below the slow EMA, volume 0.9x average, 100% of commodity in downtrends, hourly volatility 0.99%.
+[2026-12-16 03:07:17 UTC] equity $991.45  free cash $931.77  v7  |  open: Silver short

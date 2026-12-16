@@ -1460,3 +1460,13 @@ In the 12h after exit price moved up to 0.2 ATR further in the trade's direction
 **Why it failed:** The setup never worked: instead of continuing to fall, price turned against the trade almost immediately. Closed early when momentum reversed, which kept the loss small. Likely contributors: the market was choppy (trend efficiency 0.20).
 
 **Tags:** immediate_reversal, choppy, short, commodity
+
+## #77 FOLLOW-UP Silver
+In the 12h after exit price moved up to 2.5 ATR further in the trade's direction and 1.4 ATR against it. No strong verdict on the exit.
+
+## #78 OPEN SHORT Silver - 2026-12-16 02:00 UTC
+**Sold short** 7.03998 @ 42.4730 ($299.01 exposure, 5x leverage, margin $59.80, strategy v7)
+
+**Why:** Silver: fast EMA crossed BELOW the slow EMA on this candle, price below the trend EMA (trend EMA slope -0.25%/10h). RSI 43, trend efficiency 0.07 (choppy), price 0.9 ATR below the slow EMA, volume 0.9x average, 100% of commodity in downtrends, hourly volatility 0.99%.
+
+**Plan:** stop 43.5294 (+2.5 ATR), target 40.7827 (-4.0 ATR), trailing 2.5 ATR. Risking about $7.56 (0.8% of equity).
