@@ -1470,3 +1470,19 @@ In the 12h after exit price moved up to 2.5 ATR further in the trade's direction
 **Why:** Silver: fast EMA crossed BELOW the slow EMA on this candle, price below the trend EMA (trend EMA slope -0.25%/10h). RSI 43, trend efficiency 0.07 (choppy), price 0.9 ATR below the slow EMA, volume 0.9x average, 100% of commodity in downtrends, hourly volatility 0.99%.
 
 **Plan:** stop 43.5294 (+2.5 ATR), target 40.7827 (-4.0 ATR), trailing 2.5 ATR. Risking about $7.56 (0.8% of equity).
+
+## #79 OPEN SHORT NZD/USD - 2026-12-16 03:00 UTC
+**Sold short** 4722.17 @ 0.53494 ($2,526.07 exposure, 10x leverage, margin $252.61, strategy v7)
+
+**Why:** NZD/USD: fast EMA crossed BELOW the slow EMA on this candle, price below the trend EMA (trend EMA slope -0.05%/10h). RSI 41, trend efficiency 0.02 (choppy), price 1.3 ATR below the slow EMA, 100% of forex in downtrends, hourly volatility 0.12%.
+
+**Plan:** stop 0.53651 (+2.5 ATR), target 0.53242 (-4.0 ATR), trailing 2.5 ATR. Risking about $7.44 (0.8% of equity).
+
+## #78 CLOSE SHORT Silver - 2026-12-16 03:00 UTC
+**Result:** LOSS -3.42 USD (-0.45R) after 1h, exit by trend reversal @ 42.9422 (entry 42.4730)
+
+**What happened:** best point +0.0 ATR in our favour, worst -1.1 ATR against, exited at -1.1 ATR.
+
+**Why it failed:** The setup never worked: instead of continuing to fall, price turned against the trade almost immediately. Closed early when momentum reversed, which kept the loss small. Likely contributors: the market was choppy (trend efficiency 0.07).
+
+**Tags:** immediate_reversal, choppy, short, commodity
