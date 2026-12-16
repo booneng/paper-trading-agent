@@ -1518,3 +1518,6 @@ In the 12h after exit price moved up to 2.5 ATR further in the trade's direction
 **Why it worked:** The thesis played out: the downtrend carried price to the target. It won despite: the market was choppy (trend efficiency 0.02).
 
 **Tags:** clean_win, choppy, short, forex
+
+## #78 FOLLOW-UP Silver
+In the 12h after exit price moved up to 3.3 ATR further in the trade's direction and 0.1 ATR against it. No strong verdict on the exit.
