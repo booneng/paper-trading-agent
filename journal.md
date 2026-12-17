@@ -1530,3 +1530,6 @@ In the 12h after exit price moved up to 3.3 ATR further in the trade's direction
 **Why it failed:** It moved only +1.1 ATR our way before failing. Closed early when momentum reversed, which kept the loss small. Likely contributors: the market was choppy (trend efficiency 0.01).
 
 **Tags:** choppy, short, commodity
+
+## #80 FOLLOW-UP EUR/USD
+In the 12h after exit price moved up to 5.2 ATR further in the trade's direction and 0.7 ATR against it. The move kept going after the exit: the exit was early. Tag: exited_early
