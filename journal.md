@@ -1533,3 +1533,6 @@ In the 12h after exit price moved up to 3.3 ATR further in the trade's direction
 
 ## #80 FOLLOW-UP EUR/USD
 In the 12h after exit price moved up to 5.2 ATR further in the trade's direction and 0.7 ATR against it. The move kept going after the exit: the exit was early. Tag: exited_early
+
+## #79 FOLLOW-UP NZD/USD
+In the 12h after exit price moved up to 1.8 ATR further in the trade's direction and 0.7 ATR against it. No strong verdict on the exit.
