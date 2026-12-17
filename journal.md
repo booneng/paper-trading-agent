@@ -1536,3 +1536,6 @@ In the 12h after exit price moved up to 5.2 ATR further in the trade's direction
 
 ## #79 FOLLOW-UP NZD/USD
 In the 12h after exit price moved up to 1.8 ATR further in the trade's direction and 0.7 ATR against it. No strong verdict on the exit.
+
+## #81 FOLLOW-UP Copper
+In the 12h after exit price moved up to 0.2 ATR further in the trade's direction and 4.3 ATR against it. Price moved further against the position after the exit: getting out was right. Tag: good_exit
