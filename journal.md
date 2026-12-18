@@ -1560,3 +1560,10 @@ In the 12h after exit price moved up to 0.2 ATR further in the trade's direction
 **Why:** EUR/USD: fast EMA crossed BELOW the slow EMA on this candle, price below the trend EMA (trend EMA slope -0.04%/10h). RSI 35, trend efficiency 0.20 (choppy), price 2.2 ATR below the slow EMA, 100% of forex in downtrends, hourly volatility 0.11%.
 
 **Plan:** stop 1.0722 (+2.5 ATR), target 1.0647 (-4.0 ATR), trailing 2.5 ATR. Risking about $7.55 (0.7% of equity).
+
+## #85 OPEN SHORT GBP/USD - 2026-12-18 20:00 UTC
+**Sold short** 1900.38 @ 1.2763 ($2,425.36 exposure, 10x leverage, margin $242.54, strategy v7)
+
+**Why:** GBP/USD: fast EMA crossed BELOW the slow EMA on this candle, price below the trend EMA (trend EMA slope -0.06%/10h). RSI 41, trend efficiency 0.21 (moderate trend), price 1.3 ATR below the slow EMA, 100% of forex in downtrends, hourly volatility 0.12%.
+
+**Plan:** stop 1.2802 (+2.5 ATR), target 1.2700 (-4.0 ATR), trailing 2.5 ATR. Risking about $7.43 (0.7% of equity).
