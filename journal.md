@@ -1539,3 +1539,24 @@ In the 12h after exit price moved up to 1.8 ATR further in the trade's direction
 
 ## #81 FOLLOW-UP Copper
 In the 12h after exit price moved up to 0.2 ATR further in the trade's direction and 4.3 ATR against it. Price moved further against the position after the exit: getting out was right. Tag: good_exit
+
+## #82 OPEN LONG Bitcoin - 2026-12-18 17:00 UTC
+**Bought** 0.00524515 @ 45,638.34 ($239.38 exposure, strategy v7)
+
+**Why:** Bitcoin: fast EMA crossed ABOVE the slow EMA on this candle, price above the trend EMA (trend EMA slope -0.24%/10h). RSI 60, trend efficiency 0.06 (choppy), price 1.2 ATR above the slow EMA, volume 1.2x average, 100% of crypto in uptrends, hourly volatility 1.26%.
+
+**Plan:** stop 44,197.57 (-2.5 ATR), target 47,943.56 (+4.0 ATR), trailing 2.5 ATR. Risking about $8.04 (0.8% of equity).
+
+## #83 OPEN LONG Solana - 2026-12-18 17:00 UTC
+**Bought** 4.22888 @ 57.3387 ($242.48 exposure, strategy v7)
+
+**Why:** Solana: fast EMA crossed ABOVE the slow EMA on this candle, price above the trend EMA (trend EMA slope -0.19%/10h). RSI 63, trend efficiency 0.07 (choppy), price 1.8 ATR above the slow EMA, volume 1.5x average, 100% of crypto in uptrends, hourly volatility 1.25%.
+
+**Plan:** stop 55.5523 (-2.5 ATR), target 60.1968 (+4.0 ATR), trailing 2.5 ATR. Risking about $8.04 (0.8% of equity).
+
+## #84 OPEN SHORT EUR/USD - 2026-12-18 13:00 UTC
+**Sold short** 2641.77 @ 1.0693 ($2,824.84 exposure, 10x leverage, margin $282.48, strategy v7)
+
+**Why:** EUR/USD: fast EMA crossed BELOW the slow EMA on this candle, price below the trend EMA (trend EMA slope -0.04%/10h). RSI 35, trend efficiency 0.20 (choppy), price 2.2 ATR below the slow EMA, 100% of forex in downtrends, hourly volatility 0.11%.
+
+**Plan:** stop 1.0722 (+2.5 ATR), target 1.0647 (-4.0 ATR), trailing 2.5 ATR. Risking about $7.55 (0.7% of equity).
