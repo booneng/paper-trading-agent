@@ -1,6 +1,6 @@
 
-Equity $1,031.12 (+3.11%)  free cash $254.43  strategy v7  agent 2.2  since 2026-11-19 15:01 UTC
-  OPEN #82 long  Bitcoin   entry 45,638.34 now 47,159.99 stop 46,249.19 target 47,943.56 uP&L +7.74
+Equity $1,031.26 (+3.13%)  free cash $254.43  strategy v7  agent 2.2  since 2026-11-19 15:01 UTC
+  OPEN #82 long  Bitcoin   entry 45,638.34 now 47,186.68 stop 46,289.01 target 47,943.56 uP&L +7.88
   OPEN #84 short EUR/USD   entry 1.0693 now 1.0671 stop 1.0697 target 1.0647 uP&L +5.75
   OPEN #85 short GBP/USD   entry 1.2763 now 1.2770 stop 1.2802 target 1.2700 uP&L -1.44
   Closed 82, win rate 39%, +0.09R avg, P&L +19.07

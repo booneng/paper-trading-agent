@@ -1576,3 +1576,6 @@ In the 12h after exit price moved up to 0.2 ATR further in the trade's direction
 **Why it worked:** The thesis played out: the uptrend carried price to the target. It won despite: the market was choppy (trend efficiency 0.07).
 
 **Tags:** clean_win, choppy, long, crypto
+
+## #83 FOLLOW-UP Solana
+In the 12h after exit price moved up to 0.7 ATR further in the trade's direction and 0.9 ATR against it. No strong verdict on the exit.
