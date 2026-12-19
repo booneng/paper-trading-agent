@@ -1567,3 +1567,12 @@ In the 12h after exit price moved up to 0.2 ATR further in the trade's direction
 **Why:** GBP/USD: fast EMA crossed BELOW the slow EMA on this candle, price below the trend EMA (trend EMA slope -0.06%/10h). RSI 41, trend efficiency 0.21 (moderate trend), price 1.3 ATR below the slow EMA, 100% of forex in downtrends, hourly volatility 0.12%.
 
 **Plan:** stop 1.2802 (+2.5 ATR), target 1.2700 (-4.0 ATR), trailing 2.5 ATR. Risking about $7.43 (0.7% of equity).
+
+## #83 CLOSE LONG Solana - 2026-12-19 05:00 UTC
+**Result:** WIN +11.46 USD (+1.43R) after 12h, exit by target @ 60.1667 (entry 57.3387)
+
+**What happened:** best point +4.2 ATR in our favour, worst -0.4 ATR against, exited at +4.0 ATR.
+
+**Why it worked:** The thesis played out: the uptrend carried price to the target. It won despite: the market was choppy (trend efficiency 0.07).
+
+**Tags:** clean_win, choppy, long, crypto
