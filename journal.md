@@ -1591,3 +1591,19 @@ In the 12h after exit price moved up to 0.7 ATR further in the trade's direction
 
 ## #82 FOLLOW-UP Bitcoin
 In the 12h after exit price moved up to 1.9 ATR further in the trade's direction and 0.6 ATR against it. No strong verdict on the exit.
+
+## #86 OPEN LONG Ethereum - 2026-12-20 18:00 UTC
+**Bought** 0.202835 @ 1,552.60 ($314.92 exposure, strategy v7)
+
+**Why:** Ethereum: fast EMA crossed ABOVE the slow EMA on this candle, price above the trend EMA (trend EMA slope +0.58%/10h). RSI 53, trend efficiency 0.08 (choppy), price 0.4 ATR above the slow EMA, volume 1.1x average, 100% of crypto in uptrends, hourly volatility 0.98%.
+
+**Plan:** stop 1,514.64 (-2.5 ATR), target 1,613.32 (+4.0 ATR), trailing 2.5 ATR. Risking about $8.33 (0.8% of equity).
+
+## #86 CLOSE LONG Ethereum - 2026-12-20 21:00 UTC
+**Result:** LOSS -4.15 USD (-0.50R) after 3h, exit by trend reversal @ 1,535.23 (entry 1,552.60)
+
+**What happened:** best point +0.4 ATR in our favour, worst -1.7 ATR against, exited at -1.1 ATR.
+
+**Why it failed:** The setup never worked: instead of continuing to rise, price turned against the trade almost immediately. Closed early when momentum reversed, which kept the loss small. Likely contributors: the market was choppy (trend efficiency 0.08).
+
+**Tags:** immediate_reversal, choppy, long, crypto

@@ -1643,3 +1643,7 @@
 [2026-12-20 13:13:14 UTC] Daily report written: /home/runner/work/paper-trading-agent/paper-trading-agent/reports/2026-12-20.md
 [2026-12-20 18:16:44 UTC] Paper trading agent v2.2 started in /home/runner/work/paper-trading-agent/paper-trading-agent - strategy v7, 11 markets, longs on, shorts on, Yahoo client curl_cffi, equity $1,026.41. Paper money only.
 [2026-12-20 18:16:46 UTC] equity $1,026.41  free cash $496.86  v7  |  open: EUR/USD short, GBP/USD short
+[2026-12-20 22:17:55 UTC] Paper trading agent v2.2 started in /home/runner/work/paper-trading-agent/paper-trading-agent - strategy v7, 11 markets, longs on, shorts on, Yahoo client curl_cffi, equity $1,026.41. Paper money only.
+[2026-12-20 22:17:55 UTC] >> LONG  #86 Ethereum 0.202835 @ 1,552.60 - Ethereum: fast EMA crossed ABOVE the slow EMA on this candle, price above the trend EMA (trend EMA slope +0.58%/10h). RSI 53, trend efficiency 0.08 (choppy), price 0.4 ATR above the slow EMA, volume 1.1x average, 100% of crypto in uptrends, hourly volatility 0.98%.
+[2026-12-20 22:17:55 UTC] >> CLOSE #86 long Ethereum @ 1,535.23 (trend reversal) P&L -4.15 (-0.50R) - The setup never worked: instead of continuing to rise, price turned against the trade almost immediately. Closed early when momentum reversed, which kept the loss small. Likely contributors: the market was choppy (trend efficiency 0.08).
+[2026-12-20 22:17:56 UTC] equity $1,022.04  free cash $492.71  v7  |  open: EUR/USD short, GBP/USD short
