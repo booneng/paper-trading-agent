@@ -1579,3 +1579,12 @@ In the 12h after exit price moved up to 0.2 ATR further in the trade's direction
 
 ## #83 FOLLOW-UP Solana
 In the 12h after exit price moved up to 0.7 ATR further in the trade's direction and 0.9 ATR against it. No strong verdict on the exit.
+
+## #82 CLOSE LONG Bitcoin - 2026-12-20 03:00 UTC
+**Result:** WIN +2.81 USD (+0.35R) after 33h, exit by trailing stop @ 46,265.87 (entry 45,638.34)
+
+**What happened:** best point +3.1 ATR in our favour, worst -0.4 ATR against, exited at +1.1 ATR.
+
+**Why it worked:** The trend ran +3.1 ATR our way and the trailing stop locked in part of it, but 2.0 ATR of open profit was given back. It won despite: the market was choppy (trend efficiency 0.06).
+
+**Tags:** gave_back, choppy, long, crypto

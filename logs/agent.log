@@ -1632,3 +1632,6 @@
 [2026-12-19 22:03:00 UTC] equity $1,031.26  free cash $254.43  v7  |  open: Bitcoin long, EUR/USD short, GBP/USD short
 [2026-12-20 00:52:21 UTC] Paper trading agent v2.2 started in /home/runner/work/paper-trading-agent/paper-trading-agent - strategy v7, 11 markets, longs on, shorts on, Yahoo client curl_cffi, equity $1,031.26. Paper money only.
 [2026-12-20 00:52:22 UTC] equity $1,030.75  free cash $254.43  v7  |  open: Bitcoin long, EUR/USD short, GBP/USD short
+[2026-12-20 06:11:07 UTC] Paper trading agent v2.2 started in /home/runner/work/paper-trading-agent/paper-trading-agent - strategy v7, 11 markets, longs on, shorts on, Yahoo client curl_cffi, equity $1,030.75. Paper money only.
+[2026-12-20 06:11:07 UTC] >> CLOSE #82 long Bitcoin @ 46,265.87 (trailing stop) P&L +2.81 (+0.35R) - The trend ran +3.1 ATR our way and the trailing stop locked in part of it, but 2.0 ATR of open profit was given back. It won despite: the market was choppy (trend efficiency 0.06).
+[2026-12-20 06:11:08 UTC] equity $1,026.41  free cash $496.86  v7  |  open: EUR/USD short, GBP/USD short
