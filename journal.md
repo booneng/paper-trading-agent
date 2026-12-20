@@ -1588,3 +1588,6 @@ In the 12h after exit price moved up to 0.7 ATR further in the trade's direction
 **Why it worked:** The trend ran +3.1 ATR our way and the trailing stop locked in part of it, but 2.0 ATR of open profit was given back. It won despite: the market was choppy (trend efficiency 0.06).
 
 **Tags:** gave_back, choppy, long, crypto
+
+## #82 FOLLOW-UP Bitcoin
+In the 12h after exit price moved up to 1.9 ATR further in the trade's direction and 0.6 ATR against it. No strong verdict on the exit.

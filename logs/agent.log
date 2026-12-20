@@ -1641,3 +1641,5 @@
 [2026-12-20 13:13:13 UTC] Current strategy v7: train +2.12% (DD 10.0%, 202 trades) | unseen +9.68% (DD 10.5%, 88 trades)
 [2026-12-20 13:13:14 UTC] No change adopted.
 [2026-12-20 13:13:14 UTC] Daily report written: /home/runner/work/paper-trading-agent/paper-trading-agent/reports/2026-12-20.md
+[2026-12-20 18:16:44 UTC] Paper trading agent v2.2 started in /home/runner/work/paper-trading-agent/paper-trading-agent - strategy v7, 11 markets, longs on, shorts on, Yahoo client curl_cffi, equity $1,026.41. Paper money only.
+[2026-12-20 18:16:46 UTC] equity $1,026.41  free cash $496.86  v7  |  open: EUR/USD short, GBP/USD short
