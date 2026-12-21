@@ -1,8 +1,9 @@
 
-Equity $1,012.14 (+1.21%)  free cash $155.10  strategy v7  agent 2.2  since 2026-11-19 15:01 UTC
-  OPEN #84 short EUR/USD   entry 1.0693 now 1.0692 stop 1.0695 target 1.0647 uP&L +0.32
-  OPEN #85 short GBP/USD   entry 1.2763 now 1.2791 stop 1.2802 target 1.2700 uP&L -5.32
-  OPEN #87 short Bitcoin   entry 45,923.57 now 45,958.33 stop 46,928.13 target 44,316.27 uP&L -0.59
+Equity $1,016.53 (+1.65%)  free cash $70.34  strategy v7  agent 2.2  since 2026-11-19 15:01 UTC
+  OPEN #84 short EUR/USD   entry 1.0693 now 1.0677 stop 1.0695 target 1.0647 uP&L +4.24
+  OPEN #85 short GBP/USD   entry 1.2763 now 1.2763 stop 1.2795 target 1.2700 uP&L -0.01
+  OPEN #87 short Bitcoin   entry 45,923.57 now 45,938.10 stop 46,608.26 target 44,316.27 uP&L -0.44
+  OPEN #88 long  Silver    entry 43.4374 now 42.9350 stop 42.7378 target 44.6950 uP&L -4.98
   Closed 84, win rate 39%, +0.08R avg, P&L +17.73
   Lessons: Trades with higher share of its asset class trending the same way (split at 1) did better: +0.23R vs -0.26R per trade. Trades with higher trend slope (split at 0.004) did better: +0.27R vs -0.10R per trade. All long trades: 25 trades, win rate 16%, -0.45R avg, -76.02 USD. All short trades: 59 trades, win rate 49%, +0.31R avg, +93.75 USD. All crypto trades: 29 trades, win rate 45%, -0.02R avg, -3.70 USD. All forex trades: 34 trades, win rate 50%, +0.41R avg, +77.25 USD. All commodity trades: 21 trades, win rate 14%, -0.31R avg, -55.82 USD. 'stopped out, then price recovered' trades lose: 4 trades, win rate 0%, -1.02R each, -29.78 USD total. 'entered late / overextended' trades lose: 7 trades, win rate 29%, -0.42R each, -15.71 USD total.
 

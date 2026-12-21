@@ -1614,3 +1614,10 @@ In the 12h after exit price moved up to 1.9 ATR further in the trade's direction
 **Why:** Bitcoin: fast EMA crossed BELOW the slow EMA 1h ago, price below the trend EMA (trend EMA slope +0.12%/10h). RSI 39, trend efficiency 0.17 (choppy), price 1.5 ATR below the slow EMA, volume 2.1x average, 100% of crypto in downtrends, hourly volatility 0.88%.
 
 **Plan:** stop 46,928.13 (+2.5 ATR), target 44,316.27 (-4.0 ATR), trailing 2.5 ATR. Risking about $8.05 (0.8% of equity).
+
+## #88 OPEN LONG Silver - 2026-12-21 01:00 UTC
+**Bought** 9.74661 @ 43.4374 ($423.37 exposure, 5x leverage, margin $84.67, strategy v7)
+
+**Why:** Silver: fast EMA crossed ABOVE the slow EMA 2h ago, price above the trend EMA (trend EMA slope -0.05%/10h). RSI 58, trend efficiency 0.20 (moderate trend), price 1.0 ATR above the slow EMA, volume 1.8x average, 50% of commodity in uptrends, hourly volatility 0.72%.
+
+**Plan:** stop 42.6513 (-2.5 ATR), target 44.6950 (+4.0 ATR), trailing 2.5 ATR. Risking about $7.83 (0.8% of equity).
