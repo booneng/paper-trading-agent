@@ -1621,3 +1621,33 @@ In the 12h after exit price moved up to 1.9 ATR further in the trade's direction
 **Why:** Silver: fast EMA crossed ABOVE the slow EMA 2h ago, price above the trend EMA (trend EMA slope -0.05%/10h). RSI 58, trend efficiency 0.20 (moderate trend), price 1.0 ATR above the slow EMA, volume 1.8x average, 50% of commodity in uptrends, hourly volatility 0.72%.
 
 **Plan:** stop 42.6513 (-2.5 ATR), target 44.6950 (+4.0 ATR), trailing 2.5 ATR. Risking about $7.83 (0.8% of equity).
+
+## #86 FOLLOW-UP Ethereum
+In the 12h after exit price moved up to 0.4 ATR further in the trade's direction and 3.1 ATR against it. Price moved further against the position after the exit: getting out was right. Tag: good_exit
+
+## #84 CLOSE SHORT EUR/USD - 2026-12-21 09:00 UTC
+**Result:** LOSS -0.89 USD (-0.12R) after 20h, exit by trailing stop @ 1.0696 (entry 1.0693)
+
+**What happened:** best point +2.3 ATR in our favour, worst -0.7 ATR against, exited at -0.3 ATR.
+
+**Why it failed:** It was +2.3 ATR in profit but the gain was lost - the exits were too loose to protect it. Likely contributors: the market was choppy (trend efficiency 0.20); entry was late, 2.2 ATR beyond the slow EMA.
+
+**Tags:** gave_back, choppy, extended, short, forex
+
+## #85 CLOSE SHORT GBP/USD - 2026-12-21 12:00 UTC
+**Result:** LOSS -6.52 USD (-0.88R) after 16h, exit by trailing stop @ 1.2797 (entry 1.2763)
+
+**What happened:** best point +0.2 ATR in our favour, worst -2.1 ATR against, exited at -2.2 ATR.
+
+**Why it failed:** The setup never worked: instead of continuing to fall, price turned against the trade almost immediately. Entry conditions looked healthy, so this is likely normal noise - a loss the strategy expects to take.
+
+**Tags:** immediate_reversal, short, forex
+
+## #88 CLOSE LONG Silver - 2026-12-21 08:00 UTC
+**Result:** LOSS -7.15 USD (-0.91R) after 7h, exit by trailing stop @ 42.7207 (entry 43.4374)
+
+**What happened:** best point +0.5 ATR in our favour, worst -2.3 ATR against, exited at -2.3 ATR.
+
+**Why it failed:** It moved only +0.5 ATR our way before failing. Entry conditions looked healthy, so this is likely normal noise - a loss the strategy expects to take.
+
+**Tags:** long, commodity

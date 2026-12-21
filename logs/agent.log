@@ -1653,3 +1653,12 @@
 [2026-12-21 08:46:07 UTC] Paper trading agent v2.2 started in /home/runner/work/paper-trading-agent/paper-trading-agent - strategy v7, 11 markets, longs on, shorts on, Yahoo client curl_cffi, equity $1,012.14. Paper money only.
 [2026-12-21 08:46:08 UTC] >> LONG  #88 Silver 9.74661 @ 43.4374 - Silver: fast EMA crossed ABOVE the slow EMA 2h ago, price above the trend EMA (trend EMA slope -0.05%/10h). RSI 58, trend efficiency 0.20 (moderate trend), price 1.0 ATR above the slow EMA, volume 1.8x average, 50% of commodity in uptrends, hourly volatility 0.72%.
 [2026-12-21 08:46:08 UTC] equity $1,016.53  free cash $70.34  v7  |  open: EUR/USD short, GBP/USD short, Bitcoin short, Silver long
+[2026-12-21 18:52:28 UTC] Paper trading agent v2.2 started in /home/runner/work/paper-trading-agent/paper-trading-agent - strategy v7, 11 markets, longs on, shorts on, Yahoo client curl_cffi, equity $1,016.53. Paper money only.
+[2026-12-21 18:52:28 UTC] >> CLOSE #84 short EUR/USD @ 1.0696 (trailing stop) P&L -0.89 (-0.12R) - It was +2.3 ATR in profit but the gain was lost - the exits were too loose to protect it. Likely contributors: the market was choppy (trend efficiency 0.20); entry was late, 2.2 ATR beyond the slow EMA.
+[2026-12-21 18:52:28 UTC] >> CLOSE #85 short GBP/USD @ 1.2797 (trailing stop) P&L -6.52 (-0.88R) - The setup never worked: instead of continuing to fall, price turned against the trade almost immediately. Entry conditions looked healthy, so this is likely normal noise - a loss the strategy expects to take.
+[2026-12-21 18:52:29 UTC] >> CLOSE #88 long Silver @ 42.7207 (trailing stop) P&L -7.15 (-0.91R) - It moved only +0.5 ATR our way before failing. Entry conditions looked healthy, so this is likely normal noise - a loss the strategy expects to take.
+[2026-12-21 18:52:29 UTC] equity $1,010.97  free cash $665.55  v7  |  open: Bitcoin short
+[2026-12-21 18:52:29 UTC] Learning: loading 90 days of hourly prices for 11 markets...
+[2026-12-21 18:52:40 UTC] Current strategy v7: train +4.52% (DD 10.2%, 201 trades) | unseen +7.92% (DD 10.5%, 92 trades)
+[2026-12-21 18:52:41 UTC] No change adopted.
+[2026-12-21 18:52:41 UTC] Daily report written: /home/runner/work/paper-trading-agent/paper-trading-agent/reports/2026-12-21.md
