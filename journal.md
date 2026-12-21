@@ -1607,3 +1607,10 @@ In the 12h after exit price moved up to 1.9 ATR further in the trade's direction
 **Why it failed:** The setup never worked: instead of continuing to rise, price turned against the trade almost immediately. Closed early when momentum reversed, which kept the loss small. Likely contributors: the market was choppy (trend efficiency 0.08).
 
 **Tags:** immediate_reversal, choppy, long, crypto
+
+## #87 OPEN SHORT Bitcoin - 2026-12-20 22:00 UTC
+**Sold short** 0.00734421 @ 45,923.57 ($337.27 exposure, strategy v7)
+
+**Why:** Bitcoin: fast EMA crossed BELOW the slow EMA 1h ago, price below the trend EMA (trend EMA slope +0.12%/10h). RSI 39, trend efficiency 0.17 (choppy), price 1.5 ATR below the slow EMA, volume 2.1x average, 100% of crypto in downtrends, hourly volatility 0.88%.
+
+**Plan:** stop 46,928.13 (+2.5 ATR), target 44,316.27 (-4.0 ATR), trailing 2.5 ATR. Risking about $8.05 (0.8% of equity).
