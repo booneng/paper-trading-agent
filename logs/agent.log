@@ -1675,3 +1675,9 @@
 [2026-12-22 16:40:33 UTC] >> CLOSE #89 short GBP/USD @ 1.2782 (trailing stop) P&L -1.26 (-0.17R) - It was +2.2 ATR in profit but the gain was lost - the exits were too loose to protect it. Likely contributors: the market was choppy (trend efficiency 0.04).
 [2026-12-22 16:40:33 UTC] >> CLOSE #91 short Copper @ 5.4792 (trailing stop) P&L -4.23 (-0.54R) - It was +2.1 ATR in profit but the gain was lost - the exits were too loose to protect it. Entry conditions looked healthy, so this is likely normal noise - a loss the strategy expects to take.
 [2026-12-22 16:40:33 UTC] equity $994.15  free cash $994.15  v7  |  open: -
+[2026-12-22 21:53:47 UTC] Paper trading agent v2.2 started in /home/runner/work/paper-trading-agent/paper-trading-agent - strategy v7, 11 markets, longs on, shorts on, Yahoo client curl_cffi, equity $994.15. Paper money only.
+[2026-12-22 21:53:49 UTC] equity $994.15  free cash $994.15  v7  |  open: -
+[2026-12-22 21:53:49 UTC] Learning: loading 90 days of hourly prices for 11 markets...
+[2026-12-22 21:53:59 UTC] Current strategy v7: train +5.12% (DD 9.4%, 195 trades) | unseen +6.17% (DD 10.5%, 96 trades)
+[2026-12-22 21:54:01 UTC] No change adopted.
+[2026-12-22 21:54:01 UTC] Daily report written: /home/runner/work/paper-trading-agent/paper-trading-agent/reports/2026-12-22.md

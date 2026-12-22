@@ -1720,3 +1720,9 @@ In the 12h after exit price moved up to 2.5 ATR further in the trade's direction
 **Why it failed:** It was +2.1 ATR in profit but the gain was lost - the exits were too loose to protect it. Entry conditions looked healthy, so this is likely normal noise - a loss the strategy expects to take.
 
 **Tags:** gave_back, short, commodity
+
+## #90 FOLLOW-UP EUR/USD
+In the 12h after exit price moved up to 1.5 ATR further in the trade's direction and 1.6 ATR against it. No strong verdict on the exit.
+
+## #89 FOLLOW-UP GBP/USD
+In the 12h after exit price moved up to 0.7 ATR further in the trade's direction and 2.2 ATR against it. Price moved further against the position after the exit: getting out was right. Tag: good_exit
