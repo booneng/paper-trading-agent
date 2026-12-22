@@ -1667,3 +1667,26 @@ In the 12h after exit price moved up to 1.8 ATR further in the trade's direction
 
 ## #88 FOLLOW-UP Silver
 In the 12h after exit price moved up to 1.0 ATR further in the trade's direction and 2.0 ATR against it. No strong verdict on the exit.
+
+## #87 CLOSE SHORT Bitcoin - 2026-12-22 03:00 UTC
+**Result:** WIN +1.61 USD (+0.20R) (incl. $0.11 short borrow fee) after 29h, exit by trailing stop @ 45,596.95 (entry 45,923.57)
+
+**What happened:** best point +3.7 ATR in our favour, worst -1.3 ATR against, exited at +0.8 ATR.
+
+**Why it worked:** The trend ran +3.7 ATR our way and the trailing stop locked in part of it, but 2.9 ATR of open profit was given back. It won despite: the market was choppy (trend efficiency 0.17).
+
+**Tags:** gave_back, choppy, short, crypto
+
+## #90 OPEN SHORT EUR/USD - 2026-12-22 02:00 UTC
+**Sold short** 3100.97 @ 1.0690 ($3,314.80 exposure, 10x leverage, margin $331.48, strategy v7)
+
+**Why:** EUR/USD: fast EMA crossed BELOW the slow EMA on this candle, price below the trend EMA (trend EMA slope -0.04%/10h). RSI 43, trend efficiency 0.02 (choppy), price 1.0 ATR below the slow EMA, 100% of forex in downtrends, hourly volatility 0.09%.
+
+**Plan:** stop 1.0713 (+2.5 ATR), target 1.0652 (-4.0 ATR), trailing 2.5 ATR. Risking about $7.37 (0.7% of equity).
+
+## #91 OPEN SHORT Copper - 2026-12-22 06:00 UTC
+**Sold short** 147.949 @ 5.4528 ($806.74 exposure, 5x leverage, margin $161.35, strategy v7)
+
+**Why:** Copper: fast EMA crossed BELOW the slow EMA on this candle, price below the trend EMA (trend EMA slope +0.07%/10h). RSI 39, trend efficiency 0.28 (moderate trend), price 1.5 ATR below the slow EMA, volume 1.2x average, 75% of commodity in downtrends, hourly volatility 0.38%.
+
+**Plan:** stop 5.5040 (+2.5 ATR), target 5.3709 (-4.0 ATR), trailing 2.5 ATR. Risking about $7.90 (0.8% of equity).
