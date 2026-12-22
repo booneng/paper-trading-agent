@@ -1651,3 +1651,19 @@ In the 12h after exit price moved up to 0.4 ATR further in the trade's direction
 **Why it failed:** It moved only +0.5 ATR our way before failing. Entry conditions looked healthy, so this is likely normal noise - a loss the strategy expects to take.
 
 **Tags:** long, commodity
+
+## #84 FOLLOW-UP EUR/USD
+In the 12h after exit price moved up to 0.2 ATR further in the trade's direction and 2.2 ATR against it. Price moved further against the position after the exit: getting out was right. Tag: good_exit
+
+## #89 OPEN SHORT GBP/USD - 2026-12-21 18:00 UTC
+**Sold short** 2128.05 @ 1.2776 ($2,718.73 exposure, 10x leverage, margin $271.87, strategy v7)
+
+**Why:** GBP/USD: fast EMA crossed BELOW the slow EMA on this candle, price below the trend EMA (trend EMA slope -0.04%/10h). RSI 48, trend efficiency 0.04 (choppy), price 0.3 ATR below the slow EMA, 100% of forex in downtrends, hourly volatility 0.11%.
+
+**Plan:** stop 1.2811 (+2.5 ATR), target 1.2719 (-4.0 ATR), trailing 2.5 ATR. Risking about $7.57 (0.7% of equity).
+
+## #85 FOLLOW-UP GBP/USD
+In the 12h after exit price moved up to 1.8 ATR further in the trade's direction and 0.4 ATR against it. No strong verdict on the exit.
+
+## #88 FOLLOW-UP Silver
+In the 12h after exit price moved up to 1.0 ATR further in the trade's direction and 2.0 ATR against it. No strong verdict on the exit.

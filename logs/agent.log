@@ -1662,3 +1662,6 @@
 [2026-12-21 18:52:40 UTC] Current strategy v7: train +4.52% (DD 10.2%, 201 trades) | unseen +7.92% (DD 10.5%, 92 trades)
 [2026-12-21 18:52:41 UTC] No change adopted.
 [2026-12-21 18:52:41 UTC] Daily report written: /home/runner/work/paper-trading-agent/paper-trading-agent/reports/2026-12-21.md
+[2026-12-22 01:21:03 UTC] Paper trading agent v2.2 started in /home/runner/work/paper-trading-agent/paper-trading-agent - strategy v7, 11 markets, longs on, shorts on, Yahoo client curl_cffi, equity $1,010.97. Paper money only.
+[2026-12-22 01:21:03 UTC] >> SHORT #89 GBP/USD 2128.05 @ 1.2776 - GBP/USD: fast EMA crossed BELOW the slow EMA on this candle, price below the trend EMA (trend EMA slope -0.04%/10h). RSI 48, trend efficiency 0.04 (choppy), price 0.3 ATR below the slow EMA, 100% of forex in downtrends, hourly volatility 0.11%.
+[2026-12-22 01:21:03 UTC] equity $1,009.52  free cash $393.68  v7  |  open: Bitcoin short, GBP/USD short
