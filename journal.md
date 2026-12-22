@@ -1690,3 +1690,33 @@ In the 12h after exit price moved up to 1.0 ATR further in the trade's direction
 **Why:** Copper: fast EMA crossed BELOW the slow EMA on this candle, price below the trend EMA (trend EMA slope +0.07%/10h). RSI 39, trend efficiency 0.28 (moderate trend), price 1.5 ATR below the slow EMA, volume 1.2x average, 75% of commodity in downtrends, hourly volatility 0.38%.
 
 **Plan:** stop 5.5040 (+2.5 ATR), target 5.3709 (-4.0 ATR), trailing 2.5 ATR. Risking about $7.90 (0.8% of equity).
+
+## #87 FOLLOW-UP Bitcoin
+In the 12h after exit price moved up to 2.5 ATR further in the trade's direction and 0.7 ATR against it. The move kept going after the exit: the exit was early. Tag: exited_early
+
+## #90 CLOSE SHORT EUR/USD - 2026-12-22 08:00 UTC
+**Result:** LOSS -5.13 USD (-0.70R) after 6h, exit by trailing stop @ 1.0706 (entry 1.0690)
+
+**What happened:** best point +1.2 ATR in our favour, worst -2.6 ATR against, exited at -1.7 ATR.
+
+**Why it failed:** It moved only +1.2 ATR our way before failing. Likely contributors: the market was choppy (trend efficiency 0.02).
+
+**Tags:** choppy, short, forex
+
+## #89 CLOSE SHORT GBP/USD - 2026-12-22 08:00 UTC
+**Result:** LOSS -1.26 USD (-0.17R) after 14h, exit by trailing stop @ 1.2782 (entry 1.2776)
+
+**What happened:** best point +2.2 ATR in our favour, worst -0.8 ATR against, exited at -0.4 ATR.
+
+**Why it failed:** It was +2.2 ATR in profit but the gain was lost - the exits were too loose to protect it. Likely contributors: the market was choppy (trend efficiency 0.04).
+
+**Tags:** gave_back, choppy, short, forex
+
+## #91 CLOSE SHORT Copper - 2026-12-22 15:00 UTC
+**Result:** LOSS -4.23 USD (-0.54R) after 9h, exit by trailing stop @ 5.4792 (entry 5.4528)
+
+**What happened:** best point +2.1 ATR in our favour, worst -1.5 ATR against, exited at -1.3 ATR.
+
+**Why it failed:** It was +2.1 ATR in profit but the gain was lost - the exits were too loose to protect it. Entry conditions looked healthy, so this is likely normal noise - a loss the strategy expects to take.
+
+**Tags:** gave_back, short, commodity
