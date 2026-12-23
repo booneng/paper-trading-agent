@@ -1733,3 +1733,29 @@ In the 12h after exit price moved up to 0.7 ATR further in the trade's direction
 **Why:** Copper: fast EMA crossed ABOVE the slow EMA 1h ago, price above the trend EMA (trend EMA slope +0.04%/10h). RSI 55, trend efficiency 0.04 (choppy), price 0.6 ATR above the slow EMA, volume 0.9x average, 50% of commodity in uptrends, hourly volatility 0.35%.
 
 **Plan:** stop 5.4371 (-2.5 ATR), target 5.5634 (+4.0 ATR), trailing 2.5 ATR. Risking about $7.79 (0.8% of equity).
+
+## #93 OPEN SHORT EUR/USD - 2026-12-23 03:00 UTC
+**Sold short** 3067.52 @ 1.0690 ($3,279.04 exposure, 10x leverage, margin $327.90, strategy v7)
+
+**Why:** EUR/USD: fast EMA crossed BELOW the slow EMA on this candle, price below the trend EMA (trend EMA slope -0.03%/10h). RSI 41, trend efficiency 0.03 (choppy), price 1.3 ATR below the slow EMA, 100% of forex in downtrends, hourly volatility 0.07%.
+
+**Plan:** stop 1.0709 (+2.5 ATR), target 1.0658 (-4.0 ATR), trailing 2.5 ATR. Risking about $6.10 (0.6% of equity).
+
+## #94 OPEN SHORT GBP/USD - 2026-12-23 04:00 UTC
+**Sold short** 2569.66 @ 1.2761 ($3,279.11 exposure, 10x leverage, margin $327.91, strategy v7)
+
+**Why:** GBP/USD: fast EMA crossed BELOW the slow EMA on this candle, price below the trend EMA (trend EMA slope -0.02%/10h). RSI 36, trend efficiency 0.12 (choppy), price 1.9 ATR below the slow EMA, 100% of forex in downtrends, hourly volatility 0.09%.
+
+**Plan:** stop 1.2788 (+2.5 ATR), target 1.2717 (-4.0 ATR), trailing 2.5 ATR. Risking about $7.00 (0.7% of equity).
+
+## #92 CLOSE LONG Copper - 2026-12-23 03:00 UTC
+**Result:** LOSS -6.99 USD (-0.90R) after 2h, exit by trend reversal @ 5.4423 (entry 5.4857)
+
+**What happened:** best point +0.5 ATR in our favour, worst -2.4 ATR against, exited at -2.2 ATR.
+
+**Why it failed:** The setup never worked: instead of continuing to rise, price turned against the trade almost immediately. Closed early when momentum reversed, which kept the loss small. Likely contributors: the market was choppy (trend efficiency 0.04).
+
+**Tags:** immediate_reversal, choppy, long, commodity
+
+## #91 FOLLOW-UP Copper
+In the 12h after exit price moved up to 2.0 ATR further in the trade's direction and 0.8 ATR against it. No strong verdict on the exit.
