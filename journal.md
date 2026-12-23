@@ -1762,3 +1762,10 @@ In the 12h after exit price moved up to 2.0 ATR further in the trade's direction
 
 ## #92 FOLLOW-UP Copper
 In the 12h after exit price moved up to 1.3 ATR further in the trade's direction and 1.2 ATR against it. No strong verdict on the exit.
+
+## #95 OPEN LONG AUD/USD - 2026-12-23 19:00 UTC
+**Bought** 4992.12 @ 0.65033 ($3,246.55 exposure, 10x leverage, margin $324.65, strategy v7)
+
+**Why:** AUD/USD: fast EMA crossed ABOVE the slow EMA on this candle, price above the trend EMA (trend EMA slope +0.03%/10h). RSI 56, trend efficiency 0.06 (choppy), price 0.9 ATR above the slow EMA, 33% of forex in uptrends, hourly volatility 0.09%.
+
+**Plan:** stop 0.64884 (-2.5 ATR), target 0.65272 (+4.0 ATR), trailing 2.5 ATR. Risking about $7.44 (0.8% of equity).
