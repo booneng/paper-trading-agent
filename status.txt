@@ -1,5 +1,6 @@
 
-Equity $994.15 (-0.58%)  free cash $994.15  strategy v7  agent 2.2  since 2026-11-19 15:01 UTC
+Equity $993.65 (-0.64%)  free cash $825.61  strategy v7  agent 2.2  since 2026-11-19 15:01 UTC
+  OPEN #92 long  Copper    entry 5.4857 now 5.4835 stop 5.4371 target 5.5634 uP&L -0.50
   Closed 91, win rate 37%, +0.04R avg, P&L -5.85
   Lessons: Trades with higher share of its asset class trending the same way (split at 1) did better: +0.18R vs -0.29R per trade. Trades with higher trend slope (split at 0.004) did better: +0.20R vs -0.13R per trade. All long trades: 26 trades, win rate 15%, -0.47R avg, -83.18 USD. All short trades: 65 trades, win rate 46%, +0.24R avg, +77.33 USD. All crypto trades: 30 trades, win rate 47%, -0.01R avg, -2.09 USD. All forex trades: 38 trades, win rate 45%, +0.32R avg, +63.44 USD. All commodity trades: 23 trades, win rate 13%, -0.35R avg, -67.20 USD. 'stopped out, then price recovered' trades lose: 4 trades, win rate 0%, -1.02R each, -29.78 USD total. 'entered late / overextended' trades lose: 8 trades, win rate 25%, -0.38R each, -16.61 USD total.
 

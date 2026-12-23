@@ -1681,3 +1681,6 @@
 [2026-12-22 21:53:59 UTC] Current strategy v7: train +5.12% (DD 9.4%, 195 trades) | unseen +6.17% (DD 10.5%, 96 trades)
 [2026-12-22 21:54:01 UTC] No change adopted.
 [2026-12-22 21:54:01 UTC] Daily report written: /home/runner/work/paper-trading-agent/paper-trading-agent/reports/2026-12-22.md
+[2026-12-23 02:12:46 UTC] Paper trading agent v2.2 started in /home/runner/work/paper-trading-agent/paper-trading-agent - strategy v7, 11 markets, longs on, shorts on, Yahoo client curl_cffi, equity $994.15. Paper money only.
+[2026-12-23 02:12:47 UTC] >> LONG  #92 Copper 153.465 @ 5.4857 - Copper: fast EMA crossed ABOVE the slow EMA 1h ago, price above the trend EMA (trend EMA slope +0.04%/10h). RSI 55, trend efficiency 0.04 (choppy), price 0.6 ATR above the slow EMA, volume 0.9x average, 50% of commodity in uptrends, hourly volatility 0.35%.
+[2026-12-23 02:12:47 UTC] equity $993.65  free cash $825.61  v7  |  open: Copper long
