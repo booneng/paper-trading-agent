@@ -1759,3 +1759,6 @@ In the 12h after exit price moved up to 0.7 ATR further in the trade's direction
 
 ## #91 FOLLOW-UP Copper
 In the 12h after exit price moved up to 2.0 ATR further in the trade's direction and 0.8 ATR against it. No strong verdict on the exit.
+
+## #92 FOLLOW-UP Copper
+In the 12h after exit price moved up to 1.3 ATR further in the trade's direction and 1.2 ATR against it. No strong verdict on the exit.
