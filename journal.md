@@ -1810,3 +1810,27 @@ In the 12h after exit price moved up to 1.3 ATR further in the trade's direction
 **Why it failed:** The setup never worked: instead of continuing to fall, price turned against the trade almost immediately. Closed early when momentum reversed, which kept the loss small. Likely contributors: the market was choppy (trend efficiency 0.03).
 
 **Tags:** immediate_reversal, choppy, short, forex
+
+## #93 FOLLOW-UP EUR/USD
+In the 12h after exit price moved up to 1.7 ATR further in the trade's direction and 1.8 ATR against it. No strong verdict on the exit.
+
+## #94 FOLLOW-UP GBP/USD
+In the 12h after exit price moved up to 1.2 ATR further in the trade's direction and 1.8 ATR against it. No strong verdict on the exit.
+
+## #95 CLOSE LONG AUD/USD - 2026-12-24 14:00 UTC
+**Result:** WIN +11.41 USD (+1.53R) after 19h, exit by target @ 0.65262 (entry 0.65033)
+
+**What happened:** best point +5.3 ATR in our favour, worst -1.0 ATR against, exited at +3.8 ATR.
+
+**Why it worked:** The thesis played out: the uptrend carried price to the target. It won despite: the market was choppy (trend efficiency 0.06); most other forex instruments were trending the other way.
+
+**Tags:** clean_win, choppy, against_market, long, forex
+
+## #96 CLOSE LONG NZD/USD - 2026-12-24 14:00 UTC
+**Result:** WIN +11.24 USD (+1.51R) after 16h, exit by target @ 0.53972 (entry 0.53786)
+
+**What happened:** best point +4.7 ATR in our favour, worst -0.6 ATR against, exited at +3.8 ATR.
+
+**Why it worked:** The thesis played out: the uptrend carried price to the target. It won despite: the market was choppy (trend efficiency 0.01).
+
+**Tags:** clean_win, choppy, long, forex
