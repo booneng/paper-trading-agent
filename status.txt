@@ -1,7 +1,7 @@
 
-Equity $995.51 (-0.45%)  free cash $335.45  strategy v7  agent 2.2  since 2026-11-19 15:01 UTC
-  OPEN #95 long  AUD/USD   entry 0.65033 now 0.65147 stop 0.65008 target 0.65272 uP&L +5.65
-  OPEN #96 long  NZD/USD   entry 0.53786 now 0.53865 stop 0.53739 target 0.53983 uP&L +4.78
-  Closed 94, win rate 36%, +0.03R avg, P&L -14.91
-  Lessons: Trades with higher share of its asset class trending the same way (split at 1) did better: +0.17R vs -0.32R per trade. All long trades: 27 trades, win rate 15%, -0.48R avg, -90.17 USD. All short trades: 67 trades, win rate 45%, +0.23R avg, +75.26 USD. All crypto trades: 30 trades, win rate 47%, -0.01R avg, -2.09 USD. All forex trades: 40 trades, win rate 42%, +0.30R avg, +61.37 USD. All commodity trades: 24 trades, win rate 12%, -0.37R avg, -74.19 USD. 'stopped out, then price recovered' trades lose: 4 trades, win rate 0%, -1.02R each, -29.78 USD total. 'entered late / overextended' trades lose: 8 trades, win rate 25%, -0.38R each, -16.61 USD total.
+Equity $994.02 (-0.60%)  free cash $331.28  strategy v7  agent 2.2  since 2026-11-19 15:01 UTC
+  OPEN #95 long  AUD/USD   entry 0.65033 now 0.65193 stop 0.65072 target 0.65272 uP&L +7.98
+  OPEN #96 long  NZD/USD   entry 0.53786 now 0.53871 stop 0.53784 target 0.53983 uP&L +5.13
+  Closed 95, win rate 36%, +0.02R avg, P&L -19.08
+  Lessons: Trades with higher share of its asset class trending the same way (split at 1) did better: +0.16R vs -0.32R per trade. All long trades: 27 trades, win rate 15%, -0.48R avg, -90.17 USD. All short trades: 68 trades, win rate 44%, +0.22R avg, +71.09 USD. All crypto trades: 30 trades, win rate 47%, -0.01R avg, -2.09 USD. All forex trades: 41 trades, win rate 41%, +0.27R avg, +57.20 USD. All commodity trades: 24 trades, win rate 12%, -0.37R avg, -74.19 USD. 'stopped out, then price recovered' trades lose: 4 trades, win rate 0%, -1.02R each, -29.78 USD total. 'entered late / overextended' trades lose: 8 trades, win rate 25%, -0.38R each, -16.61 USD total.
 

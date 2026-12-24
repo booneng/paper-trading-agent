@@ -1794,3 +1794,19 @@ In the 12h after exit price moved up to 1.3 ATR further in the trade's direction
 **Why:** NZD/USD: fast EMA crossed ABOVE the slow EMA on this candle, price above the trend EMA (trend EMA slope +0.01%/10h). RSI 54, trend efficiency 0.01 (choppy), price 0.6 ATR above the slow EMA, 50% of forex in uptrends, hourly volatility 0.09%.
 
 **Plan:** stop 0.53663 (-2.5 ATR), target 0.53983 (+4.0 ATR), trailing 2.5 ATR. Risking about $7.43 (0.8% of equity).
+
+## #97 OPEN SHORT EUR/USD - 2026-12-24 08:00 UTC
+**Sold short** 3076.88 @ 1.0677 ($3,285.18 exposure, 10x leverage, margin $328.52, strategy v7)
+
+**Why:** EUR/USD: fast EMA crossed BELOW the slow EMA on this candle, price below the trend EMA (trend EMA slope -0.03%/10h). RSI 43, trend efficiency 0.03 (choppy), price 0.9 ATR below the slow EMA, 100% of forex in downtrends, hourly volatility 0.07%.
+
+**Plan:** stop 1.0696 (+2.5 ATR), target 1.0646 (-4.0 ATR), trailing 2.5 ATR. Risking about $5.94 (0.6% of equity).
+
+## #97 CLOSE SHORT EUR/USD - 2026-12-24 10:00 UTC
+**Result:** LOSS -4.17 USD (-0.70R) after 2h, exit by trend reversal @ 1.0691 (entry 1.0677)
+
+**What happened:** best point +0.0 ATR in our favour, worst -2.1 ATR against, exited at -1.8 ATR.
+
+**Why it failed:** The setup never worked: instead of continuing to fall, price turned against the trade almost immediately. Closed early when momentum reversed, which kept the loss small. Likely contributors: the market was choppy (trend efficiency 0.03).
+
+**Tags:** immediate_reversal, choppy, short, forex
