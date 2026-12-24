@@ -1834,3 +1834,6 @@ In the 12h after exit price moved up to 1.2 ATR further in the trade's direction
 **Why it worked:** The thesis played out: the uptrend carried price to the target. It won despite: the market was choppy (trend efficiency 0.01).
 
 **Tags:** clean_win, choppy, long, forex
+
+## #97 FOLLOW-UP EUR/USD
+In the 12h after exit price moved up to 0.6 ATR further in the trade's direction and 3.7 ATR against it. Price moved further against the position after the exit: getting out was right. Tag: good_exit
