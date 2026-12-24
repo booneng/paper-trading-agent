@@ -1769,3 +1769,28 @@ In the 12h after exit price moved up to 1.3 ATR further in the trade's direction
 **Why:** AUD/USD: fast EMA crossed ABOVE the slow EMA on this candle, price above the trend EMA (trend EMA slope +0.03%/10h). RSI 56, trend efficiency 0.06 (choppy), price 0.9 ATR above the slow EMA, 33% of forex in uptrends, hourly volatility 0.09%.
 
 **Plan:** stop 0.64884 (-2.5 ATR), target 0.65272 (+4.0 ATR), trailing 2.5 ATR. Risking about $7.44 (0.8% of equity).
+
+## #93 CLOSE SHORT EUR/USD - 2026-12-24 01:00 UTC
+**Result:** LOSS -0.20 USD (-0.03R) after 22h, exit by trailing stop @ 1.0690 (entry 1.0690)
+
+**What happened:** best point +2.9 ATR in our favour, worst -1.1 ATR against, exited at -0.1 ATR.
+
+**Why it failed:** It was +2.9 ATR in profit but the gain was lost - the exits were too loose to protect it. Likely contributors: the market was choppy (trend efficiency 0.03).
+
+**Tags:** gave_back, choppy, short, forex
+
+## #94 CLOSE SHORT GBP/USD - 2026-12-24 01:00 UTC
+**Result:** LOSS -1.88 USD (-0.27R) after 21h, exit by trailing stop @ 1.2768 (entry 1.2761)
+
+**What happened:** best point +2.8 ATR in our favour, worst -2.2 ATR against, exited at -0.7 ATR.
+
+**Why it failed:** It was +2.8 ATR in profit but the gain was lost - the exits were too loose to protect it. Likely contributors: the market was choppy (trend efficiency 0.12).
+
+**Tags:** gave_back, choppy, short, forex
+
+## #96 OPEN LONG NZD/USD - 2026-12-23 22:00 UTC
+**Bought** 6042.15 @ 0.53786 ($3,249.82 exposure, 10x leverage, margin $324.98, strategy v7)
+
+**Why:** NZD/USD: fast EMA crossed ABOVE the slow EMA on this candle, price above the trend EMA (trend EMA slope +0.01%/10h). RSI 54, trend efficiency 0.01 (choppy), price 0.6 ATR above the slow EMA, 50% of forex in uptrends, hourly volatility 0.09%.
+
+**Plan:** stop 0.53663 (-2.5 ATR), target 0.53983 (+4.0 ATR), trailing 2.5 ATR. Risking about $7.43 (0.8% of equity).

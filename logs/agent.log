@@ -1698,3 +1698,8 @@
 [2026-12-23 22:50:49 UTC] Current strategy v7: train +5.84% (DD 9.4%, 189 trades) | unseen +6.17% (DD 10.5%, 97 trades)
 [2026-12-23 22:50:51 UTC] No change adopted.
 [2026-12-23 22:50:51 UTC] Daily report written: /home/runner/work/paper-trading-agent/paper-trading-agent/reports/2026-12-23.md
+[2026-12-24 03:11:44 UTC] Paper trading agent v2.2 started in /home/runner/work/paper-trading-agent/paper-trading-agent - strategy v7, 11 markets, longs on, shorts on, Yahoo client curl_cffi, equity $994.11. Paper money only.
+[2026-12-24 03:11:45 UTC] >> CLOSE #93 short EUR/USD @ 1.0690 (trailing stop) P&L -0.20 (-0.03R) - It was +2.9 ATR in profit but the gain was lost - the exits were too loose to protect it. Likely contributors: the market was choppy (trend efficiency 0.03).
+[2026-12-24 03:11:45 UTC] >> CLOSE #94 short GBP/USD @ 1.2768 (trailing stop) P&L -1.88 (-0.27R) - It was +2.8 ATR in profit but the gain was lost - the exits were too loose to protect it. Likely contributors: the market was choppy (trend efficiency 0.12).
+[2026-12-24 03:11:45 UTC] >> LONG  #96 NZD/USD 6042.15 @ 0.53786 - NZD/USD: fast EMA crossed ABOVE the slow EMA on this candle, price above the trend EMA (trend EMA slope +0.01%/10h). RSI 54, trend efficiency 0.01 (choppy), price 0.6 ATR above the slow EMA, 50% of forex in uptrends, hourly volatility 0.09%.
+[2026-12-24 03:11:45 UTC] equity $995.51  free cash $335.45  v7  |  open: AUD/USD long, NZD/USD long
