@@ -1850,3 +1850,10 @@ In the 12h after exit price moved up to 1.2 ATR further in the trade's direction
 **Why:** Ethereum: fast EMA crossed ABOVE the slow EMA on this candle, price above the trend EMA (trend EMA slope +0.30%/10h). RSI 53, trend efficiency 0.04 (choppy), price 0.3 ATR above the slow EMA, volume 1.0x average, 100% of crypto in uptrends, hourly volatility 0.70%.
 
 **Plan:** stop 1,548.83 (-2.5 ATR), target 1,621.08 (+4.0 ATR), trailing 2.5 ATR. Risking about $6.50 (0.6% of equity).
+
+## #99 OPEN LONG Bitcoin - 2026-12-26 18:00 UTC
+**Bought** 0.00667213 @ 49,615.46 ($331.04 exposure, strategy v7)
+
+**Why:** Bitcoin: fast EMA crossed ABOVE the slow EMA on this candle, price above the trend EMA (trend EMA slope +0.40%/10h). RSI 56, trend efficiency 0.10 (choppy), price 0.8 ATR above the slow EMA, volume 1.2x average, 100% of crypto in uptrends, hourly volatility 0.66%.
+
+**Plan:** stop 48,792.88 (-2.5 ATR), target 50,931.58 (+4.0 ATR), trailing 2.5 ATR. Risking about $6.15 (0.6% of equity).

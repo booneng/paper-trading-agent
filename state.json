@@ -2,7 +2,7 @@
   "created": "2026-11-19 15:01 UTC",
   "agent_version": "2.2",
   "starting_cash": 1000.0,
-  "cash": 672.0601504579664,
+  "cash": 340.68816262982983,
   "positions": {
     "ETH-USD": {
       "id": 98,
@@ -15,7 +15,7 @@
       "notional": 331.1778184047799,
       "margin": 331.1778184047799,
       "entry_fee": 0.3311778184047799,
-      "stop": 1549.8256313528195,
+      "stop": 1554.8498719688146,
       "init_stop": 1548.8297487645748,
       "tp": 1621.07898097668,
       "atr": 11.115266494170047,
@@ -33,16 +33,49 @@
       },
       "thesis": "Ethereum: fast EMA crossed ABOVE the slow EMA on this candle, price above the trend EMA (trend EMA slope +0.30%/10h). RSI 53, trend efficiency 0.04 (choppy), price 0.3 ATR above the slow EMA, volume 1.0x average, 100% of crypto in uptrends, hourly volatility 0.70%.",
       "params_version": 7,
-      "mfe": 0.19541456798533888,
-      "mae": 0.10237406368948775,
-      "bars": 1
+      "mfe": 1.1661515274328982,
+      "mae": 0.2859054258093202,
+      "bars": 4
+    },
+    "BTC-USD": {
+      "id": 99,
+      "symbol": "BTC-USD",
+      "side": "long",
+      "dir": 1,
+      "opened_t": 1798308000,
+      "entry": 49615.455330000004,
+      "qty": 0.00667213360593894,
+      "notional": 331.0409468812553,
+      "margin": 331.0409468812553,
+      "entry_fee": 0.3310409468812553,
+      "stop": 48792.87503772824,
+      "init_stop": 48792.87503772824,
+      "tp": 50931.58379763483,
+      "atr": 329.0321169087062,
+      "risk_usd": 6.150447505412033,
+      "features": {
+        "rsi": 56.3,
+        "rsi_raw": 56.3,
+        "er": 0.095,
+        "ext_atr": 0.78,
+        "trend_slope": 0.404,
+        "vol_ratio": 1.23,
+        "atr_pct": 0.663,
+        "breadth": 1.0,
+        "cross_ago": 0
+      },
+      "thesis": "Bitcoin: fast EMA crossed ABOVE the slow EMA on this candle, price above the trend EMA (trend EMA slope +0.40%/10h). RSI 56, trend efficiency 0.10 (choppy), price 0.8 ATR above the slow EMA, volume 1.2x average, 100% of crypto in uptrends, hourly volatility 0.66%.",
+      "params_version": 7,
+      "mfe": 0.0,
+      "mae": 1.0193999696785476,
+      "bars": 2
     }
   },
   "followups": [],
   "last_candle": {
-    "BTC-USD": 1798304400,
-    "ETH-USD": 1798304400,
-    "SOL-USD": 1798304400,
+    "BTC-USD": 1798315200,
+    "ETH-USD": 1798315200,
+    "SOL-USD": 1798315200,
     "EURUSD=X": 1798237750,
     "GBPUSD=X": 1798237750,
     "AUDUSD=X": 1798239600,
@@ -53,9 +86,9 @@
     "HG=F": 1798135200
   },
   "last_prices": {
-    "BTC-USD": 49340.64,
-    "ETH-USD": 1576.22,
-    "SOL-USD": 60.03,
+    "BTC-USD": 49408.14,
+    "ETH-USD": 1578.63,
+    "SOL-USD": 60.27,
     "EURUSD=X": 1.0704345703125,
     "GBPUSD=X": 1.2796396017074585,
     "AUDUSD=X": 0.6525711417198181,
@@ -2593,6 +2626,10 @@
     {
       "time": "2026-12-26 18:00 UTC",
       "equity": 1003.15
+    },
+    {
+      "time": "2026-12-26 21:42 UTC",
+      "equity": 1001.95
     }
   ],
   "skipped": {
@@ -2602,19 +2639,19 @@
     "max_positions": 5
   },
   "last_learn": 1798242843.087198,
-  "next_id": 99,
+  "next_id": 100,
   "next_check": {
-    "BTC-USD": 1798311630,
-    "ETH-USD": 1798311630,
-    "SOL-USD": 1798311630,
-    "EURUSD=X": 1798308625.1192644,
-    "GBPUSD=X": 1798308626.2041967,
-    "AUDUSD=X": 1798308626.3107116,
-    "NZDUSD=X": 1798308626.447685,
-    "GC=F": 1798308626.5935802,
-    "SI=F": 1798308626.7294195,
-    "CL=F": 1798308626.8378594,
-    "HG=F": 1798308626.9428034
+    "BTC-USD": 1798322430,
+    "ETH-USD": 1798322430,
+    "SOL-USD": 1798322430,
+    "EURUSD=X": 1798321922.9408991,
+    "GBPUSD=X": 1798321923.9804108,
+    "AUDUSD=X": 1798321924.0677793,
+    "NZDUSD=X": 1798321924.1487818,
+    "GC=F": 1798321924.2370245,
+    "SI=F": 1798321924.3160303,
+    "CL=F": 1798321924.3962648,
+    "HG=F": 1798321924.475558
   },
   "src_pref": {
     "BTC-USD": 0,
