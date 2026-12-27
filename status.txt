@@ -1,6 +1,6 @@
 
-Equity $999.60 (-0.04%)  free cash $668.60  strategy v7  agent 2.2  since 2026-11-19 15:01 UTC
-  OPEN #98 long  Ethereum  entry 1,576.62 now 1,575.77 stop 1,554.85 target 1,621.08 uP&L -0.51
+Equity $1,002.52 (+0.25%)  free cash $668.60  strategy v7  agent 2.2  since 2026-11-19 15:01 UTC
+  OPEN #98 long  Ethereum  entry 1,576.62 now 1,589.68 stop 1,566.29 target 1,621.08 uP&L +2.41
   Closed 98, win rate 37%, +0.04R avg, P&L +0.11
   Lessons: Trades with higher share of its asset class trending the same way (split at 1) did better: +0.15R vs -0.19R per trade. All long trades: 30 trades, win rate 20%, -0.35R avg, -70.98 USD. All short trades: 68 trades, win rate 44%, +0.22R avg, +71.09 USD. All crypto trades: 31 trades, win rate 45%, -0.03R avg, -5.55 USD. All forex trades: 43 trades, win rate 44%, +0.33R avg, +79.85 USD. All commodity trades: 24 trades, win rate 12%, -0.37R avg, -74.19 USD. 'stopped out, then price recovered' trades lose: 4 trades, win rate 0%, -1.02R each, -29.78 USD total. 'entered late / overextended' trades lose: 8 trades, win rate 25%, -0.38R each, -16.61 USD total.
 
