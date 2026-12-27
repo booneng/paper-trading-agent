@@ -1866,3 +1866,38 @@ In the 12h after exit price moved up to 1.2 ATR further in the trade's direction
 **Why it failed:** The setup never worked: instead of continuing to rise, price turned against the trade almost immediately. Closed early when momentum reversed, which kept the loss small. Likely contributors: the market was choppy (trend efficiency 0.10).
 
 **Tags:** immediate_reversal, choppy, long, crypto
+
+## #100 OPEN LONG Bitcoin - 2026-12-27 08:00 UTC
+**Bought** 0.00664894 @ 49,757.01 ($330.83 exposure, strategy v7)
+
+**Why:** Bitcoin: fast EMA crossed ABOVE the slow EMA on this candle, price above the trend EMA (trend EMA slope +0.35%/10h). RSI 62, trend efficiency 0.24 (moderate trend), price 1.4 ATR above the slow EMA, volume 1.5x average, 100% of crypto in uptrends, hourly volatility 0.56%.
+
+**Plan:** stop 49,060.34 (-2.5 ATR), target 50,871.67 (+4.0 ATR), trailing 2.5 ATR. Risking about $5.29 (0.5% of equity).
+
+## #99 FOLLOW-UP Bitcoin
+In the 12h after exit price moved up to 2.1 ATR further in the trade's direction and 0.3 ATR against it. No strong verdict on the exit.
+
+## #100 CLOSE LONG Bitcoin - 2026-12-27 13:00 UTC
+**Result:** LOSS -4.23 USD (-0.80R) after 5h, exit by trailing stop @ 49,219.96 (entry 49,757.01)
+
+**What happened:** best point +1.5 ATR in our favour, worst -1.8 ATR against, exited at -1.9 ATR.
+
+**Why it failed:** It was +1.5 ATR in profit but the gain was lost - the exits were too loose to protect it. Entry conditions looked healthy, so this is likely normal noise - a loss the strategy expects to take.
+
+**Tags:** gave_back, long, crypto
+
+## #98 CLOSE LONG Ethereum - 2026-12-27 13:00 UTC
+**Result:** LOSS -1.36 USD (-0.21R) after 21h, exit by trailing stop @ 1,573.28 (entry 1,576.62)
+
+**What happened:** best point +2.3 ATR in our favour, worst -1.0 ATR against, exited at -0.3 ATR.
+
+**Why it failed:** It was +2.3 ATR in profit but the gain was lost - the exits were too loose to protect it. Likely contributors: the market was choppy (trend efficiency 0.04).
+
+**Tags:** gave_back, choppy, long, crypto
+
+## #101 OPEN LONG Solana - 2026-12-27 11:00 UTC
+**Bought** 5.41833 @ 60.5703 ($328.19 exposure, strategy v7)
+
+**Why:** Solana: fast EMA crossed ABOVE the slow EMA on this candle, price above the trend EMA (trend EMA slope +0.10%/10h). RSI 59, trend efficiency 0.19 (choppy), price 1.0 ATR above the slow EMA, volume 1.4x average, 100% of crypto in uptrends, hourly volatility 0.63%.
+
+**Plan:** stop 59.6115 (-2.5 ATR), target 62.1042 (+4.0 ATR), trailing 2.5 ATR. Risking about $5.85 (0.6% of equity).
