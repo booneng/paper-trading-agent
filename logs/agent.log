@@ -1739,3 +1739,10 @@
 [2026-12-26 21:42:02 UTC] Paper trading agent v2.2 started in /home/runner/work/paper-trading-agent/paper-trading-agent - strategy v7, 11 markets, longs on, shorts on, Yahoo client curl_cffi, equity $1,003.15. Paper money only.
 [2026-12-26 21:42:02 UTC] >> LONG  #99 Bitcoin 0.00667213 @ 49,615.46 - Bitcoin: fast EMA crossed ABOVE the slow EMA on this candle, price above the trend EMA (trend EMA slope +0.40%/10h). RSI 56, trend efficiency 0.10 (choppy), price 0.8 ATR above the slow EMA, volume 1.2x average, 100% of crypto in uptrends, hourly volatility 0.66%.
 [2026-12-26 21:42:04 UTC] equity $1,001.95  free cash $340.69  v7  |  open: Ethereum long, Bitcoin long
+[2026-12-27 01:26:05 UTC] Paper trading agent v2.2 started in /home/runner/work/paper-trading-agent/paper-trading-agent - strategy v7, 11 markets, longs on, shorts on, Yahoo client curl_cffi, equity $1,001.95. Paper money only.
+[2026-12-27 01:26:05 UTC] >> CLOSE #99 long Bitcoin @ 49,195.35 (trend reversal) P&L -3.46 (-0.56R) - The setup never worked: instead of continuing to rise, price turned against the trade almost immediately. Closed early when momentum reversed, which kept the loss small. Likely contributors: the market was choppy (trend efficiency 0.10).
+[2026-12-27 01:26:06 UTC] equity $999.60  free cash $668.60  v7  |  open: Ethereum long
+[2026-12-27 01:26:07 UTC] Learning: loading 90 days of hourly prices for 11 markets...
+[2026-12-27 01:26:18 UTC] Current strategy v7: train +8.83% (DD 9.4%, 187 trades) | unseen +3.59% (DD 10.5%, 96 trades)
+[2026-12-27 01:26:19 UTC] No change adopted.
+[2026-12-27 01:26:19 UTC] Daily report written: /home/runner/work/paper-trading-agent/paper-trading-agent/reports/2026-12-27.md

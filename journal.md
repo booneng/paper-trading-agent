@@ -1857,3 +1857,12 @@ In the 12h after exit price moved up to 1.2 ATR further in the trade's direction
 **Why:** Bitcoin: fast EMA crossed ABOVE the slow EMA on this candle, price above the trend EMA (trend EMA slope +0.40%/10h). RSI 56, trend efficiency 0.10 (choppy), price 0.8 ATR above the slow EMA, volume 1.2x average, 100% of crypto in uptrends, hourly volatility 0.66%.
 
 **Plan:** stop 48,792.88 (-2.5 ATR), target 50,931.58 (+4.0 ATR), trailing 2.5 ATR. Risking about $6.15 (0.6% of equity).
+
+## #99 CLOSE LONG Bitcoin - 2026-12-26 22:00 UTC
+**Result:** LOSS -3.46 USD (-0.56R) after 4h, exit by trend reversal @ 49,195.35 (entry 49,615.46)
+
+**What happened:** best point +0.0 ATR in our favour, worst -2.1 ATR against, exited at -1.3 ATR.
+
+**Why it failed:** The setup never worked: instead of continuing to rise, price turned against the trade almost immediately. Closed early when momentum reversed, which kept the loss small. Likely contributors: the market was choppy (trend efficiency 0.10).
+
+**Tags:** immediate_reversal, choppy, long, crypto
