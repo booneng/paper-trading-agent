@@ -1944,3 +1944,22 @@ In the 12h after exit price moved up to 3.8 ATR further in the trade's direction
 **Why:** Gold: fast EMA crossed BELOW the slow EMA on this candle, price below the trend EMA (trend EMA slope -0.08%/10h). RSI 36, trend efficiency 0.17 (choppy), price 1.9 ATR below the slow EMA, volume 0.9x average, 100% of commodity in downtrends, hourly volatility 0.45%.
 
 **Plan:** stop 3,639.28 (+2.5 ATR), target 3,533.73 (-4.0 ATR), trailing 2.5 ATR. Risking about $1.43 (0.1% of equity).
+
+## #101 FOLLOW-UP Solana
+In the 12h after exit price moved up to 0.8 ATR further in the trade's direction and 5.1 ATR against it. Price moved further against the position after the exit: getting out was right. Tag: good_exit
+
+## #104 CLOSE SHORT GBP/USD - 2026-12-28 13:00 UTC
+**Result:** LOSS -7.19 USD (-0.97R) after 10h, exit by trailing stop @ 1.2792 (entry 1.2763)
+
+**What happened:** best point +0.8 ATR in our favour, worst -2.3 ATR against, exited at -2.4 ATR.
+
+**Why it failed:** It moved only +0.8 ATR our way before failing. Entry conditions looked healthy, so this is likely normal noise - a loss the strategy expects to take.
+
+**Tags:** short, forex
+
+## #106 OPEN SHORT Copper - 2026-12-28 07:00 UTC
+**Sold short** 105.166 @ 5.4533 ($573.51 exposure, 5x leverage, margin $114.70, strategy v7)
+
+**Why:** Copper: fast EMA crossed BELOW the slow EMA on this candle, price below the trend EMA (trend EMA slope +0.07%/10h). RSI 41, trend efficiency 0.19 (choppy), price 1.2 ATR below the slow EMA, volume 1.4x average, 100% of commodity in downtrends, hourly volatility 0.52%.
+
+**Plan:** stop 5.5239 (+2.5 ATR), target 5.3403 (-4.0 ATR), trailing 2.5 ATR. Risking about $7.66 (0.8% of equity).
