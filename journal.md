@@ -1910,3 +1910,37 @@ In the 12h after exit price moved up to 2.1 ATR further in the trade's direction
 **Why it failed:** It was +1.9 ATR in profit but the gain was lost - the exits were too loose to protect it. Likely contributors: the market was choppy (trend efficiency 0.19).
 
 **Tags:** gave_back, choppy, long, crypto
+
+## #100 FOLLOW-UP Bitcoin
+In the 12h after exit price moved up to 4.1 ATR further in the trade's direction and 2.3 ATR against it. Price moved further against the position after the exit: getting out was right. Tag: good_exit
+
+## #98 FOLLOW-UP Ethereum
+In the 12h after exit price moved up to 3.8 ATR further in the trade's direction and 1.1 ATR against it. No strong verdict on the exit.
+
+## #102 OPEN SHORT Solana - 2026-12-28 00:00 UTC
+**Sold short** 5.47282 @ 59.7201 ($326.84 exposure, strategy v7)
+
+**Why:** Solana: fast EMA crossed BELOW the slow EMA on this candle, price below the trend EMA (trend EMA slope +0.15%/10h). RSI 40, trend efficiency 0.03 (choppy), price 1.1 ATR below the slow EMA, volume 1.1x average, 100% of crypto in downtrends, hourly volatility 0.86%.
+
+**Plan:** stop 61.0056 (+2.5 ATR), target 57.6634 (-4.0 ATR), trailing 2.5 ATR. Risking about $7.69 (0.8% of equity).
+
+## #103 OPEN SHORT EUR/USD - 2026-12-28 03:00 UTC
+**Sold short** 3071.86 @ 1.0684 ($3,281.93 exposure, 10x leverage, margin $328.19, strategy v7)
+
+**Why:** EUR/USD: fast EMA crossed BELOW the slow EMA on this candle, price below the trend EMA (trend EMA slope -0.01%/10h). RSI 38, trend efficiency 0.24 (moderate trend), price 1.8 ATR below the slow EMA, 100% of forex in downtrends, hourly volatility 0.08%.
+
+**Plan:** stop 1.0705 (+2.5 ATR), target 1.0650 (-4.0 ATR), trailing 2.5 ATR. Risking about $6.51 (0.7% of equity).
+
+## #104 OPEN SHORT GBP/USD - 2026-12-28 03:00 UTC
+**Sold short** 2433.72 @ 1.2763 ($3,106.08 exposure, 10x leverage, margin $310.61, strategy v7)
+
+**Why:** GBP/USD: fast EMA crossed BELOW the slow EMA on this candle, price below the trend EMA (trend EMA slope -0.01%/10h). RSI 40, trend efficiency 0.25 (moderate trend), price 1.4 ATR below the slow EMA, 100% of forex in downtrends, hourly volatility 0.10%.
+
+**Plan:** stop 1.2793 (+2.5 ATR), target 1.2714 (-4.0 ATR), trailing 2.5 ATR. Risking about $7.43 (0.8% of equity).
+
+## #105 OPEN SHORT Gold - 2026-12-28 03:00 UTC
+**Sold short** 0.0339055 @ 3,598.68 ($122.02 exposure, 5x leverage, margin $24.40, strategy v7)
+
+**Why:** Gold: fast EMA crossed BELOW the slow EMA on this candle, price below the trend EMA (trend EMA slope -0.08%/10h). RSI 36, trend efficiency 0.17 (choppy), price 1.9 ATR below the slow EMA, volume 0.9x average, 100% of commodity in downtrends, hourly volatility 0.45%.
+
+**Plan:** stop 3,639.28 (+2.5 ATR), target 3,533.73 (-4.0 ATR), trailing 2.5 ATR. Risking about $1.43 (0.1% of equity).
