@@ -1901,3 +1901,12 @@ In the 12h after exit price moved up to 2.1 ATR further in the trade's direction
 **Why:** Solana: fast EMA crossed ABOVE the slow EMA on this candle, price above the trend EMA (trend EMA slope +0.10%/10h). RSI 59, trend efficiency 0.19 (choppy), price 1.0 ATR above the slow EMA, volume 1.4x average, 100% of crypto in uptrends, hourly volatility 0.63%.
 
 **Plan:** stop 59.6115 (-2.5 ATR), target 62.1042 (+4.0 ATR), trailing 2.5 ATR. Risking about $5.85 (0.6% of equity).
+
+## #101 CLOSE LONG Solana - 2026-12-27 22:00 UTC
+**Result:** LOSS -4.10 USD (-0.70R) after 11h, exit by trailing stop @ 59.9344 (entry 60.5703)
+
+**What happened:** best point +1.9 ATR in our favour, worst -2.5 ATR against, exited at -1.7 ATR.
+
+**Why it failed:** It was +1.9 ATR in profit but the gain was lost - the exits were too loose to protect it. Likely contributors: the market was choppy (trend efficiency 0.19).
+
+**Tags:** gave_back, choppy, long, crypto
