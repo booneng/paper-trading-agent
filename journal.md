@@ -2014,3 +2014,92 @@ In the 12h after exit price moved up to 2.9 ATR further in the trade's direction
 **Why it failed:** It moved only +0.7 ATR our way before failing. Closed early when momentum reversed, which kept the loss small. Likely contributors: the market was choppy (trend efficiency 0.19).
 
 **Tags:** choppy, short, commodity
+
+## #102 FOLLOW-UP Solana
+In the 12h after exit price moved up to 1.1 ATR further in the trade's direction and 1.2 ATR against it. No strong verdict on the exit.
+
+## #107 CLOSE LONG Solana - 2026-12-29 17:00 UTC
+**Result:** LOSS -5.64 USD (-0.73R) after 16h, exit by trend reversal @ 58.9905 (entry 59.9099)
+
+**What happened:** best point +0.9 ATR in our favour, worst -1.7 ATR against, exited at -1.8 ATR.
+
+**Why it failed:** It moved only +0.9 ATR our way before failing. Closed early when momentum reversed, which kept the loss small. Likely contributors: the market was choppy (trend efficiency 0.20).
+
+**Tags:** choppy, long, crypto
+
+## #103 CLOSE SHORT EUR/USD - 2026-12-29 11:00 UTC
+**Result:** LOSS -0.07 USD (-0.01R) after 32h, exit by trailing stop @ 1.0684 (entry 1.0684)
+
+**What happened:** best point +2.3 ATR in our favour, worst -2.4 ATR against, exited at -0.0 ATR.
+
+**Why it failed:** It was +2.3 ATR in profit but the gain was lost - the exits were too loose to protect it. Entry conditions looked healthy, so this is likely normal noise - a loss the strategy expects to take.
+
+**Tags:** gave_back, short, forex
+
+## #108 CLOSE LONG GBP/USD - 2026-12-29 16:00 UTC
+**Result:** LOSS -3.31 USD (-0.82R) after 15h, exit by trailing stop @ 1.2767 (entry 1.2790)
+
+**What happened:** best point +1.5 ATR in our favour, worst -4.4 ATR against, exited at -2.0 ATR.
+
+**Why it failed:** It moved only +1.5 ATR our way before failing. Likely contributors: the market was choppy (trend efficiency 0.20).
+
+**Tags:** choppy, long, forex
+
+## #110 OPEN LONG NZD/USD - 2026-12-29 10:00 UTC
+**Bought** 4354.19 @ 0.53815 ($2,343.19 exposure, 10x leverage, margin $234.32, strategy v7)
+
+**Why:** NZD/USD: fast EMA crossed ABOVE the slow EMA 1h ago, price above the trend EMA (trend EMA slope +0.01%/10h). RSI 50, trend efficiency 0.04 (choppy), price 0.0 ATR above the slow EMA, 50% of forex in uptrends, hourly volatility 0.12%.
+
+**Plan:** stop 0.53648 (-2.5 ATR), target 0.54081 (+4.0 ATR), trailing 2.5 ATR. Risking about $7.25 (0.8% of equity).
+
+## #110 CLOSE LONG NZD/USD - 2026-12-29 12:00 UTC
+**Result:** LOSS -6.09 USD (-0.84R) after 2h, exit by trend reversal @ 0.53675 (entry 0.53815)
+
+**What happened:** best point +0.9 ATR in our favour, worst -2.1 ATR against, exited at -2.1 ATR.
+
+**Why it failed:** It moved only +0.9 ATR our way before failing. Closed early when momentum reversed, which kept the loss small. Likely contributors: the market was choppy (trend efficiency 0.04).
+
+**Tags:** choppy, long, forex
+
+## #111 OPEN SHORT NZD/USD - 2026-12-29 13:00 UTC
+**Sold short** 4065.19 @ 0.53686 ($2,182.45 exposure, 10x leverage, margin $218.25, strategy v7)
+
+**Why:** NZD/USD: fast EMA crossed BELOW the slow EMA 1h ago, price below the trend EMA (trend EMA slope +0.00%/10h). RSI 41, trend efficiency 0.03 (choppy), price 1.3 ATR below the slow EMA, 75% of forex in downtrends, hourly volatility 0.13%.
+
+**Plan:** stop 0.53864 (+2.5 ATR), target 0.53403 (-4.0 ATR), trailing 2.5 ATR. Risking about $7.21 (0.8% of equity).
+
+## #112 OPEN SHORT Gold - 2026-12-29 11:00 UTC
+**Sold short** 0.21489 @ 3,601.98 ($774.03 exposure, 5x leverage, margin $154.81, strategy v7)
+
+**Why:** Gold: fast EMA crossed BELOW the slow EMA on this candle, price below the trend EMA (trend EMA slope -0.08%/10h). RSI 40, trend efficiency 0.02 (choppy), price 1.1 ATR below the slow EMA, volume 1.1x average, 100% of commodity in downtrends, hourly volatility 0.37%.
+
+**Plan:** stop 3,635.58 (+2.5 ATR), target 3,548.22 (-4.0 ATR), trailing 2.5 ATR. Risking about $7.53 (0.8% of equity).
+
+## #105 FOLLOW-UP Gold
+In the 12h after exit price moved up to 4.3 ATR further in the trade's direction and 0.5 ATR against it. No strong verdict on the exit.
+
+## #109 CLOSE LONG Silver - 2026-12-29 14:00 UTC
+**Result:** LOSS -0.93 USD (-0.46R) after 12h, exit by trailing stop @ 42.2077 (entry 42.5270)
+
+**What happened:** best point +2.2 ATR in our favour, worst -1.7 ATR against, exited at -1.1 ATR.
+
+**Why it failed:** It was +2.2 ATR in profit but the gain was lost - the exits were too loose to protect it. Likely contributors: the market was choppy (trend efficiency 0.19).
+
+**Tags:** gave_back, choppy, long, commodity
+
+## #113 OPEN SHORT Crude oil - 2026-12-29 10:00 UTC
+**Sold short** 5.95504 @ 80.4078 ($478.83 exposure, 5x leverage, margin $95.77, strategy v7)
+
+**Why:** Crude oil: fast EMA crossed BELOW the slow EMA on this candle, price below the trend EMA (trend EMA slope -0.03%/10h). RSI 46, trend efficiency 0.13 (choppy), price 0.4 ATR below the slow EMA, volume 1.0x average, 100% of commodity in downtrends, hourly volatility 0.61%.
+
+**Plan:** stop 81.6284 (+2.5 ATR), target 78.4549 (-4.0 ATR), trailing 2.5 ATR. Risking about $7.46 (0.8% of equity).
+
+## #106 FOLLOW-UP Copper
+In the 12h after exit price moved up to 2.0 ATR further in the trade's direction and 0.6 ATR against it. No strong verdict on the exit.
+
+## #114 OPEN SHORT Copper - 2026-12-29 15:00 UTC
+**Sold short** 107.092 @ 5.4563 ($584.33 exposure, 5x leverage, margin $116.87, strategy v7)
+
+**Why:** Copper: fast EMA crossed BELOW the slow EMA on this candle, price below the trend EMA (trend EMA slope +0.03%/10h). RSI 42, trend efficiency 0.03 (choppy), price 0.8 ATR below the slow EMA, volume 1.6x average, 100% of commodity in downtrends, hourly volatility 0.50%.
+
+**Plan:** stop 5.5246 (+2.5 ATR), target 5.3470 (-4.0 ATR), trailing 2.5 ATR. Risking about $7.55 (0.8% of equity).
