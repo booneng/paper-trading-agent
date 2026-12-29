@@ -1963,3 +1963,29 @@ In the 12h after exit price moved up to 0.8 ATR further in the trade's direction
 **Why:** Copper: fast EMA crossed BELOW the slow EMA on this candle, price below the trend EMA (trend EMA slope +0.07%/10h). RSI 41, trend efficiency 0.19 (choppy), price 1.2 ATR below the slow EMA, volume 1.4x average, 100% of commodity in downtrends, hourly volatility 0.52%.
 
 **Plan:** stop 5.5239 (+2.5 ATR), target 5.3403 (-4.0 ATR), trailing 2.5 ATR. Risking about $7.66 (0.8% of equity).
+
+## #102 CLOSE SHORT Solana - 2026-12-28 23:00 UTC
+**Result:** LOSS -1.15 USD (-0.15R) (incl. $0.09 short borrow fee) after 23h, exit by trailing stop @ 59.7945 (entry 59.7201)
+
+**What happened:** best point +3.4 ATR in our favour, worst -0.9 ATR against, exited at -0.1 ATR.
+
+**Why it failed:** It was +3.4 ATR in profit but the gain was lost - the exits were too loose to protect it. Likely contributors: the market was choppy (trend efficiency 0.03).
+
+**Tags:** gave_back, choppy, short, crypto
+
+## #107 OPEN LONG Solana - 2026-12-29 01:00 UTC
+**Bought** 5.43174 @ 59.9099 ($325.42 exposure, strategy v7)
+
+**Why:** Solana: fast EMA crossed ABOVE the slow EMA on this candle, price above the trend EMA (trend EMA slope -0.05%/10h). RSI 59, trend efficiency 0.20 (choppy), price 1.0 ATR above the slow EMA, volume 1.9x average, 100% of crypto in uptrends, hourly volatility 0.86%.
+
+**Plan:** stop 58.6152 (-2.5 ATR), target 61.9815 (+4.0 ATR), trailing 2.5 ATR. Risking about $7.68 (0.8% of equity).
+
+## #104 FOLLOW-UP GBP/USD
+In the 12h after exit price moved up to 2.9 ATR further in the trade's direction and 0.0 ATR against it. No strong verdict on the exit.
+
+## #108 OPEN LONG GBP/USD - 2026-12-29 01:00 UTC
+**Bought** 1475.54 @ 1.2790 ($1,887.15 exposure, 10x leverage, margin $188.72, strategy v7)
+
+**Why:** GBP/USD: fast EMA crossed ABOVE the slow EMA on this candle, price above the trend EMA (trend EMA slope -0.01%/10h). RSI 59, trend efficiency 0.20 (choppy), price 1.2 ATR above the slow EMA, 50% of forex in uptrends, hourly volatility 0.09%.
+
+**Plan:** stop 1.2762 (-2.5 ATR), target 1.2834 (+4.0 ATR), trailing 2.5 ATR. Risking about $4.05 (0.4% of equity).
