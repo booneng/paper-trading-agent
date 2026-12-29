@@ -1,10 +1,9 @@
 
-Equity $978.67 (-2.13%)  free cash $0.19  strategy v7  agent 2.2  since 2026-11-19 15:01 UTC
-  OPEN #103 short EUR/USD   entry 1.0684 now 1.0680 stop 1.0692 target 1.0650 uP&L +1.07
-  OPEN #105 short Gold      entry 3,598.68 now 3,618.40 stop 3,635.03 target 3,533.73 uP&L -0.69
-  OPEN #106 short Copper    entry 5.4533 now 5.4815 stop 5.5151 target 5.3403 uP&L -3.08
-  OPEN #107 long  Solana    entry 59.9099 now 59.8800 stop 58.6152 target 61.9815 uP&L -0.49
-  OPEN #108 long  GBP/USD   entry 1.2790 now 1.2788 stop 1.2762 target 1.2834 uP&L -0.23
-  Closed 103, win rate 35%, +0.01R avg, P&L -17.92
-  Lessons: All long trades: 33 trades, win rate 18%, -0.37R avg, -80.67 USD. All short trades: 70 trades, win rate 43%, +0.20R avg, +62.75 USD. All crypto trades: 35 trades, win rate 40%, -0.08R avg, -16.39 USD. All forex trades: 44 trades, win rate 43%, +0.30R avg, +72.66 USD. All commodity trades: 24 trades, win rate 12%, -0.37R avg, -74.19 USD. 'stopped out, then price recovered' trades lose: 4 trades, win rate 0%, -1.02R each, -29.78 USD total. 'entered late / overextended' trades lose: 8 trades, win rate 25%, -0.38R each, -16.61 USD total.
+Equity $978.96 (-2.10%)  free cash $109.20  strategy v7  agent 2.2  since 2026-11-19 15:01 UTC
+  OPEN #103 short EUR/USD   entry 1.0684 now 1.0671 stop 1.0683 target 1.0650 uP&L +3.87
+  OPEN #107 long  Solana    entry 59.9099 now 59.7700 stop 58.9235 target 61.9815 uP&L -1.09
+  OPEN #108 long  GBP/USD   entry 1.2790 now 1.2789 stop 1.2769 target 1.2834 uP&L -0.13
+  OPEN #109 long  Silver    entry 42.5270 now 42.8850 stop 42.2246 target 43.6758 uP&L +0.96
+  Closed 105, win rate 34%, -0.00R avg, P&L -24.66
+  Lessons: All long trades: 33 trades, win rate 18%, -0.37R avg, -80.67 USD. All short trades: 72 trades, win rate 42%, +0.17R avg, +56.01 USD. All crypto trades: 35 trades, win rate 40%, -0.08R avg, -16.39 USD. All forex trades: 44 trades, win rate 43%, +0.30R avg, +72.66 USD. All commodity trades: 26 trades, win rate 12%, -0.40R avg, -80.94 USD. 'stopped out, then price recovered' trades lose: 4 trades, win rate 0%, -1.02R each, -29.78 USD total. 'entered late / overextended' trades lose: 8 trades, win rate 25%, -0.38R each, -16.61 USD total.
 

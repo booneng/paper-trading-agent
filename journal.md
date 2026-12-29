@@ -1989,3 +1989,28 @@ In the 12h after exit price moved up to 2.9 ATR further in the trade's direction
 **Why:** GBP/USD: fast EMA crossed ABOVE the slow EMA on this candle, price above the trend EMA (trend EMA slope -0.01%/10h). RSI 59, trend efficiency 0.20 (choppy), price 1.2 ATR above the slow EMA, 50% of forex in uptrends, hourly volatility 0.09%.
 
 **Plan:** stop 1.2762 (-2.5 ATR), target 1.2834 (+4.0 ATR), trailing 2.5 ATR. Risking about $4.05 (0.4% of equity).
+
+## #105 CLOSE SHORT Gold - 2026-12-29 05:00 UTC
+**Result:** LOSS -1.11 USD (-0.78R) after 25h, exit by trend reversal @ 3,629.93 (entry 3,598.68)
+
+**What happened:** best point +0.3 ATR in our favour, worst -2.0 ATR against, exited at -1.9 ATR.
+
+**Why it failed:** The setup never worked: instead of continuing to fall, price turned against the trade almost immediately. Closed early when momentum reversed, which kept the loss small. Likely contributors: the market was choppy (trend efficiency 0.17).
+
+**Tags:** immediate_reversal, choppy, short, commodity
+
+## #109 OPEN LONG Silver - 2026-12-29 02:00 UTC
+**Bought** 2.75836 @ 42.5270 ($117.30 exposure, 5x leverage, margin $23.46, strategy v7)
+
+**Why:** Silver: fast EMA crossed ABOVE the slow EMA 2h ago, price above the trend EMA (trend EMA slope -0.07%/10h). RSI 62, trend efficiency 0.19 (choppy), price 1.3 ATR above the slow EMA, volume 1.3x average, 50% of commodity in uptrends, hourly volatility 0.68%.
+
+**Plan:** stop 41.8090 (-2.5 ATR), target 43.6758 (+4.0 ATR), trailing 2.5 ATR. Risking about $2.03 (0.2% of equity).
+
+## #106 CLOSE SHORT Copper - 2026-12-29 02:00 UTC
+**Result:** LOSS -5.63 USD (-0.74R) after 18h, exit by trend reversal @ 5.5047 (entry 5.4533)
+
+**What happened:** best point +0.7 ATR in our favour, worst -2.2 ATR against, exited at -1.8 ATR.
+
+**Why it failed:** It moved only +0.7 ATR our way before failing. Closed early when momentum reversed, which kept the loss small. Likely contributors: the market was choppy (trend efficiency 0.19).
+
+**Tags:** choppy, short, commodity
