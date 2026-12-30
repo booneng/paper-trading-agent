@@ -2217,3 +2217,10 @@ In the 12h after exit price moved up to 0.8 ATR further in the trade's direction
 **Why it failed:** It was +2.5 ATR in profit but the gain was lost - the exits were too loose to protect it. Likely contributors: the market was choppy (trend efficiency 0.07); most other commodity instruments were trending the other way.
 
 **Tags:** gave_back, choppy, against_market, long, commodity
+
+## #118 OPEN SHORT Solana - 2026-12-30 18:00 UTC
+**Sold short** 5.27024 @ 58.6207 ($308.94 exposure, strategy v7)
+
+**Why:** Solana: fast EMA crossed BELOW the slow EMA on this candle, price below the trend EMA (trend EMA slope +0.05%/10h). RSI 36, trend efficiency 0.14 (choppy), price 1.9 ATR below the slow EMA, volume 1.7x average, 67% of crypto in downtrends, hourly volatility 0.93%.
+
+**Plan:** stop 59.9855 (+2.5 ATR), target 56.4370 (-4.0 ATR), trailing 2.5 ATR. Risking about $7.81 (0.8% of equity).
