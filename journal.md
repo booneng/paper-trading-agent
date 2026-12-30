@@ -2103,3 +2103,10 @@ In the 12h after exit price moved up to 2.0 ATR further in the trade's direction
 **Why:** Copper: fast EMA crossed BELOW the slow EMA on this candle, price below the trend EMA (trend EMA slope +0.03%/10h). RSI 42, trend efficiency 0.03 (choppy), price 0.8 ATR below the slow EMA, volume 1.6x average, 100% of commodity in downtrends, hourly volatility 0.50%.
 
 **Plan:** stop 5.5246 (+2.5 ATR), target 5.3470 (-4.0 ATR), trailing 2.5 ATR. Risking about $7.55 (0.8% of equity).
+
+## #115 OPEN SHORT Solana - 2026-12-29 18:00 UTC
+**Sold short** 5.45863 @ 59.1004 ($322.61 exposure, strategy v7)
+
+**Why:** Solana: fast EMA crossed BELOW the slow EMA 1h ago, price below the trend EMA (trend EMA slope -0.05%/10h). RSI 42, trend efficiency 0.09 (choppy), price 0.8 ATR below the slow EMA, volume 3.5x average, 100% of crypto in downtrends, hourly volatility 0.85%.
+
+**Plan:** stop 60.3555 (+2.5 ATR), target 57.0923 (-4.0 ATR), trailing 2.5 ATR. Risking about $7.50 (0.8% of equity).
