@@ -2177,3 +2177,16 @@ In the 12h after exit price moved up to 0.2 ATR further in the trade's direction
 **Why it failed:** It was +1.6 ATR in profit but the gain was lost - the exits were too loose to protect it. Likely contributors: the market was choppy (trend efficiency 0.03).
 
 **Tags:** gave_back, choppy, short, commodity
+
+## #111 FOLLOW-UP NZD/USD
+In the 12h after exit price moved up to 4.1 ATR further in the trade's direction and 0.0 ATR against it. No strong verdict on the exit.
+
+## #112 FOLLOW-UP Gold
+In the 12h after exit price moved up to 1.3 ATR further in the trade's direction and 2.5 ATR against it. Price moved further against the position after the exit: getting out was right. Tag: good_exit
+
+## #117 OPEN LONG Copper - 2026-12-30 08:00 UTC
+**Bought** 115.505 @ 5.5062 ($635.99 exposure, 5x leverage, margin $127.20, strategy v7)
+
+**Why:** Copper: fast EMA crossed ABOVE the slow EMA 1h ago, price above the trend EMA (trend EMA slope -0.01%/10h). RSI 62, trend efficiency 0.07 (choppy), price 1.5 ATR above the slow EMA, volume 1.6x average, 25% of commodity in uptrends, hourly volatility 0.46%.
+
+**Plan:** stop 5.4433 (-2.5 ATR), target 5.6069 (+4.0 ATR), trailing 2.5 ATR. Risking about $7.52 (0.8% of equity).
