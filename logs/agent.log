@@ -1817,3 +1817,7 @@
 [2026-12-30 15:59:45 UTC] Current strategy v7: train +9.09% (DD 9.4%, 184 trades) | unseen -0.38% (DD 10.5%, 105 trades)
 [2026-12-30 15:59:46 UTC] No change adopted.
 [2026-12-30 15:59:46 UTC] Daily report written: /home/runner/work/paper-trading-agent/paper-trading-agent/reports/2026-12-30.md
+[2026-12-30 18:07:20 UTC] Paper trading agent v2.2 started in /home/runner/work/paper-trading-agent/paper-trading-agent - strategy v7, 11 markets, longs on, shorts on, Yahoo client curl_cffi, equity $971.49. Paper money only.
+[2026-12-30 18:07:20 UTC] >> CLOSE #116 long Solana @ 59.3403 (trailing stop) P&L -4.35 (-0.57R) - It was +1.6 ATR in profit but the gain was lost - the exits were too loose to protect it. Likely contributors: the market was choppy (trend efficiency 0.15).
+[2026-12-30 18:07:23 UTC] >> CLOSE #117 long Copper @ 5.4767 (trailing stop) P&L -3.66 (-0.49R) - It was +2.5 ATR in profit but the gain was lost - the exits were too loose to protect it. Likely contributors: the market was choppy (trend efficiency 0.07); most other commodity instruments were trending the other way.
+[2026-12-30 18:07:23 UTC] equity $959.03  free cash $959.03  v7  |  open: -

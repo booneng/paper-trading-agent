@@ -2190,3 +2190,30 @@ In the 12h after exit price moved up to 1.3 ATR further in the trade's direction
 **Why:** Copper: fast EMA crossed ABOVE the slow EMA 1h ago, price above the trend EMA (trend EMA slope -0.01%/10h). RSI 62, trend efficiency 0.07 (choppy), price 1.5 ATR above the slow EMA, volume 1.6x average, 25% of commodity in uptrends, hourly volatility 0.46%.
 
 **Plan:** stop 5.4433 (-2.5 ATR), target 5.6069 (+4.0 ATR), trailing 2.5 ATR. Risking about $7.52 (0.8% of equity).
+
+## #115 FOLLOW-UP Solana
+In the 12h after exit price moved up to 2.9 ATR further in the trade's direction and 1.4 ATR against it. No strong verdict on the exit.
+
+## #116 CLOSE LONG Solana - 2026-12-30 17:00 UTC
+**Result:** LOSS -4.35 USD (-0.57R) after 11h, exit by trailing stop @ 59.3403 (entry 60.0300)
+
+**What happened:** best point +1.6 ATR in our favour, worst -2.5 ATR against, exited at -1.3 ATR.
+
+**Why it failed:** It was +1.6 ATR in profit but the gain was lost - the exits were too loose to protect it. Likely contributors: the market was choppy (trend efficiency 0.15).
+
+**Tags:** gave_back, choppy, long, crypto
+
+## #113 FOLLOW-UP Crude oil
+In the 12h after exit price moved up to 3.9 ATR further in the trade's direction and 0.0 ATR against it. The move kept going after the exit: the exit was early. Tag: exited_early
+
+## #114 FOLLOW-UP Copper
+In the 12h after exit price moved up to 0.8 ATR further in the trade's direction and 2.8 ATR against it. Price moved further against the position after the exit: getting out was right. Tag: good_exit
+
+## #117 CLOSE LONG Copper - 2026-12-30 17:00 UTC
+**Result:** LOSS -3.66 USD (-0.49R) after 9h, exit by trailing stop @ 5.4767 (entry 5.5062)
+
+**What happened:** best point +2.5 ATR in our favour, worst -1.4 ATR against, exited at -1.2 ATR.
+
+**Why it failed:** It was +2.5 ATR in profit but the gain was lost - the exits were too loose to protect it. Likely contributors: the market was choppy (trend efficiency 0.07); most other commodity instruments were trending the other way.
+
+**Tags:** gave_back, choppy, against_market, long, commodity

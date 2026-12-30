@@ -1,7 +1,5 @@
 
-Equity $971.49 (-2.85%)  free cash $516.40  strategy v7  agent 2.2  since 2026-11-19 15:01 UTC
-  OPEN #116 long  Solana    entry 60.0300 now 60.4500 stop 59.3700 target 62.0978 uP&L +1.94
-  OPEN #117 long  Copper    entry 5.5062 now 5.5290 stop 5.4789 target 5.6069 uP&L +2.51
-  Closed 115, win rate 33%, -0.02R avg, P&L -32.96
-  Lessons: Trades with higher share of its asset class trending the same way (split at 1) did better: +0.08R vs -0.25R per trade. Trades with higher trend slope (split at 0.015) did better: +0.14R vs -0.18R per trade. All long trades: 37 trades, win rate 16%, -0.41R avg, -96.64 USD. All short trades: 78 trades, win rate 41%, +0.17R avg, +63.68 USD. All crypto trades: 37 trades, win rate 38%, -0.12R avg, -28.63 USD. All forex trades: 48 trades, win rate 40%, +0.23R avg, +59.19 USD. All commodity trades: 30 trades, win rate 17%, -0.28R avg, -63.52 USD. 'stopped out, then price recovered' trades lose: 4 trades, win rate 0%, -1.02R each, -29.78 USD total. 'entered late / overextended' trades lose: 8 trades, win rate 25%, -0.38R each, -16.61 USD total.
+Equity $959.03 (-4.10%)  free cash $959.03  strategy v7  agent 2.2  since 2026-11-19 15:01 UTC
+  Closed 117, win rate 32%, -0.02R avg, P&L -40.97
+  Lessons: Trades with higher share of its asset class trending the same way (split at 1) did better: +0.07R vs -0.26R per trade. Trades with higher trend slope (split at 0.011) did better: +0.14R vs -0.19R per trade. All long trades: 39 trades, win rate 15%, -0.42R avg, -104.66 USD. All short trades: 78 trades, win rate 41%, +0.17R avg, +63.68 USD. All crypto trades: 38 trades, win rate 37%, -0.13R avg, -32.98 USD. All forex trades: 48 trades, win rate 40%, +0.23R avg, +59.19 USD. All commodity trades: 31 trades, win rate 16%, -0.29R avg, -67.18 USD. 'stopped out, then price recovered' trades lose: 4 trades, win rate 0%, -1.02R each, -29.78 USD total. 'entered late / overextended' trades lose: 8 trades, win rate 25%, -0.38R each, -16.61 USD total.
 
