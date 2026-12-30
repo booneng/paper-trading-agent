@@ -1829,3 +1829,5 @@
 [2026-12-30 21:07:20 UTC] Paper trading agent v2.2 started in /home/runner/work/paper-trading-agent/paper-trading-agent - strategy v7, 11 markets, longs on, shorts on, Yahoo client curl_cffi, equity $958.04. Paper money only.
 [2026-12-30 21:07:21 UTC] equity $958.30  free cash $649.77  v7  |  open: Solana short
 [2026-12-30 22:00:05 UTC] Paper trading agent v2.2 started in /home/runner/work/paper-trading-agent/paper-trading-agent - strategy v7, 11 markets, longs on, shorts on, Yahoo client curl_cffi, equity $958.30. Paper money only.
+[2026-12-30 22:07:16 UTC] Paper trading agent v2.2 started in /home/runner/work/paper-trading-agent/paper-trading-agent - strategy v7, 11 markets, longs on, shorts on, Yahoo client curl_cffi, equity $958.30. Paper money only.
+[2026-12-30 22:07:18 UTC] equity $956.40  free cash $649.77  v7  |  open: Solana short
