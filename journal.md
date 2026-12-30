@@ -2110,3 +2110,70 @@ In the 12h after exit price moved up to 2.0 ATR further in the trade's direction
 **Why:** Solana: fast EMA crossed BELOW the slow EMA 1h ago, price below the trend EMA (trend EMA slope -0.05%/10h). RSI 42, trend efficiency 0.09 (choppy), price 0.8 ATR below the slow EMA, volume 3.5x average, 100% of crypto in downtrends, hourly volatility 0.85%.
 
 **Plan:** stop 60.3555 (+2.5 ATR), target 57.0923 (-4.0 ATR), trailing 2.5 ATR. Risking about $7.50 (0.8% of equity).
+
+## #107 FOLLOW-UP Solana
+In the 12h after exit price moved up to 2.5 ATR further in the trade's direction and 0.8 ATR against it. No strong verdict on the exit.
+
+## #115 CLOSE SHORT Solana - 2026-12-30 05:00 UTC
+**Result:** LOSS -6.60 USD (-0.88R) (incl. $0.04 short borrow fee) after 11h, exit by trailing stop @ 60.1837 (entry 59.1004)
+
+**What happened:** best point +1.0 ATR in our favour, worst -2.3 ATR against, exited at -2.2 ATR.
+
+**Why it failed:** It moved only +1.0 ATR our way before failing. Likely contributors: the market was choppy (trend efficiency 0.09).
+
+**Tags:** choppy, short, crypto
+
+## #116 OPEN LONG Solana - 2026-12-30 06:00 UTC
+**Bought** 5.38061 @ 60.0300 ($323.00 exposure, strategy v7)
+
+**Why:** Solana: fast EMA crossed ABOVE the slow EMA on this candle, price above the trend EMA (trend EMA slope -0.04%/10h). RSI 59, trend efficiency 0.15 (choppy), price 1.1 ATR above the slow EMA, volume 0.8x average, 100% of crypto in uptrends, hourly volatility 0.86%.
+
+**Plan:** stop 58.7376 (-2.5 ATR), target 62.0978 (+4.0 ATR), trailing 2.5 ATR. Risking about $7.60 (0.8% of equity).
+
+## #103 FOLLOW-UP EUR/USD
+In the 12h after exit price moved up to 7.4 ATR further in the trade's direction and 0.4 ATR against it. No strong verdict on the exit.
+
+## #108 FOLLOW-UP GBP/USD
+In the 12h after exit price moved up to 0.0 ATR further in the trade's direction and 4.1 ATR against it. Price moved further against the position after the exit: getting out was right. Tag: good_exit
+
+## #110 FOLLOW-UP NZD/USD
+In the 12h after exit price moved up to 1.3 ATR further in the trade's direction and 1.0 ATR against it. No strong verdict on the exit.
+
+## #111 CLOSE SHORT NZD/USD - 2026-12-30 02:00 UTC
+**Result:** LOSS -4.00 USD (-0.55R) after 13h, exit by trailing stop @ 0.53785 (entry 0.53686)
+
+**What happened:** best point +1.1 ATR in our favour, worst -1.5 ATR against, exited at -1.4 ATR.
+
+**Why it failed:** It moved only +1.1 ATR our way before failing. Likely contributors: the market was choppy (trend efficiency 0.03).
+
+**Tags:** choppy, short, forex
+
+## #112 CLOSE SHORT Gold - 2026-12-30 01:00 UTC
+**Result:** WIN +11.09 USD (+1.47R) after 13h, exit by target @ 3,548.93 (entry 3,601.98)
+
+**What happened:** best point +4.5 ATR in our favour, worst -0.7 ATR against, exited at +3.9 ATR.
+
+**Why it worked:** The thesis played out: the downtrend carried price to the target. It won despite: the market was choppy (trend efficiency 0.02).
+
+**Tags:** clean_win, choppy, short, commodity
+
+## #109 FOLLOW-UP Silver
+In the 12h after exit price moved up to 0.2 ATR further in the trade's direction and 4.0 ATR against it. Price moved further against the position after the exit: getting out was right. Tag: good_exit
+
+## #113 CLOSE SHORT Crude oil - 2026-12-30 01:00 UTC
+**Result:** WIN +11.25 USD (+1.51R) after 14h, exit by target @ 78.4863 (entry 80.4078)
+
+**What happened:** best point +4.3 ATR in our favour, worst -0.1 ATR against, exited at +3.9 ATR.
+
+**Why it worked:** The thesis played out: the downtrend carried price to the target. It won despite: the market was choppy (trend efficiency 0.13).
+
+**Tags:** clean_win, choppy, short, commodity
+
+## #114 CLOSE SHORT Copper - 2026-12-30 05:00 UTC
+**Result:** LOSS -4.00 USD (-0.53R) after 12h, exit by trailing stop @ 5.4915 (entry 5.4563)
+
+**What happened:** best point +1.6 ATR in our favour, worst -1.4 ATR against, exited at -1.3 ATR.
+
+**Why it failed:** It was +1.6 ATR in profit but the gain was lost - the exits were too loose to protect it. Likely contributors: the market was choppy (trend efficiency 0.03).
+
+**Tags:** gave_back, choppy, short, commodity

@@ -1,10 +1,6 @@
 
-Equity $984.03 (-1.60%)  free cash $50.32  strategy v7  agent 2.2  since 2026-11-19 15:01 UTC
-  OPEN #111 short NZD/USD   entry 0.53686 now 0.53628 stop 0.53776 target 0.53403 uP&L +2.37
-  OPEN #112 short Gold      entry 3,601.98 now 3,552.70 stop 3,582.76 target 3,548.22 uP&L +10.43
-  OPEN #113 short Crude oil entry 80.4078 now 78.5700 stop 79.6737 target 78.4549 uP&L +10.85
-  OPEN #114 short Copper    entry 5.4563 now 5.4325 stop 5.4893 target 5.3470 uP&L +2.43
-  OPEN #115 short Solana    entry 59.1004 now 59.2900 stop 60.1536 target 57.0923 uP&L -1.36
-  Closed 110, win rate 33%, -0.03R avg, P&L -40.70
-  Lessons: Trades with higher share of its asset class trending the same way (split at 1) did better: +0.07R vs -0.24R per trade. All long trades: 37 trades, win rate 16%, -0.41R avg, -96.64 USD. All short trades: 73 trades, win rate 41%, +0.17R avg, +55.94 USD. All crypto trades: 36 trades, win rate 39%, -0.10R avg, -22.03 USD. All forex trades: 47 trades, win rate 40%, +0.25R avg, +63.19 USD. All commodity trades: 27 trades, win rate 11%, -0.40R avg, -81.86 USD. 'stopped out, then price recovered' trades lose: 4 trades, win rate 0%, -1.02R each, -29.78 USD total. 'entered late / overextended' trades lose: 8 trades, win rate 25%, -0.38R each, -16.61 USD total.
+Equity $966.56 (-3.34%)  free cash $643.72  strategy v7  agent 2.2  since 2026-11-19 15:01 UTC
+  OPEN #116 long  Solana    entry 60.0300 now 60.0000 stop 58.7376 target 62.0978 uP&L -0.48
+  Closed 115, win rate 33%, -0.02R avg, P&L -32.96
+  Lessons: Trades with higher share of its asset class trending the same way (split at 1) did better: +0.08R vs -0.25R per trade. Trades with higher trend slope (split at 0.015) did better: +0.14R vs -0.18R per trade. All long trades: 37 trades, win rate 16%, -0.41R avg, -96.64 USD. All short trades: 78 trades, win rate 41%, +0.17R avg, +63.68 USD. All crypto trades: 37 trades, win rate 38%, -0.12R avg, -28.63 USD. All forex trades: 48 trades, win rate 40%, +0.23R avg, +59.19 USD. All commodity trades: 30 trades, win rate 17%, -0.28R avg, -63.52 USD. 'stopped out, then price recovered' trades lose: 4 trades, win rate 0%, -1.02R each, -29.78 USD total. 'entered late / overextended' trades lose: 8 trades, win rate 25%, -0.38R each, -16.61 USD total.
 
