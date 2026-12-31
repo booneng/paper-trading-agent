@@ -2233,3 +2233,6 @@ In the 12h after exit price moved up to 0.8 ATR further in the trade's direction
 **Why it failed:** The setup never worked: instead of continuing to fall, price turned against the trade almost immediately. Likely contributors: the market was choppy (trend efficiency 0.14).
 
 **Tags:** immediate_reversal, choppy, short, crypto
+
+## #117 FOLLOW-UP Copper
+In the 12h after exit price moved up to 1.5 ATR further in the trade's direction and 0.1 ATR against it. No strong verdict on the exit.
