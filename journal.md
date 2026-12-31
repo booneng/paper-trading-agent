@@ -2281,3 +2281,10 @@ In the 12h after exit price moved up to 0.4 ATR further in the trade's direction
 **Why:** AUD/USD: fast EMA crossed BELOW the slow EMA on this candle, price below the trend EMA (trend EMA slope -0.02%/10h). RSI 42, trend efficiency 0.02 (choppy), price 1.1 ATR below the slow EMA, 100% of forex in downtrends, hourly volatility 0.13%.
 
 **Plan:** stop 0.64973 (+2.5 ATR), target 0.64423 (-4.0 ATR), trailing 2.5 ATR. Risking about $7.10 (0.8% of equity).
+
+## #122 OPEN SHORT Solana - 2026-12-31 19:00 UTC
+**Sold short** 3.87968 @ 59.3903 ($230.42 exposure, strategy v7)
+
+**Why:** Solana: fast EMA crossed BELOW the slow EMA 1h ago, price below the trend EMA (trend EMA slope +0.13%/10h). RSI 42, trend efficiency 0.10 (choppy), price 1.3 ATR below the slow EMA, volume 1.0x average, 33% of crypto in downtrends, hourly volatility 1.23%.
+
+**Plan:** stop 61.2203 (+2.5 ATR), target 56.4623 (-4.0 ATR), trailing 2.5 ATR. Risking about $7.56 (0.8% of equity).
