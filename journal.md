@@ -2265,3 +2265,12 @@ In the 12h after exit price moved up to 0.4 ATR further in the trade's direction
 **Why it failed:** The setup never worked: instead of continuing to fall, price turned against the trade almost immediately. Closed early when momentum reversed, which kept the loss small. Likely contributors: the market was choppy (trend efficiency 0.02).
 
 **Tags:** immediate_reversal, choppy, short, forex
+
+## #119 CLOSE LONG Solana - 2026-12-31 15:00 UTC
+**Result:** LOSS -0.68 USD (-0.09R) after 14h, exit by trailing stop @ 60.9355 (entry 60.9805)
+
+**What happened:** best point +2.9 ATR in our favour, worst -1.7 ATR against, exited at -0.1 ATR.
+
+**Why it failed:** It was +2.9 ATR in profit but the gain was lost - the exits were too loose to protect it. Likely contributors: the market was choppy (trend efficiency 0.12).
+
+**Tags:** gave_back, choppy, long, crypto

@@ -1871,3 +1871,10 @@
 [2026-12-31 14:07:19 UTC] equity $954.02  free cash $698.03  v7  |  open: Solana long
 [2026-12-31 15:07:20 UTC] Paper trading agent v2.2 started in /home/runner/work/paper-trading-agent/paper-trading-agent - strategy v7, 11 markets, longs on, shorts on, Yahoo client curl_cffi, equity $954.02. Paper money only.
 [2026-12-31 15:07:22 UTC] equity $949.44  free cash $698.03  v7  |  open: Solana long
+[2026-12-31 16:07:31 UTC] Paper trading agent v2.2 started in /home/runner/work/paper-trading-agent/paper-trading-agent - strategy v7, 11 markets, longs on, shorts on, Yahoo client curl_cffi, equity $949.44. Paper money only.
+[2026-12-31 16:07:31 UTC] >> CLOSE #119 long Solana @ 60.9355 (trailing stop) P&L -0.68 (-0.09R) - It was +2.9 ATR in profit but the gain was lost - the exits were too loose to protect it. Likely contributors: the market was choppy (trend efficiency 0.12).
+[2026-12-31 16:07:32 UTC] equity $946.97  free cash $946.97  v7  |  open: -
+[2026-12-31 16:07:32 UTC] Learning: loading 90 days of hourly prices for 11 markets...
+[2026-12-31 16:07:45 UTC] Current strategy v7: train +9.13% (DD 9.4%, 181 trades) | unseen -2.46% (DD 10.8%, 110 trades)
+[2026-12-31 16:07:45 UTC] No change adopted.
+[2026-12-31 16:07:45 UTC] Daily report written: /home/runner/work/paper-trading-agent/paper-trading-agent/reports/2026-12-31.md
