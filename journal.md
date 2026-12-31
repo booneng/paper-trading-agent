@@ -2256,3 +2256,12 @@ In the 12h after exit price moved up to 0.4 ATR further in the trade's direction
 **Why:** AUD/USD: fast EMA crossed BELOW the slow EMA on this candle, price below the trend EMA (trend EMA slope -0.01%/10h). RSI 48, trend efficiency 0.02 (choppy), price 0.3 ATR below the slow EMA, 100% of forex in downtrends, hourly volatility 0.11%.
 
 **Plan:** stop 0.65015 (+2.5 ATR), target 0.64541 (-4.0 ATR), trailing 2.5 ATR. Risking about $7.12 (0.8% of equity).
+
+## #120 CLOSE SHORT AUD/USD - 2026-12-31 11:00 UTC
+**Result:** LOSS -3.39 USD (-0.48R) after 1h, exit by trend reversal @ 0.64920 (entry 0.64833)
+
+**What happened:** best point +0.0 ATR in our favour, worst -1.7 ATR against, exited at -1.2 ATR.
+
+**Why it failed:** The setup never worked: instead of continuing to fall, price turned against the trade almost immediately. Closed early when momentum reversed, which kept the loss small. Likely contributors: the market was choppy (trend efficiency 0.02).
+
+**Tags:** immediate_reversal, choppy, short, forex

@@ -1,7 +1,6 @@
 
-Equity $949.22 (-5.08%)  free cash $448.37  strategy v7  agent 2.2  since 2026-11-19 15:01 UTC
-  OPEN #119 long  Solana    entry 60.9805 now 60.6900 stop 59.6569 target 63.7713 uP&L -1.44
-  OPEN #120 short AUD/USD   entry 0.64833 now 0.64842 stop 0.65015 target 0.64541 uP&L -0.38
-  Closed 118, win rate 32%, -0.03R avg, P&L -48.96
-  Lessons: Trades with higher share of its asset class trending the same way (split at 1) did better: +0.07R vs -0.28R per trade. Trades with higher trend slope (split at 0.011) did better: +0.14R vs -0.20R per trade. All long trades: 39 trades, win rate 15%, -0.42R avg, -104.66 USD. All short trades: 79 trades, win rate 41%, +0.16R avg, +55.69 USD. All crypto trades: 39 trades, win rate 36%, -0.16R avg, -40.97 USD. All forex trades: 48 trades, win rate 40%, +0.23R avg, +59.19 USD. All commodity trades: 31 trades, win rate 16%, -0.29R avg, -67.18 USD. 'stopped out, then price recovered' trades lose: 4 trades, win rate 0%, -1.02R each, -29.78 USD total. 'entered late / overextended' trades lose: 8 trades, win rate 25%, -0.38R each, -16.61 USD total.
+Equity $948.87 (-5.11%)  free cash $698.03  strategy v7  agent 2.2  since 2026-11-19 15:01 UTC
+  OPEN #119 long  Solana    entry 60.9805 now 61.3400 stop 59.8635 target 63.7713 uP&L +1.22
+  Closed 119, win rate 32%, -0.04R avg, P&L -52.35
+  Lessons: Trades with higher share of its asset class trending the same way (split at 1) did better: +0.07R vs -0.28R per trade. Trades with higher trend slope (split at 0.011) did better: +0.13R vs -0.20R per trade. All long trades: 39 trades, win rate 15%, -0.42R avg, -104.66 USD. All short trades: 80 trades, win rate 40%, +0.15R avg, +52.30 USD. All crypto trades: 39 trades, win rate 36%, -0.16R avg, -40.97 USD. All forex trades: 49 trades, win rate 39%, +0.22R avg, +55.80 USD. All commodity trades: 31 trades, win rate 16%, -0.29R avg, -67.18 USD. 'stopped out, then price recovered' trades lose: 4 trades, win rate 0%, -1.02R each, -29.78 USD total. 'entered late / overextended' trades lose: 8 trades, win rate 25%, -0.38R each, -16.61 USD total.
 

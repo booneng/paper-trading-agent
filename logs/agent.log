@@ -1862,3 +1862,6 @@
 [2026-12-31 11:07:21 UTC] Paper trading agent v2.2 started in /home/runner/work/paper-trading-agent/paper-trading-agent - strategy v7, 11 markets, longs on, shorts on, Yahoo client curl_cffi, equity $949.23. Paper money only.
 [2026-12-31 11:07:23 UTC] >> SHORT #120 AUD/USD 3903.05 @ 0.64833 - AUD/USD: fast EMA crossed BELOW the slow EMA on this candle, price below the trend EMA (trend EMA slope -0.01%/10h). RSI 48, trend efficiency 0.02 (choppy), price 0.3 ATR below the slow EMA, 100% of forex in downtrends, hourly volatility 0.11%.
 [2026-12-31 11:07:23 UTC] equity $949.22  free cash $448.37  v7  |  open: Solana long, AUD/USD short
+[2026-12-31 12:07:17 UTC] Paper trading agent v2.2 started in /home/runner/work/paper-trading-agent/paper-trading-agent - strategy v7, 11 markets, longs on, shorts on, Yahoo client curl_cffi, equity $949.22. Paper money only.
+[2026-12-31 12:07:18 UTC] >> CLOSE #120 short AUD/USD @ 0.64920 (trend reversal) P&L -3.39 (-0.48R) - The setup never worked: instead of continuing to fall, price turned against the trade almost immediately. Closed early when momentum reversed, which kept the loss small. Likely contributors: the market was choppy (trend efficiency 0.02).
+[2026-12-31 12:07:18 UTC] equity $948.87  free cash $698.03  v7  |  open: Solana long
