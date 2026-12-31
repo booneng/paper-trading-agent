@@ -2,8 +2,42 @@
   "created": "2026-11-19 15:01 UTC",
   "agent_version": "2.2",
   "starting_cash": 1000.0,
-  "cash": 951.0373055580133,
-  "positions": {},
+  "cash": 701.4178627495328,
+  "positions": {
+    "SOL-USD": {
+      "id": 119,
+      "symbol": "SOL-USD",
+      "side": "long",
+      "dir": 1,
+      "opened_t": 1798678800,
+      "entry": 60.980475,
+      "qty": 4.089342904195888,
+      "notional": 249.37007273574474,
+      "margin": 249.37007273574474,
+      "entry_fee": 0.24937007273574474,
+      "stop": 59.236238833263656,
+      "init_stop": 59.236238833263656,
+      "tp": 63.77125286677815,
+      "atr": 0.6976944666945372,
+      "risk_usd": 7.63151993715659,
+      "features": {
+        "rsi": 61.8,
+        "rsi_raw": 61.8,
+        "er": 0.121,
+        "ext_atr": 1.63,
+        "trend_slope": -0.004,
+        "vol_ratio": 1.45,
+        "atr_pct": 1.145,
+        "breadth": 1.0,
+        "cross_ago": 1
+      },
+      "thesis": "Solana: fast EMA crossed ABOVE the slow EMA 1h ago, price above the trend EMA (trend EMA slope -0.00%/10h). RSI 62, trend efficiency 0.12 (choppy), price 1.6 ATR above the slow EMA, volume 1.4x average, 100% of crypto in uptrends, hourly volatility 1.15%.",
+      "params_version": 7,
+      "mfe": 0.0,
+      "mae": 0.0,
+      "bars": 0
+    }
+  },
   "followups": [
     {
       "id": 116,
@@ -15,8 +49,8 @@
       "atr": 0.5169549438830231,
       "code": "trailing_stop",
       "win": false,
-      "bars": 7,
-      "hi": 61.51,
+      "bars": 8,
+      "hi": 62.06,
       "lo": 58.39
     },
     {
@@ -29,36 +63,36 @@
       "atr": 0.5459112033560277,
       "code": "stop_loss",
       "win": false,
-      "bars": 2,
-      "hi": 61.51,
+      "bars": 3,
+      "hi": 62.06,
       "lo": 59.79
     }
   ],
   "last_candle": {
-    "BTC-USD": 1798675200,
-    "ETH-USD": 1798675200,
-    "SOL-USD": 1798675200,
-    "EURUSD=X": 1798675200,
-    "GBPUSD=X": 1798675200,
-    "AUDUSD=X": 1798675200,
-    "GC=F": 1798675499,
-    "NZDUSD=X": 1798675200,
-    "SI=F": 1798675491,
-    "CL=F": 1798675497,
-    "HG=F": 1798675462
+    "BTC-USD": 1798678800,
+    "ETH-USD": 1798678800,
+    "SOL-USD": 1798678800,
+    "EURUSD=X": 1798678800,
+    "GBPUSD=X": 1798678800,
+    "AUDUSD=X": 1798678800,
+    "GC=F": 1798679097,
+    "NZDUSD=X": 1798678800,
+    "SI=F": 1798679098,
+    "CL=F": 1798679096,
+    "HG=F": 1798679082
   },
   "last_prices": {
-    "BTC-USD": 50982.7,
-    "ETH-USD": 1634.65,
-    "SOL-USD": 61.44,
-    "EURUSD=X": 1.06022047996521,
-    "GBPUSD=X": 1.2700670957565308,
-    "AUDUSD=X": 0.6476263999938965,
-    "GC=F": 3530.10009765625,
-    "NZDUSD=X": 0.5349882245063782,
-    "SI=F": 40.564998626708984,
-    "CL=F": 77.23999786376953,
-    "HG=F": 5.50600004196167
+    "BTC-USD": 50800.92,
+    "ETH-USD": 1640.38,
+    "SOL-USD": 60.95,
+    "EURUSD=X": 1.0596587657928467,
+    "GBPUSD=X": 1.2691805362701416,
+    "AUDUSD=X": 0.6475006341934204,
+    "GC=F": 3521.60009765625,
+    "NZDUSD=X": 0.5335894823074341,
+    "SI=F": 40.34000015258789,
+    "CL=F": 77.73999786376953,
+    "HG=F": 5.48799991607666
   },
   "equity_history": [
     {
@@ -2676,6 +2710,10 @@
     {
       "time": "2026-12-31 01:07 UTC",
       "equity": 951.04
+    },
+    {
+      "time": "2026-12-31 02:07 UTC",
+      "equity": 950.66
     }
   ],
   "skipped": {
@@ -2685,19 +2723,19 @@
     "max_positions": 20
   },
   "last_learn": 1798646386.0206535,
-  "next_id": 119,
+  "next_id": 120,
   "next_check": {
-    "BTC-USD": 1798682430,
-    "ETH-USD": 1798682430,
-    "SOL-USD": 1798682430,
-    "EURUSD=X": 1798682430,
-    "GBPUSD=X": 1798682430,
-    "AUDUSD=X": 1798682430,
-    "NZDUSD=X": 1798682430,
-    "GC=F": 1798682729,
-    "SI=F": 1798682721,
-    "CL=F": 1798682727,
-    "HG=F": 1798682692
+    "BTC-USD": 1798686030,
+    "ETH-USD": 1798686030,
+    "SOL-USD": 1798686030,
+    "EURUSD=X": 1798686030,
+    "GBPUSD=X": 1798686030,
+    "AUDUSD=X": 1798686030,
+    "NZDUSD=X": 1798686030,
+    "GC=F": 1798686327,
+    "SI=F": 1798686328,
+    "CL=F": 1798686326,
+    "HG=F": 1798686312
   },
   "src_pref": {
     "BTC-USD": 0,
