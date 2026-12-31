@@ -2246,3 +2246,13 @@ In the 12h after exit price moved up to 1.5 ATR further in the trade's direction
 
 ## #116 FOLLOW-UP Solana
 In the 12h after exit price moved up to 5.3 ATR further in the trade's direction and 1.8 ATR against it. No strong verdict on the exit.
+
+## #118 FOLLOW-UP Solana
+In the 12h after exit price moved up to 0.4 ATR further in the trade's direction and 3.7 ATR against it. Price moved further against the position after the exit: getting out was right. Tag: good_exit
+
+## #120 OPEN SHORT AUD/USD - 2026-12-31 10:00 UTC
+**Sold short** 3903.05 @ 0.64833 ($2,530.45 exposure, 10x leverage, margin $253.05, strategy v7)
+
+**Why:** AUD/USD: fast EMA crossed BELOW the slow EMA on this candle, price below the trend EMA (trend EMA slope -0.01%/10h). RSI 48, trend efficiency 0.02 (choppy), price 0.3 ATR below the slow EMA, 100% of forex in downtrends, hourly volatility 0.11%.
+
+**Plan:** stop 0.65015 (+2.5 ATR), target 0.64541 (-4.0 ATR), trailing 2.5 ATR. Risking about $7.12 (0.8% of equity).
