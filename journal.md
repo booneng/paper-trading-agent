@@ -2274,3 +2274,10 @@ In the 12h after exit price moved up to 0.4 ATR further in the trade's direction
 **Why it failed:** It was +2.9 ATR in profit but the gain was lost - the exits were too loose to protect it. Likely contributors: the market was choppy (trend efficiency 0.12).
 
 **Tags:** gave_back, choppy, long, crypto
+
+## #121 OPEN SHORT AUD/USD - 2026-12-31 18:00 UTC
+**Sold short** 3354.47 @ 0.64761 ($2,172.40 exposure, 10x leverage, margin $217.24, strategy v7)
+
+**Why:** AUD/USD: fast EMA crossed BELOW the slow EMA on this candle, price below the trend EMA (trend EMA slope -0.02%/10h). RSI 42, trend efficiency 0.02 (choppy), price 1.1 ATR below the slow EMA, 100% of forex in downtrends, hourly volatility 0.13%.
+
+**Plan:** stop 0.64973 (+2.5 ATR), target 0.64423 (-4.0 ATR), trailing 2.5 ATR. Risking about $7.10 (0.8% of equity).

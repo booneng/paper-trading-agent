@@ -1883,3 +1883,6 @@
 [2026-12-31 18:07:19 UTC] Paper trading agent v2.2 started in /home/runner/work/paper-trading-agent/paper-trading-agent - strategy v7, 11 markets, longs on, shorts on, Yahoo client curl_cffi, equity $946.97. Paper money only.
 [2026-12-31 18:07:20 UTC] equity $946.97  free cash $946.97  v7  |  open: -
 [2026-12-31 18:38:41 UTC] Paper trading agent v2.2 started in /home/runner/work/paper-trading-agent/paper-trading-agent - strategy v7, 11 markets, longs on, shorts on, Yahoo client curl_cffi, equity $946.97. Paper money only.
+[2026-12-31 19:07:17 UTC] Paper trading agent v2.2 started in /home/runner/work/paper-trading-agent/paper-trading-agent - strategy v7, 11 markets, longs on, shorts on, Yahoo client curl_cffi, equity $946.97. Paper money only.
+[2026-12-31 19:07:18 UTC] >> SHORT #121 AUD/USD 3354.47 @ 0.64761 - AUD/USD: fast EMA crossed BELOW the slow EMA on this candle, price below the trend EMA (trend EMA slope -0.02%/10h). RSI 42, trend efficiency 0.02 (choppy), price 1.1 ATR below the slow EMA, 100% of forex in downtrends, hourly volatility 0.13%.
+[2026-12-31 19:07:19 UTC] equity $946.64  free cash $729.73  v7  |  open: AUD/USD short
