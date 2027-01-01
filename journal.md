@@ -2291,3 +2291,6 @@ In the 12h after exit price moved up to 0.4 ATR further in the trade's direction
 
 ## #120 FOLLOW-UP AUD/USD
 In the 12h after exit price moved up to 2.7 ATR further in the trade's direction and 1.0 ATR against it. No strong verdict on the exit.
+
+## #119 FOLLOW-UP Solana
+In the 12h after exit price moved up to 0.0 ATR further in the trade's direction and 2.8 ATR against it. Price moved further against the position after the exit: getting out was right. Tag: good_exit
