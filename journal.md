@@ -2294,3 +2294,12 @@ In the 12h after exit price moved up to 2.7 ATR further in the trade's direction
 
 ## #119 FOLLOW-UP Solana
 In the 12h after exit price moved up to 0.0 ATR further in the trade's direction and 2.8 ATR against it. Price moved further against the position after the exit: getting out was right. Tag: good_exit
+
+## #122 CLOSE SHORT Solana - 2027-01-01 10:00 UTC
+**Result:** LOSS -6.48 USD (-0.86R) (incl. $0.04 short borrow fee) after 15h, exit by trend reversal @ 60.9304 (entry 59.3903)
+
+**What happened:** best point +0.3 ATR in our favour, worst -2.1 ATR against, exited at -2.1 ATR.
+
+**Why it failed:** The setup never worked: instead of continuing to fall, price turned against the trade almost immediately. Closed early when momentum reversed, which kept the loss small. Likely contributors: the market was choppy (trend efficiency 0.10); most other crypto instruments were trending the other way.
+
+**Tags:** immediate_reversal, choppy, against_market, short, crypto

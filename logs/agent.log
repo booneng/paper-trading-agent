@@ -1919,3 +1919,6 @@
 [2027-01-01 09:16:44 UTC] equity $942.99  free cash $499.08  v7  |  open: AUD/USD short, Solana short
 [2027-01-01 10:13:11 UTC] Paper trading agent v2.2 started in /home/runner/work/paper-trading-agent/paper-trading-agent - strategy v7, 11 markets, longs on, shorts on, Yahoo client curl_cffi, equity $942.99. Paper money only.
 [2027-01-01 10:13:12 UTC] equity $941.47  free cash $499.08  v7  |  open: AUD/USD short, Solana short
+[2027-01-01 11:22:18 UTC] Paper trading agent v2.2 started in /home/runner/work/paper-trading-agent/paper-trading-agent - strategy v7, 11 markets, longs on, shorts on, Yahoo client curl_cffi, equity $941.47. Paper money only.
+[2027-01-01 11:22:18 UTC] >> CLOSE #122 short Solana @ 60.9304 (trend reversal) P&L -6.48 (-0.86R) - The setup never worked: instead of continuing to fall, price turned against the trade almost immediately. Closed early when momentum reversed, which kept the loss small. Likely contributors: the market was choppy (trend efficiency 0.10); most other crypto instruments were trending the other way.
+[2027-01-01 11:22:20 UTC] equity $940.02  free cash $723.25  v7  |  open: AUD/USD short
