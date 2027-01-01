@@ -1930,3 +1930,9 @@
 [2027-01-01 14:17:18 UTC] equity $940.02  free cash $723.25  v7  |  open: AUD/USD short
 [2027-01-01 15:17:54 UTC] Paper trading agent v2.2 started in /home/runner/work/paper-trading-agent/paper-trading-agent - strategy v7, 11 markets, longs on, shorts on, Yahoo client curl_cffi, equity $940.02. Paper money only.
 [2027-01-01 15:17:56 UTC] equity $940.02  free cash $723.25  v7  |  open: AUD/USD short
+[2027-01-01 16:19:06 UTC] Paper trading agent v2.2 started in /home/runner/work/paper-trading-agent/paper-trading-agent - strategy v7, 11 markets, longs on, shorts on, Yahoo client curl_cffi, equity $940.02. Paper money only.
+[2027-01-01 16:19:06 UTC] equity $940.02  free cash $723.25  v7  |  open: AUD/USD short
+[2027-01-01 16:19:06 UTC] Learning: loading 90 days of hourly prices for 11 markets...
+[2027-01-01 16:19:18 UTC] Current strategy v7: train +12.92% (DD 9.4%, 182 trades) | unseen -6.71% (DD 10.4%, 105 trades)
+[2027-01-01 16:19:19 UTC] No change adopted.
+[2027-01-01 16:19:19 UTC] Daily report written: /home/runner/work/paper-trading-agent/paper-trading-agent/reports/2027-01-01.md
