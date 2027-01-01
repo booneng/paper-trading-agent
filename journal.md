@@ -2288,3 +2288,6 @@ In the 12h after exit price moved up to 0.4 ATR further in the trade's direction
 **Why:** Solana: fast EMA crossed BELOW the slow EMA 1h ago, price below the trend EMA (trend EMA slope +0.13%/10h). RSI 42, trend efficiency 0.10 (choppy), price 1.3 ATR below the slow EMA, volume 1.0x average, 33% of crypto in downtrends, hourly volatility 1.23%.
 
 **Plan:** stop 61.2203 (+2.5 ATR), target 56.4623 (-4.0 ATR), trailing 2.5 ATR. Risking about $7.56 (0.8% of equity).
+
+## #120 FOLLOW-UP AUD/USD
+In the 12h after exit price moved up to 2.7 ATR further in the trade's direction and 1.0 ATR against it. No strong verdict on the exit.
