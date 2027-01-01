@@ -2303,3 +2303,6 @@ In the 12h after exit price moved up to 0.0 ATR further in the trade's direction
 **Why it failed:** The setup never worked: instead of continuing to fall, price turned against the trade almost immediately. Closed early when momentum reversed, which kept the loss small. Likely contributors: the market was choppy (trend efficiency 0.10); most other crypto instruments were trending the other way.
 
 **Tags:** immediate_reversal, choppy, against_market, short, crypto
+
+## #122 FOLLOW-UP Solana
+In the 12h after exit price moved up to 3.3 ATR further in the trade's direction and 0.4 ATR against it. No strong verdict on the exit.
